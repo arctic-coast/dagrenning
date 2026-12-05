@@ -1,0 +1,393 @@
+{
+  "title": "Fyrsti desember og jólamarkaður",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík. Þetta er Dagrenning.",
+      "translation": "Good morning from Húsavík. This is Dagrenning."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er þriðjudagur, fyrsti desember. Klukkan er um hálf sjö.",
+      "translation": "Today is Tuesday, the first of December. It is about half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er lítils háttar snjókoma. Hitinn er núll til ein gráða. Vindurinn er hægur.",
+      "translation": "This morning there is light snow. The temperature is zero to one degree. The wind is light."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er alskýjað. Hitinn er frá núll gráðum upp í tvær gráður. Um hádegi kemur smá snjókoma og svo slydda. Norðvestanáttin verður allt að níu metrar á sekúndu síðdegis. Í kvöld léttir til.",
+      "translation": "Today it is overcast. The temperature is from zero up to two degrees. Around noon there will be a little snow and then sleet. The northwest wind will be up to nine metres per second in the afternoon. In the evening it clears up."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp þrjár mínútur í ellefu og sest um klukkan þrjú.",
+      "translation": "The sun rises at three minutes to eleven and sets at about three o'clock."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Jólamarkaður Miðjunnar verður á fimmtudaginn, þriðja desember. Hann er í sal Framsýnar frá klukkan tvö til sex. Ágóðinn rennur til félagsstarfs Miðjunnar. Öll eru velkomin.",
+      "translation": "Miðjan's Christmas market will be on Thursday, the third of December. It is in the Framsýn hall from two to six o'clock. The proceeds go to Miðjan's social activities. Everyone is welcome."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Á Húsavík eru níu útilistaverk. Nú eru upplýsingar um þau öll á heimasíðu Norðurþings. Þar er saga hvers verks og listamannsins.",
+      "translation": "There are nine outdoor artworks in Húsavík. Now there is information about all of them on Norðurþing's website. There you find the story of each work and its artist."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Jólasveinarnir í Dimmuborgum byrja í dag. Þeir eru þar til tuttugasta og þriðja desember.",
+      "translation": "The Yule Lads in Dimmuborgir start today. They are there until the twenty-third of December."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er karlkynsorð.",
+      "translation": "The first word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "snjór",
+      "translation": "snow"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Snow.",
+      "translation": "Snow."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það er snjór á götunni.",
+      "translation": "There is snow on the street."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "There is snow on the street.",
+      "translation": "There is snow on the street."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er líka karlkynsorð.",
+      "translation": "The second word is also a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "desember",
+      "translation": "December"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "December.",
+      "translation": "December."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Í dag er fyrsti desember.",
+      "translation": "Today is the first of December."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Today is the first of December.",
+      "translation": "Today is the first of December."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er hvorugkynsorð.",
+      "translation": "The third word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "listaverk",
+      "translation": "work of art"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A work of art.",
+      "translation": "A work of art."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Listaverkið er við höfnina.",
+      "translation": "The artwork is by the harbour."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The artwork is by the harbour.",
+      "translation": "The artwork is by the harbour."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er líka hvorugkynsorð.",
+      "translation": "The fourth word is also a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "hraun",
+      "translation": "lava"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Lava.",
+      "translation": "Lava."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hraunið er svart.",
+      "translation": "The lava is black."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The lava is black.",
+      "translation": "The lava is black."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að skoða",
+      "translation": "to look at"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To look at, to view.",
+      "translation": "To look at, to view."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Mig langar að skoða listaverkin.",
+      "translation": "I would like to look at the artworks."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I would like to look at the artworks.",
+      "translation": "I would like to look at the artworks."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég ætla að kíkja á jólamarkaðinn á fimmtudaginn.",
+      "translation": "I'm going to have a look at the Christmas market on Thursday."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I'm going to have a look at the Christmas market on Thursday.",
+      "translation": "I'm going to have a look at the Christmas market on Thursday."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Ég ætla að kíkja á jólamarkaðinn á fimmtudaginn.",
+      "translation": "I'm going to have a look at the Christmas market on Thursday."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég ætla að",
+      "translation": "I'm going to"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I'm going to.",
+      "translation": "I'm going to."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að kíkja á",
+      "translation": "to have a look at"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To pop in, to have a look at.",
+      "translation": "To pop in, to have a look at."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "á fimmtudaginn",
+      "translation": "on Thursday"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "On Thursday.",
+      "translation": "On Thursday."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan þriðjudag! Bless bless.",
+      "translation": "Have a good Tuesday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "snjór",
+      "english": "snow"
+    },
+    {
+      "icelandic": "desember",
+      "english": "December"
+    },
+    {
+      "icelandic": "listaverk",
+      "english": "work of art"
+    },
+    {
+      "icelandic": "hraun",
+      "english": "lava"
+    },
+    {
+      "icelandic": "að skoða",
+      "english": "to look at, to view"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Ég ætla að kíkja á jólamarkaðinn á fimmtudaginn.",
+    "english": "I'm going to have a look at the Christmas market on Thursday."
+  },
+  "phrases": [
+    {
+      "icelandic": "Ég ætla að",
+      "english": "I'm going to"
+    },
+    {
+      "icelandic": "að kíkja á",
+      "english": "to pop in, to have a look at"
+    },
+    {
+      "icelandic": "á fimmtudaginn",
+      "english": "on Thursday"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/jolamarkadur-midjunnar-3",
+    "https://www.nordurthing.is/is/frettir/utilistaverk-a-husavik-saga-og-menning-gerd-adgengileg-almenningi-1",
+    "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolasveinarnir-i-dimmuborgum-1"
+  ]
+}

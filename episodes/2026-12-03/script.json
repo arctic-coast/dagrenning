@@ -1,0 +1,393 @@
+{
+  "title": "Jólamarkaður og sunnanátt",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík! Í dag er fimmtudagurinn þriðji desember. Klukkan er um hálf sjö.",
+      "translation": "Good morning from Húsavík! Today is Thursday the third of December. It is about half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er hitinn sex gráður. Það er lítils háttar rigning og sunnanátt. Vindurinn er sex til níu metrar á sekúndu. Svo hættir að rigna.",
+      "translation": "This morning the temperature is six degrees. There is light rain and a south wind. The wind is six to nine metres per second. Then the rain stops."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er alskýjað og hiti sjö til átta gráður. Það er nokkuð hvasst, allt að ellefu metrar á sekúndu. Í kvöld léttir til.",
+      "translation": "During the day it is overcast, with temperatures of seven to eight degrees. It is fairly windy, up to eleven metres per second. This evening it clears up."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp fjórar mínútur yfir ellefu og sest sjö mínútur í þrjú.",
+      "translation": "The sun rises at four minutes past eleven and sets at seven minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Minnum á að jólamarkaður Miðjunnar er í dag. Hann er í sal Framsýnar frá klukkan tvö til sex. Allir eru velkomnir.",
+      "translation": "A reminder that Miðjan's Christmas market is today. It is in the Framsýn hall from two to six o'clock. Everyone is welcome."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í kvöld byrjar gamansýning Kristínar Þóru Haraldsdóttur í Hofi á Akureyri. Sýningin er klukkan átta. Hún er á íslensku.",
+      "translation": "Tonight Kristín Þóra Haraldsdóttir's comedy show starts at Hof in Akureyri. The show is at eight o'clock. It is in Icelandic."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Ísland og Portúgal spila fótbolta á laugardaginn. Leikurinn er á Laugardalsvelli. Liðin keppa um sæti á heimsmeistaramótinu í Brasilíu næsta sumar.",
+      "translation": "Iceland and Portugal play football on Saturday. The match is at Laugardalsvöllur. The teams are competing for a place at the World Cup in Brazil next summer."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er kvenkynsorð.",
+      "translation": "The first word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "sunnanátt",
+      "translation": "south wind"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "South wind.",
+      "translation": "South wind."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Í dag er sunnanátt á Húsavík.",
+      "translation": "Today there is a south wind in Húsavík."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Today there is a south wind in Húsavík.",
+      "translation": "Today there is a south wind in Húsavík."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er karlkynsorð.",
+      "translation": "The second word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "fótbolti",
+      "translation": "football"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Football.",
+      "translation": "Football."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ísland spilar fótbolta á laugardaginn.",
+      "translation": "Iceland plays football on Saturday."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Iceland plays football on Saturday.",
+      "translation": "Iceland plays football on Saturday."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er hvorugkynsorð.",
+      "translation": "The third word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "sæti",
+      "translation": "seat, place"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Seat, or place.",
+      "translation": "Seat, or place."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Er þetta sæti laust?",
+      "translation": "Is this seat free?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Is this seat free?",
+      "translation": "Is this seat free?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er sögn.",
+      "translation": "The fourth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að hlæja",
+      "translation": "to laugh"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To laugh.",
+      "translation": "To laugh."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Við hlæjum mikið í leikhúsinu.",
+      "translation": "We laugh a lot at the theatre."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "We laugh a lot at the theatre.",
+      "translation": "We laugh a lot at the theatre."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að kaupa",
+      "translation": "to buy"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To buy.",
+      "translation": "To buy."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég ætla að kaupa kerti á markaðnum.",
+      "translation": "I am going to buy candles at the market."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I am going to buy candles at the market.",
+      "translation": "I am going to buy candles at the market."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Má ég borga með korti?",
+      "translation": "May I pay by card?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "May I pay by card?",
+      "translation": "May I pay by card?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Má ég borga með korti?",
+      "translation": "May I pay by card?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "má ég",
+      "translation": "may I"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "May I.",
+      "translation": "May I."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að borga",
+      "translation": "to pay"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To pay.",
+      "translation": "To pay."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "með korti",
+      "translation": "by card"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "By card.",
+      "translation": "By card."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan fimmtudag! Bless bless.",
+      "translation": "Have a good Thursday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "sunnanátt",
+      "english": "south wind"
+    },
+    {
+      "icelandic": "fótbolti",
+      "english": "football"
+    },
+    {
+      "icelandic": "sæti",
+      "english": "seat, place"
+    },
+    {
+      "icelandic": "að hlæja",
+      "english": "to laugh"
+    },
+    {
+      "icelandic": "að kaupa",
+      "english": "to buy"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Má ég borga með korti?",
+    "english": "May I pay by card?"
+  },
+  "phrases": [
+    {
+      "icelandic": "má ég",
+      "english": "may I"
+    },
+    {
+      "icelandic": "að borga",
+      "english": "to pay"
+    },
+    {
+      "icelandic": "með korti",
+      "english": "by card"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/jolamarkadur-midjunnar-3",
+    "https://www.visitakureyri.is/en/whats-on/mak-a-raudu-ljosi-1",
+    "https://www.ruv.is/frettir/ithrottir/2026-12-02-thjalfari-portugal-var-a-islandi-og-fylgist-vel-med-vedurspam-494783/"
+  ]
+}
