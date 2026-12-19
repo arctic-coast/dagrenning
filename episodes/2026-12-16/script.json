@@ -1,0 +1,368 @@
+{
+  "title": "Slydda og snjókoma á miðvikudegi",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík. Í dag er miðvikudagur, sextándi desember. Klukkan er um hálf sjö.",
+      "translation": "Good morning from Húsavík. Today is Wednesday, the sixteenth of December. It is about half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Snemma í morgun er slydda. Svo verður alskýjað. Hitinn er um eina gráðu. Það er norðanátt, fjórir til fimm metrar á sekúndu.",
+      "translation": "Early this morning there is sleet. Then it will be overcast. The temperature is about one degree. There is a north wind, four to five metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eftir hádegi kólnar og byrjar að snjóa. Síðdegis og í kvöld er snjókoma og mínus ein gráða. Í kvöld hvessir aðeins, upp í átta metra á sekúndu.",
+      "translation": "In the afternoon it gets colder and starts to snow. Later in the afternoon and this evening there is snowfall and minus one degree. This evening the wind picks up a little, up to eight metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp tuttugu og eina mínútu í tólf og sest klukkan hálf þrjú.",
+      "translation": "The sun rises at twenty-one minutes to twelve and sets at half past two."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Opnunartími yfir hátíðirnar er kominn. Sundlaug Húsavíkur er opin frá klukkan tíu til klukkan tvö á aðfangadag. Hún er lokuð á jóladag og á nýársdag. Bókasafnið á Húsavík er lokað frá tuttugasta og fjórða til tuttugasta og sjötta desember.",
+      "translation": "The opening hours over the holidays are out. Húsavík swimming pool is open from ten to two on Christmas Eve. It is closed on Christmas Day and New Year's Day. Húsavík library is closed from the twenty-fourth to the twenty-sixth of December."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðjudaginn tuttugasta og annan desember eru jólatónleikar í Akureyrarkirkju. Kammerkórinn Hymnodia og Þórhildur Örvarsdóttir syngja. Tónleikarnir byrja klukkan níu um kvöldið.",
+      "translation": "On Tuesday the twenty-second of December there is a Christmas concert in Akureyri Church. The Hymnodia chamber choir and Þórhildur Örvarsdóttir sing. The concert starts at nine in the evening."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Nunnur í Hafnarfirði smíðuðu jólafjárhús. Þær bjóða bæði dýr og menn velkomin. Þar eru allir vinir.",
+      "translation": "Nuns in Hafnarfjörður built a Christmas sheep shed. They welcome both animals and people. Everyone is friends there."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins. Fyrsta orðið er kvenkynsorð.",
+      "translation": "Five words of the day. The first word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "slydda",
+      "translation": "sleet"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sleet.",
+      "translation": "Sleet."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það er slydda í morgun.",
+      "translation": "There is sleet this morning."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "There is sleet this morning.",
+      "translation": "There is sleet this morning."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er líka kvenkynsorð.",
+      "translation": "The second word is also a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "snjókoma",
+      "translation": "snowfall"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Snowfall.",
+      "translation": "Snowfall."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Snjókoman byrjar eftir hádegi.",
+      "translation": "The snowfall starts in the afternoon."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The snowfall starts in the afternoon.",
+      "translation": "The snowfall starts in the afternoon."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er kvenkynsorð.",
+      "translation": "The third word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "sundlaug",
+      "translation": "swimming pool"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Swimming pool.",
+      "translation": "Swimming pool."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Sundlaugin er lokuð á jóladag.",
+      "translation": "The swimming pool is closed on Christmas Day."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The swimming pool is closed on Christmas Day.",
+      "translation": "The swimming pool is closed on Christmas Day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er hvorugkynsorð.",
+      "translation": "The fourth word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "dýr",
+      "translation": "animal"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Animal.",
+      "translation": "Animal."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Öll dýr eru velkomin.",
+      "translation": "All animals are welcome."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "All animals are welcome.",
+      "translation": "All animals are welcome."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að opna",
+      "translation": "to open"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To open.",
+      "translation": "To open."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Bókasafnið opnar klukkan tíu.",
+      "translation": "The library opens at ten."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The library opens at ten.",
+      "translation": "The library opens at ten."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvenær opnar sundlaugin á morgun?",
+      "translation": "When does the swimming pool open tomorrow?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "When does the swimming pool open tomorrow?",
+      "translation": "When does the swimming pool open tomorrow?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Hvenær opnar sundlaugin á morgun?",
+      "translation": "When does the swimming pool open tomorrow?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvenær opnar",
+      "translation": "When does it open"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "When does it open.",
+      "translation": "When does it open."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "á morgun",
+      "translation": "tomorrow"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Tomorrow.",
+      "translation": "Tomorrow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Klæddu þig vel í snjónum. Eigðu góðan miðvikudag! Bless bless.",
+      "translation": "Dress well in the snow. Have a good Wednesday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "slydda",
+      "english": "sleet"
+    },
+    {
+      "icelandic": "snjókoma",
+      "english": "snowfall"
+    },
+    {
+      "icelandic": "sundlaug",
+      "english": "swimming pool"
+    },
+    {
+      "icelandic": "dýr",
+      "english": "animal"
+    },
+    {
+      "icelandic": "að opna",
+      "english": "to open"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Hvenær opnar sundlaugin á morgun?",
+    "english": "When does the swimming pool open tomorrow?"
+  },
+  "phrases": [
+    {
+      "icelandic": "Hvenær opnar",
+      "english": "When does it open"
+    },
+    {
+      "icelandic": "á morgun",
+      "english": "tomorrow"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/opnunartimi-yfir-hatidirnar-1",
+    "https://www.visitakureyri.is/en/whats-on/hatid-hymnodia-og-thorhildur-orvarsdottir",
+    "https://www.ruv.is/frettir/innlent/2026-12-15-nunnurnar-smidudu-fjarhus-og-bjoda-oll-dyr-velkomin-495622/"
+  ]
+}

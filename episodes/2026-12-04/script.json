@@ -1,0 +1,393 @@
+{
+  "title": "Heiður himinn á föstudegi",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík. Í dag er föstudagur, fjórði desember. Klukkan er um hálf sjö.",
+      "translation": "Good morning from Húsavík. Today is Friday, the fourth of December. It is about half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Núna er heiðskírt og fimm gráður. Það er suðaustanátt, um níu metrar á sekúndu.",
+      "translation": "Right now it is clear and five degrees. There is a southeasterly wind, about nine metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag verður heiðskírt og fjórar til fimm gráður. Vindurinn verður átta til tíu metrar á sekúndu. Það á ekki að rigna eða snjóa.",
+      "translation": "Today it will be clear and four to five degrees. The wind will be eight to ten metres per second. It should not rain or snow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Seinnipartinn verður alskýjað. Í kvöld lægir vindinn og hitinn fer niður í tvær til þrjár gráður.",
+      "translation": "In the late afternoon it will be overcast. This evening the wind dies down and the temperature drops to two to three degrees."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp sjö mínútur yfir ellefu og sest níu mínútur í þrjú.",
+      "translation": "The sun rises at seven minutes past eleven and sets at nine minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í kvöld er gamansýningin Á rauðu ljósi í Hofi á Akureyri. Þetta er vinsæl sýning með Kristínu Þóru Haraldsdóttur. Hún byrjar klukkan átta.",
+      "translation": "Tonight the comedy show At a Red Light is at Hof in Akureyri. It is a popular show with Kristín Þóra Haraldsdóttir. It starts at eight o'clock."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Vitringarnir þrír verða í Hofi frá föstudeginum ellefta desember til þrettánda desember. Þetta er fyndin jólasýning. Hún byrjar klukkan sjö um kvöldið.",
+      "translation": "Vitringarnir 3 will be at Hof from Friday the eleventh of December to the thirteenth of December. It is a funny Christmas show. It starts at seven in the evening."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Slóvenía vann Ísland í handbolta, þrjátíu og þrjú gegn tuttugu og níu. Lovísa Thompson skoraði níu mörk. Áhorfendur völdu hana besta leikmanninn í leiknum.",
+      "translation": "Slovenia beat Iceland in handball, thirty-three to twenty-nine. Lovísa Thompson scored nine goals. The viewers chose her as the best player in the game."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er karlkynsorð.",
+      "translation": "The first word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "himinn",
+      "translation": "sky"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sky.",
+      "translation": "Sky."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Himinninn er blár og fallegur.",
+      "translation": "The sky is blue and beautiful."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The sky is blue and beautiful.",
+      "translation": "The sky is blue and beautiful."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er sögn.",
+      "translation": "The second word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að lægja",
+      "translation": "to die down"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To die down, of the wind.",
+      "translation": "To die down, of the wind."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Vindinn lægir í kvöld.",
+      "translation": "The wind dies down this evening."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The wind dies down this evening.",
+      "translation": "The wind dies down this evening."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er kvenkynsorð.",
+      "translation": "The third word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "vika",
+      "translation": "week"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Week.",
+      "translation": "Week."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Sýningin er eftir eina viku.",
+      "translation": "The show is in one week."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The show is in one week.",
+      "translation": "The show is in one week."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er karlkynsorð.",
+      "translation": "The fourth word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "leikmaður",
+      "translation": "player"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Player.",
+      "translation": "Player."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hún er góður leikmaður.",
+      "translation": "She is a good player."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "She is a good player.",
+      "translation": "She is a good player."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að skora",
+      "translation": "to score"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To score.",
+      "translation": "To score."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hann skoraði tvö mörk.",
+      "translation": "He scored two goals."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "He scored two goals.",
+      "translation": "He scored two goals."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvað ætlar þú að gera um helgina?",
+      "translation": "What are you going to do at the weekend?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "What are you going to do at the weekend?",
+      "translation": "What are you going to do at the weekend?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Hvað ætlar þú að gera um helgina?",
+      "translation": "What are you going to do at the weekend?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvað ætlar þú",
+      "translation": "What are you going"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "What are you going.",
+      "translation": "What are you going."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að gera",
+      "translation": "to do"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To do.",
+      "translation": "To do."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "um helgina",
+      "translation": "at the weekend"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "At the weekend.",
+      "translation": "At the weekend."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan föstudag! Bless bless.",
+      "translation": "Have a good Friday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "himinn",
+      "english": "sky"
+    },
+    {
+      "icelandic": "að lægja",
+      "english": "to die down (of wind)"
+    },
+    {
+      "icelandic": "vika",
+      "english": "week"
+    },
+    {
+      "icelandic": "leikmaður",
+      "english": "player"
+    },
+    {
+      "icelandic": "að skora",
+      "english": "to score"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Hvað ætlar þú að gera um helgina?",
+    "english": "What are you going to do at the weekend?"
+  },
+  "phrases": [
+    {
+      "icelandic": "Hvað ætlar þú",
+      "english": "What are you going"
+    },
+    {
+      "icelandic": "að gera",
+      "english": "to do"
+    },
+    {
+      "icelandic": "um helgina",
+      "english": "at the weekend"
+    }
+  ],
+  "news_links": [
+    "https://www.visitakureyri.is/en/whats-on/mak-a-raudu-ljosi-1",
+    "https://www.visitakureyri.is/en/whats-on/mak-vitringarnir-3-2027",
+    "https://www.ruv.is/frettir/ithrottir/2026-12-03-thjodin-valdi-lovisu-besta-494955/"
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "title": "Heiðskír morgunn á miðvikudegi",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík. Í dag er miðvikudagur, annar desember. Klukkan er um hálf sjö.",
+      "translation": "Good morning from Húsavík. Today is Wednesday, the second of December. It is about half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er heiðskírt og kalt. Hitinn er um mínus tvær gráður. Það er sunnanátt, fjórir til sjö metrar á sekúndu.",
+      "translation": "This morning it is clear and cold. The temperature is about minus two degrees. There is a southerly wind, four to seven metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eftir hádegi verður léttskýjað eða skýjað. Hitinn verður núll til ein gráða. Um klukkan fimm gæti komið slydduél. Í kvöld hlýnar upp í þrjár gráður.",
+      "translation": "In the afternoon it will be partly cloudy or cloudy. The temperature will be zero to one degree. Around five o'clock there may be a sleet shower. This evening it warms up to three degrees."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp klukkan ellefu. Hún sest fjórar mínútur í þrjú.",
+      "translation": "The sun rises at eleven o'clock. It sets at four minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Norðurþing auglýsir laust starf á Húsavík. Það vantar forstöðumann í Miðjuna. Miðjan er hæfing og dagþjónusta. Þetta er fullt starf.",
+      "translation": "Norðurþing is advertising a vacant job in Húsavík. A manager is needed for Miðjan. Miðjan is a training and day service centre. This is a full-time job."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Minnum á að í kvöld byrjar sýningin Á rauðu ljósi í Hofi á Akureyri. Leikkonan Kristín Þóra Haraldsdóttir kemur norður með vinsæla gamansýningu. Sýningin byrjar klukkan átta. Hún er sýnd til sunnudags.",
+      "translation": "A reminder that tonight the show At a Red Light starts at Hof in Akureyri. The actress Kristín Þóra Haraldsdóttir is coming north with a popular comedy show. The show starts at eight o'clock. It runs until Sunday."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Það hefur snjóað vel í Bláfjöllum síðustu daga. Bláfjöll eru skíðasvæði. Vonandi verður hægt að fara á skíði þar fyrir jól.",
+      "translation": "It has snowed well in Bláfjöll in recent days. Bláfjöll is a ski area. Hopefully it will be possible to go skiing there before Christmas."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er lýsingarorð.",
+      "translation": "The first word is an adjective."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "léttskýjað",
+      "translation": "partly cloudy"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Partly cloudy.",
+      "translation": "Partly cloudy."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það er léttskýjað eftir hádegi.",
+      "translation": "It is partly cloudy in the afternoon."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "It is partly cloudy in the afternoon.",
+      "translation": "It is partly cloudy in the afternoon."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er hvorugkynsorð.",
+      "translation": "The second word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "starf",
+      "translation": "job"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A job.",
+      "translation": "A job."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hún er að leita að nýju starfi.",
+      "translation": "She is looking for a new job."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "She is looking for a new job.",
+      "translation": "She is looking for a new job."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er sögn.",
+      "translation": "The third word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að snjóa",
+      "translation": "to snow"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To snow.",
+      "translation": "To snow."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það snjóar í fjöllunum.",
+      "translation": "It is snowing in the mountains."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "It is snowing in the mountains.",
+      "translation": "It is snowing in the mountains."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er hvorugkynsorð.",
+      "translation": "The fourth word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "skíði",
+      "translation": "ski, skis"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A ski, or skis.",
+      "translation": "A ski, or skis."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég fer á skíði um helgina.",
+      "translation": "I am going skiing this weekend."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I am going skiing this weekend.",
+      "translation": "I am going skiing this weekend."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er kvenkynsorð.",
+      "translation": "The fifth word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "leikkona",
+      "translation": "actress"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "An actress.",
+      "translation": "An actress."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Leikkonan er mjög fyndin.",
+      "translation": "The actress is very funny."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The actress is very funny.",
+      "translation": "The actress is very funny."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Gætirðu talað aðeins hægar?",
+      "translation": "Could you speak a little more slowly?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Could you speak a little more slowly?",
+      "translation": "Could you speak a little more slowly?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Gætirðu talað aðeins hægar?",
+      "translation": "Could you speak a little more slowly?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Gætirðu",
+      "translation": "Could you"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Could you.",
+      "translation": "Could you."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "aðeins hægar",
+      "translation": "a little more slowly"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A little more slowly.",
+      "translation": "A little more slowly."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan miðvikudag! Bless bless.",
+      "translation": "Have a good Wednesday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "léttskýjað",
+      "english": "partly cloudy"
+    },
+    {
+      "icelandic": "starf",
+      "english": "job"
+    },
+    {
+      "icelandic": "að snjóa",
+      "english": "to snow"
+    },
+    {
+      "icelandic": "skíði",
+      "english": "ski, skis"
+    },
+    {
+      "icelandic": "leikkona",
+      "english": "actress"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Gætirðu talað aðeins hægar?",
+    "english": "Could you speak a little more slowly?"
+  },
+  "phrases": [
+    {
+      "icelandic": "Gætirðu",
+      "english": "Could you"
+    },
+    {
+      "icelandic": "aðeins hægar",
+      "english": "a little more slowly"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/laus-stada-forstodumanns-i-midjunni-haefingu-og-dagthjonustu",
+    "https://www.visitakureyri.is/en/whats-on/mak-a-raudu-ljosi-1",
+    "https://www.ruv.is/frettir/innlent/2026-12-01-vonandi-haegt-ad-renna-ser-i-blafjollum-fyrir-jol-494625/"
+  ]
+}

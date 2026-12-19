@@ -1,0 +1,2171 @@
+{
+ "duration": 160.758,
+ "segments": [
+  {
+   "index": 0,
+   "lang": "is",
+   "text": "Góðan dag frá Húsavík! Í dag er laugardagur, nítjándi desember. Klukkan er rúmlega hálf sjö.",
+   "translation": "Good morning from Húsavík! Today is Saturday, the nineteenth of December. It is just after half past six.",
+   "start": 0.0,
+   "end": 7.549,
+   "words": [
+    {
+     "text": "Góðan",
+     "at": 0,
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "text": "dag",
+     "at": 6,
+     "start": 0.4,
+     "end": 0.64
+    },
+    {
+     "text": "frá",
+     "at": 10,
+     "start": 0.72,
+     "end": 0.88
+    },
+    {
+     "text": "Húsavík",
+     "at": 14,
+     "start": 0.92,
+     "end": 1.92
+    },
+    {
+     "text": "Í",
+     "at": 23,
+     "start": 2.0,
+     "end": 2.08
+    },
+    {
+     "text": "dag",
+     "at": 25,
+     "start": 2.16,
+     "end": 2.4
+    },
+    {
+     "text": "er",
+     "at": 29,
+     "start": 2.48,
+     "end": 2.64
+    },
+    {
+     "text": "laugardagur",
+     "at": 32,
+     "start": 2.72,
+     "end": 3.6
+    },
+    {
+     "text": "nítjándi",
+     "at": 45,
+     "start": 3.68,
+     "end": 4.16
+    },
+    {
+     "text": "desember",
+     "at": 54,
+     "start": 4.24,
+     "end": 5.28
+    },
+    {
+     "text": "Klukkan",
+     "at": 64,
+     "start": 5.32,
+     "end": 5.76
+    },
+    {
+     "text": "er",
+     "at": 72,
+     "start": 5.84,
+     "end": 5.92
+    },
+    {
+     "text": "rúmlega",
+     "at": 75,
+     "start": 6.0,
+     "end": 6.4
+    },
+    {
+     "text": "hálf",
+     "at": 83,
+     "start": 6.56,
+     "end": 6.88
+    },
+    {
+     "text": "sjö",
+     "at": 88,
+     "start": 6.96,
+     "end": 7.52
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "lang": "is",
+   "text": "Veðrið í dag.",
+   "translation": "The weather today.",
+   "start": 7.837,
+   "end": 9.482,
+   "words": [
+    {
+     "text": "Veðrið",
+     "at": 0,
+     "start": 7.837,
+     "end": 8.237
+    },
+    {
+     "text": "í",
+     "at": 7,
+     "start": 8.397,
+     "end": 8.744
+    },
+    {
+     "text": "dag",
+     "at": 9,
+     "start": 9.09,
+     "end": 9.517
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "lang": "is",
+   "text": "Í morgun er alskýjað. Hitinn er mínus tvær gráður. Vindurinn er norðnorðvestan, sjö metrar á sekúndu. Um klukkan níu snjóar aðeins.",
+   "translation": "This morning it is overcast. The temperature is minus two degrees. The wind is north-northwest, seven metres per second. Around nine o'clock it snows a little.",
+   "start": 9.77,
+   "end": 21.656,
+   "words": [
+    {
+     "text": "Í",
+     "at": 0,
+     "start": 9.77,
+     "end": 9.85
+    },
+    {
+     "text": "morgun",
+     "at": 2,
+     "start": 9.93,
+     "end": 10.49
+    },
+    {
+     "text": "er",
+     "at": 9,
+     "start": 10.57,
+     "end": 10.73
+    },
+    {
+     "text": "alskýjað",
+     "at": 12,
+     "start": 10.81,
+     "end": 11.97
+    },
+    {
+     "text": "Hitinn",
+     "at": 22,
+     "start": 12.01,
+     "end": 12.41
+    },
+    {
+     "text": "er",
+     "at": 29,
+     "start": 12.49,
+     "end": 12.65
+    },
+    {
+     "text": "mínus",
+     "at": 32,
+     "start": 12.73,
+     "end": 13.13
+    },
+    {
+     "text": "tvær",
+     "at": 38,
+     "start": 13.21,
+     "end": 13.53
+    },
+    {
+     "text": "gráður",
+     "at": 43,
+     "start": 13.61,
+     "end": 14.61
+    },
+    {
+     "text": "Vindurinn",
+     "at": 51,
+     "start": 14.65,
+     "end": 15.21
+    },
+    {
+     "text": "er",
+     "at": 61,
+     "start": 15.29,
+     "end": 15.45
+    },
+    {
+     "text": "norðnorðvestan",
+     "at": 64,
+     "start": 15.57,
+     "end": 16.77
+    },
+    {
+     "text": "sjö",
+     "at": 80,
+     "start": 16.81,
+     "end": 17.05
+    },
+    {
+     "text": "metrar",
+     "at": 84,
+     "start": 17.13,
+     "end": 17.53
+    },
+    {
+     "text": "á",
+     "at": 91,
+     "start": 17.69,
+     "end": 17.77
+    },
+    {
+     "text": "sekúndu",
+     "at": 93,
+     "start": 17.85,
+     "end": 18.85
+    },
+    {
+     "text": "Um",
+     "at": 102,
+     "start": 18.89,
+     "end": 18.97
+    },
+    {
+     "text": "klukkan",
+     "at": 105,
+     "start": 19.01,
+     "end": 19.29
+    },
+    {
+     "text": "níu",
+     "at": 113,
+     "start": 19.37,
+     "end": 19.85
+    },
+    {
+     "text": "snjóar",
+     "at": 117,
+     "start": 19.93,
+     "end": 20.33
+    },
+    {
+     "text": "aðeins",
+     "at": 124,
+     "start": 20.41,
+     "end": 21.69
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "lang": "is",
+   "text": "Í dag er hitinn mínus tvær til mínus þrjár gráður. Það er alskýjað og vindurinn er sjö til átta metrar á sekúndu. Í kvöld snjóar aðeins aftur.",
+   "translation": "Today the temperature is minus two to minus three degrees. It is overcast and the wind is seven to eight metres per second. In the evening it snows a little again.",
+   "start": 21.943,
+   "end": 33.489,
+   "words": [
+    {
+     "text": "Í",
+     "at": 0,
+     "start": 21.943,
+     "end": 22.023
+    },
+    {
+     "text": "dag",
+     "at": 2,
+     "start": 22.103,
+     "end": 22.503
+    },
+    {
+     "text": "er",
+     "at": 6,
+     "start": 22.583,
+     "end": 22.663
+    },
+    {
+     "text": "hitinn",
+     "at": 9,
+     "start": 22.743,
+     "end": 23.223
+    },
+    {
+     "text": "mínus",
+     "at": 16,
+     "start": 23.303,
+     "end": 23.623
+    },
+    {
+     "text": "tvær",
+     "at": 22,
+     "start": 23.703,
+     "end": 24.103
+    },
+    {
+     "text": "til",
+     "at": 27,
+     "start": 24.183,
+     "end": 24.343
+    },
+    {
+     "text": "mínus",
+     "at": 31,
+     "start": 24.423,
+     "end": 24.743
+    },
+    {
+     "text": "þrjár",
+     "at": 37,
+     "start": 24.823,
+     "end": 25.143
+    },
+    {
+     "text": "gráður",
+     "at": 43,
+     "start": 25.223,
+     "end": 26.223
+    },
+    {
+     "text": "Það",
+     "at": 51,
+     "start": 26.263,
+     "end": 26.396
+    },
+    {
+     "text": "er",
+     "at": 55,
+     "start": 26.45,
+     "end": 26.503
+    },
+    {
+     "text": "alskýjað",
+     "at": 58,
+     "start": 26.583,
+     "end": 27.303
+    },
+    {
+     "text": "og",
+     "at": 67,
+     "start": 27.383,
+     "end": 27.463
+    },
+    {
+     "text": "vindurinn",
+     "at": 70,
+     "start": 27.543,
+     "end": 28.023
+    },
+    {
+     "text": "er",
+     "at": 80,
+     "start": 28.103,
+     "end": 28.263
+    },
+    {
+     "text": "sjö",
+     "at": 83,
+     "start": 28.343,
+     "end": 28.583
+    },
+    {
+     "text": "til",
+     "at": 87,
+     "start": 28.663,
+     "end": 28.823
+    },
+    {
+     "text": "átta",
+     "at": 91,
+     "start": 28.903,
+     "end": 29.143
+    },
+    {
+     "text": "metrar",
+     "at": 96,
+     "start": 29.223,
+     "end": 29.623
+    },
+    {
+     "text": "á",
+     "at": 103,
+     "start": 29.783,
+     "end": 29.823
+    },
+    {
+     "text": "sekúndu",
+     "at": 105,
+     "start": 29.863,
+     "end": 31.023
+    },
+    {
+     "text": "Í",
+     "at": 114,
+     "start": 31.063,
+     "end": 31.143
+    },
+    {
+     "text": "kvöld",
+     "at": 116,
+     "start": 31.223,
+     "end": 31.623
+    },
+    {
+     "text": "snjóar",
+     "at": 122,
+     "start": 31.703,
+     "end": 32.103
+    },
+    {
+     "text": "aðeins",
+     "at": 129,
+     "start": 32.183,
+     "end": 32.423
+    },
+    {
+     "text": "aftur",
+     "at": 136,
+     "start": 32.503,
+     "end": 33.543
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "lang": "is",
+   "text": "Sólin kemur upp klukkan sautján mínútur í tólf. Hún sest klukkan tuttugu og níu mínútur yfir tvö.",
+   "translation": "The sun rises at seventeen minutes to twelve. It sets at twenty-nine minutes past two.",
+   "start": 33.776,
+   "end": 41.012,
+   "words": [
+    {
+     "text": "Sólin",
+     "at": 0,
+     "start": 33.776,
+     "end": 34.256
+    },
+    {
+     "text": "kemur",
+     "at": 6,
+     "start": 34.336,
+     "end": 34.576
+    },
+    {
+     "text": "upp",
+     "at": 12,
+     "start": 34.656,
+     "end": 34.896
+    },
+    {
+     "text": "klukkan",
+     "at": 16,
+     "start": 34.936,
+     "end": 35.296
+    },
+    {
+     "text": "sautján",
+     "at": 24,
+     "start": 35.376,
+     "end": 35.776
+    },
+    {
+     "text": "mínútur",
+     "at": 32,
+     "start": 35.856,
+     "end": 36.256
+    },
+    {
+     "text": "í",
+     "at": 40,
+     "start": 36.296,
+     "end": 36.336
+    },
+    {
+     "text": "tólf",
+     "at": 42,
+     "start": 36.416,
+     "end": 37.296
+    },
+    {
+     "text": "Hún",
+     "at": 48,
+     "start": 37.336,
+     "end": 37.536
+    },
+    {
+     "text": "sest",
+     "at": 52,
+     "start": 37.656,
+     "end": 38.016
+    },
+    {
+     "text": "klukkan",
+     "at": 57,
+     "start": 38.056,
+     "end": 38.416
+    },
+    {
+     "text": "tuttugu",
+     "at": 65,
+     "start": 38.456,
+     "end": 38.736
+    },
+    {
+     "text": "og",
+     "at": 73,
+     "start": 38.816,
+     "end": 38.896
+    },
+    {
+     "text": "níu",
+     "at": 76,
+     "start": 38.976,
+     "end": 39.136
+    },
+    {
+     "text": "mínútur",
+     "at": 80,
+     "start": 39.296,
+     "end": 39.696
+    },
+    {
+     "text": "yfir",
+     "at": 88,
+     "start": 39.776,
+     "end": 40.096
+    },
+    {
+     "text": "tvö",
+     "at": 93,
+     "start": 40.176,
+     "end": 40.976
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "lang": "is",
+   "text": "Frá Norðurþingi.",
+   "translation": "From Norðurþing.",
+   "start": 41.3,
+   "end": 43.102,
+   "words": [
+    {
+     "text": "Frá",
+     "at": 0,
+     "start": 41.3,
+     "end": 41.54
+    },
+    {
+     "text": "Norðurþingi",
+     "at": 4,
+     "start": 41.62,
+     "end": 43.06
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "lang": "is",
+   "text": "Sveitarstjórn Norðurþings styður nýja ákvörðun. Ný björgunarþyrla á að vera á Akureyri. Þá kemur hjálp fyrr á Norðurlandi og Austurlandi.",
+   "translation": "The Norðurþing municipal council supports a new decision. A new rescue helicopter is to be based in Akureyri. Then help will arrive sooner in North and East Iceland.",
+   "start": 43.389,
+   "end": 54.7,
+   "words": [
+    {
+     "text": "Sveitarstjórn",
+     "at": 0,
+     "start": 43.389,
+     "end": 44.269
+    },
+    {
+     "text": "Norðurþings",
+     "at": 14,
+     "start": 44.349,
+     "end": 45.069
+    },
+    {
+     "text": "styður",
+     "at": 26,
+     "start": 45.229,
+     "end": 45.629
+    },
+    {
+     "text": "nýja",
+     "at": 33,
+     "start": 45.709,
+     "end": 46.029
+    },
+    {
+     "text": "ákvörðun",
+     "at": 38,
+     "start": 46.189,
+     "end": 47.309
+    },
+    {
+     "text": "Ný",
+     "at": 48,
+     "start": 47.389,
+     "end": 47.629
+    },
+    {
+     "text": "björgunarþyrla",
+     "at": 51,
+     "start": 47.709,
+     "end": 48.749
+    },
+    {
+     "text": "á",
+     "at": 66,
+     "start": 48.909,
+     "end": 48.989
+    },
+    {
+     "text": "að",
+     "at": 68,
+     "start": 49.029,
+     "end": 49.109
+    },
+    {
+     "text": "vera",
+     "at": 71,
+     "start": 49.149,
+     "end": 49.509
+    },
+    {
+     "text": "á",
+     "at": 76,
+     "start": 49.629,
+     "end": 49.669
+    },
+    {
+     "text": "Akureyri",
+     "at": 78,
+     "start": 49.709,
+     "end": 50.869
+    },
+    {
+     "text": "Þá",
+     "at": 88,
+     "start": 50.909,
+     "end": 51.109
+    },
+    {
+     "text": "kemur",
+     "at": 91,
+     "start": 51.149,
+     "end": 51.389
+    },
+    {
+     "text": "hjálp",
+     "at": 97,
+     "start": 51.469,
+     "end": 51.949
+    },
+    {
+     "text": "fyrr",
+     "at": 103,
+     "start": 51.989,
+     "end": 52.189
+    },
+    {
+     "text": "á",
+     "at": 108,
+     "start": 52.349,
+     "end": 52.389
+    },
+    {
+     "text": "Norðurlandi",
+     "at": 110,
+     "start": 52.429,
+     "end": 53.149
+    },
+    {
+     "text": "og",
+     "at": 122,
+     "start": 53.229,
+     "end": 53.389
+    },
+    {
+     "text": "Austurlandi",
+     "at": 125,
+     "start": 53.429,
+     "end": 54.749
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "lang": "is",
+   "text": "Viðburðir.",
+   "translation": "Events.",
+   "start": 54.988,
+   "end": 56.477,
+   "words": [
+    {
+     "text": "Viðburðir",
+     "at": 0,
+     "start": 54.988,
+     "end": 56.428
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "lang": "is",
+   "text": "Minnum á aðventuhlaupið á Húsavík í dag.",
+   "translation": "A reminder about the Advent run in Húsavík today.",
+   "start": 56.764,
+   "end": 60.395,
+   "words": [
+    {
+     "text": "Minnum",
+     "at": 0,
+     "start": 56.764,
+     "end": 57.164
+    },
+    {
+     "text": "á",
+     "at": 7,
+     "start": 57.324,
+     "end": 57.484
+    },
+    {
+     "text": "aðventuhlaupið",
+     "at": 9,
+     "start": 57.564,
+     "end": 58.444
+    },
+    {
+     "text": "á",
+     "at": 24,
+     "start": 58.604,
+     "end": 58.644
+    },
+    {
+     "text": "Húsavík",
+     "at": 26,
+     "start": 58.684,
+     "end": 59.244
+    },
+    {
+     "text": "í",
+     "at": 34,
+     "start": 59.324,
+     "end": 59.364
+    },
+    {
+     "text": "dag",
+     "at": 36,
+     "start": 59.404,
+     "end": 60.444
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "lang": "is",
+   "text": "Í dag eru líka jólatónleikar á Akureyri. Þar syngja KK, Mugison og Jón Jónsson.",
+   "translation": "Today there is also a Christmas concert in Akureyri. KK, Mugison and Jón Jónsson perform there.",
+   "start": 60.682,
+   "end": 68.571,
+   "words": [
+    {
+     "text": "Í",
+     "at": 0,
+     "start": 60.682,
+     "end": 60.762
+    },
+    {
+     "text": "dag",
+     "at": 2,
+     "start": 60.842,
+     "end": 61.242
+    },
+    {
+     "text": "eru",
+     "at": 6,
+     "start": 61.322,
+     "end": 61.482
+    },
+    {
+     "text": "líka",
+     "at": 10,
+     "start": 61.562,
+     "end": 61.882
+    },
+    {
+     "text": "jólatónleikar",
+     "at": 15,
+     "start": 61.922,
+     "end": 62.842
+    },
+    {
+     "text": "á",
+     "at": 29,
+     "start": 63.002,
+     "end": 63.082
+    },
+    {
+     "text": "Akureyri",
+     "at": 31,
+     "start": 63.162,
+     "end": 64.242
+    },
+    {
+     "text": "Þar",
+     "at": 41,
+     "start": 64.282,
+     "end": 64.522
+    },
+    {
+     "text": "syngja",
+     "at": 45,
+     "start": 64.602,
+     "end": 65.082
+    },
+    {
+     "text": "KK",
+     "at": 52,
+     "start": 65.162,
+     "end": 65.922
+    },
+    {
+     "text": "Mugison",
+     "at": 56,
+     "start": 65.962,
+     "end": 66.762
+    },
+    {
+     "text": "og",
+     "at": 64,
+     "start": 66.842,
+     "end": 66.922
+    },
+    {
+     "text": "Jón",
+     "at": 67,
+     "start": 67.002,
+     "end": 67.242
+    },
+    {
+     "text": "Jónsson",
+     "at": 71,
+     "start": 67.322,
+     "end": 68.602
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "lang": "is",
+   "text": "Fimm orð dagsins.",
+   "translation": "Five words of the day.",
+   "start": 68.859,
+   "end": 71.131,
+   "words": [
+    {
+     "text": "Fimm",
+     "at": 0,
+     "start": 68.859,
+     "end": 69.259
+    },
+    {
+     "text": "orð",
+     "at": 5,
+     "start": 69.339,
+     "end": 69.739
+    },
+    {
+     "text": "dagsins",
+     "at": 9,
+     "start": 69.819,
+     "end": 71.099
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "lang": "is",
+   "text": "Fyrsta orðið er karlkynsorð.",
+   "translation": "The first word is a masculine noun.",
+   "start": 71.419,
+   "end": 74.266,
+   "words": [
+    {
+     "text": "Fyrsta",
+     "at": 0,
+     "start": 71.419,
+     "end": 71.899
+    },
+    {
+     "text": "orðið",
+     "at": 7,
+     "start": 71.979,
+     "end": 72.459
+    },
+    {
+     "text": "er",
+     "at": 13,
+     "start": 72.539,
+     "end": 72.619
+    },
+    {
+     "text": "karlkynsorð",
+     "at": 16,
+     "start": 72.699,
+     "end": 74.219
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "lang": "is",
+   "text": "kuldi",
+   "translation": "cold",
+   "start": 74.553,
+   "end": 75.468,
+   "words": [
+    {
+     "text": "kuldi",
+     "at": 0,
+     "start": 74.553,
+     "end": 75.513
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "lang": "en",
+   "text": "Cold, coldness.",
+   "translation": "Cold, coldness.",
+   "start": 75.912,
+   "end": 78.184,
+   "words": [
+    {
+     "text": "Cold",
+     "at": 0,
+     "start": 75.912,
+     "end": 76.952
+    },
+    {
+     "text": "coldness",
+     "at": 6,
+     "start": 77.192,
+     "end": 78.232
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "lang": "is",
+   "text": "Það er mikill kuldi í dag.",
+   "translation": "It is very cold today.",
+   "start": 78.629,
+   "end": 81.058,
+   "words": [
+    {
+     "text": "Það",
+     "at": 0,
+     "start": 78.629,
+     "end": 78.829
+    },
+    {
+     "text": "er",
+     "at": 4,
+     "start": 78.869,
+     "end": 79.029
+    },
+    {
+     "text": "mikill",
+     "at": 7,
+     "start": 79.109,
+     "end": 79.589
+    },
+    {
+     "text": "kuldi",
+     "at": 14,
+     "start": 79.669,
+     "end": 80.229
+    },
+    {
+     "text": "í",
+     "at": 20,
+     "start": 80.309,
+     "end": 80.389
+    },
+    {
+     "text": "dag",
+     "at": 22,
+     "start": 80.589,
+     "end": 81.109
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "lang": "en",
+   "text": "It is very cold today.",
+   "translation": "It is very cold today.",
+   "start": 81.502,
+   "end": 83.618,
+   "words": [
+    {
+     "text": "It",
+     "at": 0,
+     "start": 81.502,
+     "end": 81.662
+    },
+    {
+     "text": "is",
+     "at": 3,
+     "start": 81.782,
+     "end": 81.902
+    },
+    {
+     "text": "very",
+     "at": 6,
+     "start": 82.142,
+     "end": 82.462
+    },
+    {
+     "text": "cold",
+     "at": 11,
+     "start": 82.542,
+     "end": 82.862
+    },
+    {
+     "text": "today",
+     "at": 16,
+     "start": 83.102,
+     "end": 83.582
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "lang": "is",
+   "text": "Annað orðið er hvorugkynsorð.",
+   "translation": "The second word is a neuter noun.",
+   "start": 84.062,
+   "end": 86.988,
+   "words": [
+    {
+     "text": "Annað",
+     "at": 0,
+     "start": 84.062,
+     "end": 84.462
+    },
+    {
+     "text": "orðið",
+     "at": 6,
+     "start": 84.542,
+     "end": 85.022
+    },
+    {
+     "text": "er",
+     "at": 12,
+     "start": 85.182,
+     "end": 85.262
+    },
+    {
+     "text": "hvorugkynsorð",
+     "at": 15,
+     "start": 85.502,
+     "end": 86.942
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "lang": "is",
+   "text": "él",
+   "translation": "snow shower",
+   "start": 87.275,
+   "end": 88.111,
+   "words": [
+    {
+     "text": "él",
+     "at": 0,
+     "start": 87.275,
+     "end": 88.155
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "lang": "en",
+   "text": "A snow shower.",
+   "translation": "A snow shower.",
+   "start": 88.555,
+   "end": 89.861,
+   "words": [
+    {
+     "text": "A",
+     "at": 0,
+     "start": 88.555,
+     "end": 88.715
+    },
+    {
+     "text": "snow",
+     "at": 2,
+     "start": 88.795,
+     "end": 89.035
+    },
+    {
+     "text": "shower",
+     "at": 7,
+     "start": 89.115,
+     "end": 89.915
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "lang": "is",
+   "text": "Í kvöld koma nokkur él.",
+   "translation": "This evening there will be a few snow showers.",
+   "start": 90.305,
+   "end": 92.421,
+   "words": [
+    {
+     "text": "Í",
+     "at": 0,
+     "start": 90.305,
+     "end": 90.465
+    },
+    {
+     "text": "kvöld",
+     "at": 2,
+     "start": 90.545,
+     "end": 90.945
+    },
+    {
+     "text": "koma",
+     "at": 8,
+     "start": 91.025,
+     "end": 91.265
+    },
+    {
+     "text": "nokkur",
+     "at": 13,
+     "start": 91.305,
+     "end": 91.665
+    },
+    {
+     "text": "él",
+     "at": 20,
+     "start": 91.745,
+     "end": 92.385
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "lang": "en",
+   "text": "This evening there will be a few snow showers.",
+   "translation": "This evening there will be a few snow showers.",
+   "start": 92.865,
+   "end": 95.869,
+   "words": [
+    {
+     "text": "This",
+     "at": 0,
+     "start": 92.865,
+     "end": 93.105
+    },
+    {
+     "text": "evening",
+     "at": 5,
+     "start": 93.185,
+     "end": 93.585
+    },
+    {
+     "text": "there",
+     "at": 13,
+     "start": 93.745,
+     "end": 93.905
+    },
+    {
+     "text": "will",
+     "at": 19,
+     "start": 93.985,
+     "end": 94.065
+    },
+    {
+     "text": "be",
+     "at": 24,
+     "start": 94.105,
+     "end": 94.145
+    },
+    {
+     "text": "a",
+     "at": 27,
+     "start": 94.225,
+     "end": 94.385
+    },
+    {
+     "text": "few",
+     "at": 29,
+     "start": 94.505,
+     "end": 94.625
+    },
+    {
+     "text": "snow",
+     "at": 33,
+     "start": 94.705,
+     "end": 94.945
+    },
+    {
+     "text": "showers",
+     "at": 38,
+     "start": 95.025,
+     "end": 95.905
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "lang": "is",
+   "text": "Þriðja orðið er kvenkynsorð.",
+   "translation": "The third word is a feminine noun.",
+   "start": 96.313,
+   "end": 99.004,
+   "words": [
+    {
+     "text": "Þriðja",
+     "at": 0,
+     "start": 96.313,
+     "end": 96.793
+    },
+    {
+     "text": "orðið",
+     "at": 7,
+     "start": 96.873,
+     "end": 97.353
+    },
+    {
+     "text": "er",
+     "at": 13,
+     "start": 97.513,
+     "end": 97.673
+    },
+    {
+     "text": "kvenkynsorð",
+     "at": 16,
+     "start": 97.753,
+     "end": 98.953
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "lang": "is",
+   "text": "björgun",
+   "translation": "rescue",
+   "start": 99.291,
+   "end": 100.362,
+   "words": [
+    {
+     "text": "björgun",
+     "at": 0,
+     "start": 99.291,
+     "end": 100.411
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "lang": "en",
+   "text": "Rescue.",
+   "translation": "Rescue.",
+   "start": 100.807,
+   "end": 101.799,
+   "words": [
+    {
+     "text": "Rescue",
+     "at": 0,
+     "start": 100.807,
+     "end": 101.847
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "lang": "is",
+   "text": "Þyrlan er notuð við björgun.",
+   "translation": "The helicopter is used for rescue.",
+   "start": 102.243,
+   "end": 104.829,
+   "words": [
+    {
+     "text": "Þyrlan",
+     "at": 0,
+     "start": 102.243,
+     "end": 102.963
+    },
+    {
+     "text": "er",
+     "at": 7,
+     "start": 103.043,
+     "end": 103.123
+    },
+    {
+     "text": "notuð",
+     "at": 10,
+     "start": 103.203,
+     "end": 103.603
+    },
+    {
+     "text": "við",
+     "at": 16,
+     "start": 103.683,
+     "end": 103.923
+    },
+    {
+     "text": "björgun",
+     "at": 20,
+     "start": 103.963,
+     "end": 104.883
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "lang": "en",
+   "text": "The helicopter is used for rescue.",
+   "translation": "The helicopter is used for rescue.",
+   "start": 105.273,
+   "end": 107.781,
+   "words": [
+    {
+     "text": "The",
+     "at": 0,
+     "start": 105.273,
+     "end": 105.433
+    },
+    {
+     "text": "helicopter",
+     "at": 4,
+     "start": 105.513,
+     "end": 106.073
+    },
+    {
+     "text": "is",
+     "at": 15,
+     "start": 106.233,
+     "end": 106.393
+    },
+    {
+     "text": "used",
+     "at": 18,
+     "start": 106.473,
+     "end": 106.713
+    },
+    {
+     "text": "for",
+     "at": 23,
+     "start": 106.793,
+     "end": 106.873
+    },
+    {
+     "text": "rescue",
+     "at": 27,
+     "start": 106.953,
+     "end": 107.833
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "lang": "is",
+   "text": "Fjórða orðið er líka kvenkynsorð.",
+   "translation": "The fourth word is also a feminine noun.",
+   "start": 108.225,
+   "end": 111.151,
+   "words": [
+    {
+     "text": "Fjórða",
+     "at": 0,
+     "start": 108.225,
+     "end": 108.705
+    },
+    {
+     "text": "orðið",
+     "at": 7,
+     "start": 108.785,
+     "end": 109.345
+    },
+    {
+     "text": "er",
+     "at": 13,
+     "start": 109.425,
+     "end": 109.505
+    },
+    {
+     "text": "líka",
+     "at": 16,
+     "start": 109.585,
+     "end": 109.905
+    },
+    {
+     "text": "kvenkynsorð",
+     "at": 21,
+     "start": 109.985,
+     "end": 111.105
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "lang": "is",
+   "text": "sveitarstjórn",
+   "translation": "municipal council",
+   "start": 111.438,
+   "end": 112.927,
+   "words": [
+    {
+     "text": "sveitarstjórn",
+     "at": 0,
+     "start": 111.438,
+     "end": 112.958
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "lang": "en",
+   "text": "Municipal council.",
+   "translation": "Municipal council.",
+   "start": 113.371,
+   "end": 114.939,
+   "words": [
+    {
+     "text": "Municipal",
+     "at": 0,
+     "start": 113.371,
+     "end": 114.011
+    },
+    {
+     "text": "council",
+     "at": 10,
+     "start": 114.091,
+     "end": 114.971
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "lang": "is",
+   "text": "Sveitarstjórnin heldur fund í dag.",
+   "translation": "The municipal council is holding a meeting today.",
+   "start": 115.383,
+   "end": 117.891,
+   "words": [
+    {
+     "text": "Sveitarstjórnin",
+     "at": 0,
+     "start": 115.383,
+     "end": 116.423
+    },
+    {
+     "text": "heldur",
+     "at": 16,
+     "start": 116.543,
+     "end": 116.743
+    },
+    {
+     "text": "fund",
+     "at": 23,
+     "start": 116.823,
+     "end": 117.143
+    },
+    {
+     "text": "í",
+     "at": 28,
+     "start": 117.183,
+     "end": 117.223
+    },
+    {
+     "text": "dag",
+     "at": 30,
+     "start": 117.423,
+     "end": 117.943
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "lang": "en",
+   "text": "The municipal council is holding a meeting today.",
+   "translation": "The municipal council is holding a meeting today.",
+   "start": 118.335,
+   "end": 121.26,
+   "words": [
+    {
+     "text": "The",
+     "at": 0,
+     "start": 118.335,
+     "end": 118.495
+    },
+    {
+     "text": "municipal",
+     "at": 4,
+     "start": 118.628,
+     "end": 118.975
+    },
+    {
+     "text": "council",
+     "at": 14,
+     "start": 119.055,
+     "end": 119.615
+    },
+    {
+     "text": "is",
+     "at": 22,
+     "start": 119.695,
+     "end": 119.855
+    },
+    {
+     "text": "holding",
+     "at": 25,
+     "start": 120.015,
+     "end": 120.175
+    },
+    {
+     "text": "a",
+     "at": 33,
+     "start": 120.202,
+     "end": 120.228
+    },
+    {
+     "text": "meeting",
+     "at": 35,
+     "start": 120.255,
+     "end": 120.575
+    },
+    {
+     "text": "today",
+     "at": 43,
+     "start": 120.775,
+     "end": 121.295
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "lang": "is",
+   "text": "Fimmta orðið er sögn.",
+   "translation": "The fifth word is a verb.",
+   "start": 121.704,
+   "end": 123.977,
+   "words": [
+    {
+     "text": "Fimmta",
+     "at": 0,
+     "start": 121.704,
+     "end": 122.184
+    },
+    {
+     "text": "orðið",
+     "at": 7,
+     "start": 122.264,
+     "end": 122.744
+    },
+    {
+     "text": "er",
+     "at": 13,
+     "start": 122.904,
+     "end": 123.064
+    },
+    {
+     "text": "sögn",
+     "at": 16,
+     "start": 123.224,
+     "end": 123.944
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "lang": "is",
+   "text": "að hlaupa",
+   "translation": "to run",
+   "start": 124.264,
+   "end": 125.492,
+   "words": [
+    {
+     "text": "að",
+     "at": 0,
+     "start": 124.264,
+     "end": 124.424
+    },
+    {
+     "text": "hlaupa",
+     "at": 3,
+     "start": 124.584,
+     "end": 125.544
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "lang": "en",
+   "text": "To run.",
+   "translation": "To run.",
+   "start": 125.936,
+   "end": 126.929,
+   "words": [
+    {
+     "text": "To",
+     "at": 0,
+     "start": 125.936,
+     "end": 126.176
+    },
+    {
+     "text": "run",
+     "at": 3,
+     "start": 126.256,
+     "end": 126.976
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "lang": "is",
+   "text": "Ég ætla að hlaupa í dag.",
+   "translation": "I am going to run today.",
+   "start": 127.373,
+   "end": 129.332,
+   "words": [
+    {
+     "text": "Ég",
+     "at": 0,
+     "start": 127.373,
+     "end": 127.533
+    },
+    {
+     "text": "ætla",
+     "at": 3,
+     "start": 127.613,
+     "end": 127.853
+    },
+    {
+     "text": "að",
+     "at": 8,
+     "start": 127.906,
+     "end": 128.013
+    },
+    {
+     "text": "hlaupa",
+     "at": 11,
+     "start": 128.066,
+     "end": 128.493
+    },
+    {
+     "text": "í",
+     "at": 18,
+     "start": 128.573,
+     "end": 128.653
+    },
+    {
+     "text": "dag",
+     "at": 20,
+     "start": 128.853,
+     "end": 129.373
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "lang": "en",
+   "text": "I am going to run today.",
+   "translation": "I am going to run today.",
+   "start": 129.776,
+   "end": 131.657,
+   "words": [
+    {
+     "text": "I",
+     "at": 0,
+     "start": 129.776,
+     "end": 130.016
+    },
+    {
+     "text": "am",
+     "at": 2,
+     "start": 130.096,
+     "end": 130.176
+    },
+    {
+     "text": "going",
+     "at": 5,
+     "start": 130.256,
+     "end": 130.496
+    },
+    {
+     "text": "to",
+     "at": 11,
+     "start": 130.576,
+     "end": 130.656
+    },
+    {
+     "text": "run",
+     "at": 14,
+     "start": 130.736,
+     "end": 130.976
+    },
+    {
+     "text": "today",
+     "at": 18,
+     "start": 131.176,
+     "end": 131.696
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "lang": "is",
+   "text": "Setning dagsins.",
+   "translation": "Sentence of the day.",
+   "start": 132.101,
+   "end": 133.59,
+   "words": [
+    {
+     "text": "Setning",
+     "at": 0,
+     "start": 132.101,
+     "end": 132.581
+    },
+    {
+     "text": "dagsins",
+     "at": 8,
+     "start": 132.661,
+     "end": 133.541
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "lang": "is",
+   "text": "Ég ætla að klæða mig vel í dag.",
+   "translation": "I am going to dress warmly today.",
+   "start": 133.878,
+   "end": 136.229,
+   "words": [
+    {
+     "text": "Ég",
+     "at": 0,
+     "start": 133.878,
+     "end": 134.038
+    },
+    {
+     "text": "ætla",
+     "at": 3,
+     "start": 134.118,
+     "end": 134.278
+    },
+    {
+     "text": "að",
+     "at": 8,
+     "start": 134.358,
+     "end": 134.438
+    },
+    {
+     "text": "klæða",
+     "at": 11,
+     "start": 134.518,
+     "end": 134.838
+    },
+    {
+     "text": "mig",
+     "at": 17,
+     "start": 134.918,
+     "end": 135.078
+    },
+    {
+     "text": "vel",
+     "at": 21,
+     "start": 135.158,
+     "end": 135.398
+    },
+    {
+     "text": "í",
+     "at": 25,
+     "start": 135.478,
+     "end": 135.558
+    },
+    {
+     "text": "dag",
+     "at": 27,
+     "start": 135.758,
+     "end": 136.278
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "lang": "en",
+   "text": "I am going to dress warmly today.",
+   "translation": "I am going to dress warmly today.",
+   "start": 136.673,
+   "end": 139.102,
+   "words": [
+    {
+     "text": "I",
+     "at": 0,
+     "start": 136.673,
+     "end": 136.913
+    },
+    {
+     "text": "am",
+     "at": 2,
+     "start": 136.993,
+     "end": 137.073
+    },
+    {
+     "text": "going",
+     "at": 5,
+     "start": 137.193,
+     "end": 137.313
+    },
+    {
+     "text": "to",
+     "at": 11,
+     "start": 137.353,
+     "end": 137.393
+    },
+    {
+     "text": "dress",
+     "at": 14,
+     "start": 137.473,
+     "end": 137.713
+    },
+    {
+     "text": "warmly",
+     "at": 20,
+     "start": 137.873,
+     "end": 138.273
+    },
+    {
+     "text": "today",
+     "at": 27,
+     "start": 138.353,
+     "end": 139.153
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "lang": "is",
+   "text": "Ég ætla að klæða mig vel í dag.",
+   "translation": "I am going to dress warmly today.",
+   "start": 139.546,
+   "end": 141.897,
+   "words": [
+    {
+     "text": "Ég",
+     "at": 0,
+     "start": 139.546,
+     "end": 139.786
+    },
+    {
+     "text": "ætla",
+     "at": 3,
+     "start": 139.826,
+     "end": 140.026
+    },
+    {
+     "text": "að",
+     "at": 8,
+     "start": 140.079,
+     "end": 140.186
+    },
+    {
+     "text": "klæða",
+     "at": 11,
+     "start": 140.266,
+     "end": 140.586
+    },
+    {
+     "text": "mig",
+     "at": 17,
+     "start": 140.626,
+     "end": 140.826
+    },
+    {
+     "text": "vel",
+     "at": 21,
+     "start": 140.986,
+     "end": 141.146
+    },
+    {
+     "text": "í",
+     "at": 25,
+     "start": 141.186,
+     "end": 141.226
+    },
+    {
+     "text": "dag",
+     "at": 27,
+     "start": 141.306,
+     "end": 141.866
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "lang": "is",
+   "text": "Orðasambönd dagsins.",
+   "translation": "Phrases of the day.",
+   "start": 142.184,
+   "end": 144.379,
+   "words": [
+    {
+     "text": "Orðasambönd",
+     "at": 0,
+     "start": 142.184,
+     "end": 143.064
+    },
+    {
+     "text": "dagsins",
+     "at": 12,
+     "start": 143.144,
+     "end": 144.344
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "lang": "is",
+   "text": "ég ætla að",
+   "translation": "I am going to",
+   "start": 144.666,
+   "end": 146.233,
+   "words": [
+    {
+     "text": "ég",
+     "at": 0,
+     "start": 144.666,
+     "end": 144.986
+    },
+    {
+     "text": "ætla",
+     "at": 3,
+     "start": 145.146,
+     "end": 145.546
+    },
+    {
+     "text": "að",
+     "at": 8,
+     "start": 145.626,
+     "end": 146.266
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "lang": "en",
+   "text": "I am going to.",
+   "translation": "I am going to.",
+   "start": 146.678,
+   "end": 148.323,
+   "words": [
+    {
+     "text": "I",
+     "at": 0,
+     "start": 146.678,
+     "end": 146.918
+    },
+    {
+     "text": "am",
+     "at": 2,
+     "start": 147.078,
+     "end": 147.318
+    },
+    {
+     "text": "going",
+     "at": 5,
+     "start": 147.398,
+     "end": 147.718
+    },
+    {
+     "text": "to",
+     "at": 11,
+     "start": 147.878,
+     "end": 148.358
+    }
+   ]
+  },
+  {
+   "index": 43,
+   "lang": "is",
+   "text": "að klæða sig vel",
+   "translation": "to dress warmly",
+   "start": 148.767,
+   "end": 150.57,
+   "words": [
+    {
+     "text": "að",
+     "at": 0,
+     "start": 148.767,
+     "end": 149.007
+    },
+    {
+     "text": "klæða",
+     "at": 3,
+     "start": 149.127,
+     "end": 149.487
+    },
+    {
+     "text": "sig",
+     "at": 9,
+     "start": 149.567,
+     "end": 149.807
+    },
+    {
+     "text": "vel",
+     "at": 13,
+     "start": 149.887,
+     "end": 150.607
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "lang": "en",
+   "text": "To dress warmly.",
+   "translation": "To dress warmly.",
+   "start": 151.014,
+   "end": 152.503,
+   "words": [
+    {
+     "text": "To",
+     "at": 0,
+     "start": 151.014,
+     "end": 151.174
+    },
+    {
+     "text": "dress",
+     "at": 3,
+     "start": 151.254,
+     "end": 151.574
+    },
+    {
+     "text": "warmly",
+     "at": 9,
+     "start": 151.654,
+     "end": 152.534
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "lang": "is",
+   "text": "í dag",
+   "translation": "today",
+   "start": 152.947,
+   "end": 153.861,
+   "words": [
+    {
+     "text": "í",
+     "at": 0,
+     "start": 152.947,
+     "end": 153.107
+    },
+    {
+     "text": "dag",
+     "at": 2,
+     "start": 153.347,
+     "end": 153.907
+    }
+   ]
+  },
+  {
+   "index": 46,
+   "lang": "en",
+   "text": "Today.",
+   "translation": "Today.",
+   "start": 154.305,
+   "end": 155.063,
+   "words": [
+    {
+     "text": "Today",
+     "at": 0,
+     "start": 154.305,
+     "end": 155.105
+    }
+   ]
+  },
+  {
+   "index": 47,
+   "lang": "is",
+   "text": "Eigðu góðan laugardag og klæddu þig vel! Bless bless.",
+   "translation": "Have a good Saturday and dress warmly! Bye bye.",
+   "start": 155.507,
+   "end": 159.713,
+   "words": [
+    {
+     "text": "Eigðu",
+     "at": 0,
+     "start": 155.507,
+     "end": 155.827
+    },
+    {
+     "text": "góðan",
+     "at": 6,
+     "start": 155.907,
+     "end": 156.227
+    },
+    {
+     "text": "laugardag",
+     "at": 12,
+     "start": 156.307,
+     "end": 156.947
+    },
+    {
+     "text": "og",
+     "at": 22,
+     "start": 157.107,
+     "end": 157.267
+    },
+    {
+     "text": "klæddu",
+     "at": 25,
+     "start": 157.347,
+     "end": 157.747
+    },
+    {
+     "text": "þig",
+     "at": 32,
+     "start": 157.787,
+     "end": 157.907
+    },
+    {
+     "text": "vel",
+     "at": 36,
+     "start": 157.987,
+     "end": 158.787
+    },
+    {
+     "text": "Bless",
+     "at": 41,
+     "start": 158.827,
+     "end": 159.027
+    },
+    {
+     "text": "bless",
+     "at": 47,
+     "start": 159.107,
+     "end": 159.747
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,408 @@
+{
+  "title": "Jólamarkaðir og eldvarnir",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn og velkomin í Dagrenningu frá Húsavík.",
+      "translation": "Good morning and welcome to Dagrenning from Húsavík."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er mánudagur, þrítugasti nóvember. Klukkan er rúmlega hálf sjö.",
+      "translation": "Today is Monday, the thirtieth of November. It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Núna er rigning og þriggja stiga hiti. Um klukkan átta kemur slydda.",
+      "translation": "Right now it is raining and three degrees. Around eight o'clock there will be sleet."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Um klukkan tíu byrjar að snjóa lítillega. Eftir hádegi er alskýjað.",
+      "translation": "Around ten o'clock it starts to snow a little. In the afternoon it is overcast."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Hitinn verður á bilinu núll til þrjár gráður. Vindurinn er hægur. Það getur snjóað aftur um klukkan sex í kvöld.",
+      "translation": "The temperature will be between zero and three degrees. The wind is light. It may snow again around six this evening."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp klukkan sjö mínútur í ellefu og sest rétt eftir klukkan þrjú.",
+      "translation": "The sun rises at seven minutes to eleven and sets just after three o'clock."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Jólamarkaður verður á Ráðhústorgi á Akureyri um helgina. Á laugardaginn, fimmta desember, er hann opinn frá klukkan tvö til sex. Á sunnudaginn, sjötta desember, er hann opinn frá klukkan tvö til fimm. Það er ókeypis.",
+      "translation": "There will be a Christmas market on Ráðhústorg in Akureyri this weekend. On Saturday, the fifth of December, it is open from two to six. On Sunday, the sixth of December, it is open from two to five. It is free."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Það er líka jólamarkaður í Skjólbrekku á laugardaginn og sunnudaginn, fimmta og sjötta desember.",
+      "translation": "There is also a Christmas market in Skjólbrekka on Saturday and Sunday, the fifth and sixth of December."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Á aðventunni eru kerti og ljósaseríur í mörgum húsum. Þá er mikilvægt að gæta að eldvörnum. Reykskynjari, slökkvitæki og eldvarnateppi geta skipt miklu máli.",
+      "translation": "During Advent there are candles and strings of lights in many homes. Then it is important to take care with fire safety. A smoke detector, a fire extinguisher and a fire blanket can make a big difference."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Og það er allt í lagi að hætta að nota gömlu jólaseríuna.",
+      "translation": "And it is fine to stop using the old string of Christmas lights."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er karlkynsorð.",
+      "translation": "The first word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "reykskynjari",
+      "translation": "smoke detector"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A smoke detector.",
+      "translation": "A smoke detector."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Reykskynjarinn er í eldhúsinu.",
+      "translation": "The smoke detector is in the kitchen."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The smoke detector is in the kitchen.",
+      "translation": "The smoke detector is in the kitchen."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er hvorugkynsorð.",
+      "translation": "The second word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "slökkvitæki",
+      "translation": "fire extinguisher"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A fire extinguisher.",
+      "translation": "A fire extinguisher."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Við eigum slökkvitæki heima.",
+      "translation": "We have a fire extinguisher at home."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "We have a fire extinguisher at home.",
+      "translation": "We have a fire extinguisher at home."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er líka hvorugkynsorð.",
+      "translation": "The third word is also a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "kerti",
+      "translation": "candle"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A candle.",
+      "translation": "A candle."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Kertið er á borðinu.",
+      "translation": "The candle is on the table."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The candle is on the table.",
+      "translation": "The candle is on the table."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er kvenkynsorð.",
+      "translation": "The fourth word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "ljósasería",
+      "translation": "string of lights"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A string of lights.",
+      "translation": "A string of lights."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ljósaserían er gömul.",
+      "translation": "The string of lights is old."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The string of lights is old.",
+      "translation": "The string of lights is old."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að athuga",
+      "translation": "to check"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To check.",
+      "translation": "To check."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég ætla að athuga veðrið.",
+      "translation": "I am going to check the weather."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I am going to check the weather.",
+      "translation": "I am going to check the weather."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Farðu varlega, það er hált úti.",
+      "translation": "Be careful, it is slippery outside."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Be careful, it is slippery outside.",
+      "translation": "Be careful, it is slippery outside."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Farðu varlega, það er hált úti.",
+      "translation": "Be careful, it is slippery outside."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "farðu varlega",
+      "translation": "be careful"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Be careful.",
+      "translation": "Be careful."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "það er hált",
+      "translation": "it is slippery"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "It is slippery.",
+      "translation": "It is slippery."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "úti",
+      "translation": "outside"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Outside.",
+      "translation": "Outside."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Farðu varlega og eigðu góðan mánudag! Bless bless.",
+      "translation": "Be careful and have a good Monday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "reykskynjari",
+      "english": "smoke detector"
+    },
+    {
+      "icelandic": "slökkvitæki",
+      "english": "fire extinguisher"
+    },
+    {
+      "icelandic": "kerti",
+      "english": "candle"
+    },
+    {
+      "icelandic": "ljósasería",
+      "english": "string of lights"
+    },
+    {
+      "icelandic": "að athuga",
+      "english": "to check"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Farðu varlega, það er hált úti.",
+    "english": "Be careful, it is slippery outside."
+  },
+  "phrases": [
+    {
+      "icelandic": "farðu varlega",
+      "english": "be careful"
+    },
+    {
+      "icelandic": "það er hált",
+      "english": "it is slippery"
+    },
+    {
+      "icelandic": "úti",
+      "english": "outside"
+    }
+  ],
+  "news_links": [
+    "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-14",
+    "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-9",
+    "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolamarkadur-i-skjolbrekku-1",
+    "https://www.ruv.is/frettir/innlent/2026-11-29-thad-er-allt-i-lagi-ad-slita-tengslin-vid-gomlu-jolaseriuna-494392/"
+  ]
+}
