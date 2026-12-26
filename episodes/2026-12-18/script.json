@@ -1,0 +1,393 @@
+{
+  "title": "Snjór og frost á föstudegi",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík. Í dag er föstudagurinn átjándi desember. Klukkan er rúmlega hálf sjö.",
+      "translation": "Good morning from Húsavík. Today is Friday the eighteenth of December. It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er lítils háttar snjókoma. Það er hæg norðaustanátt, þrír til fjórir metrar á sekúndu.",
+      "translation": "This morning there is light snow. There is a light northeasterly wind, three to four metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Um tíuleytið verður alskýjað. Eftir hádegi snjóar aftur lítillega. Frost verður ein til tvær gráður í allan dag.",
+      "translation": "Around ten it will be overcast. In the afternoon it will snow lightly again. There will be one to two degrees of frost all day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í kvöld verður vindurinn aðeins meiri, allt að sex metrar á sekúndu.",
+      "translation": "This evening the wind will be a little stronger, up to six metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp klukkan átján mínútur í tólf og sest rétt fyrir hálf þrjú.",
+      "translation": "The sun rises at eighteen minutes to twelve and sets just before half past two."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Byggðarráð Norðurþings hélt síðasta fund fyrir jól í gær. Ráðið samþykkti samning um lóð á Bakka fyrir fyrirtækið Bakkavík landeldi. Sveitarstjórn á eftir að staðfesta samninginn. Þetta er gott fyrir atvinnu á svæðinu.",
+      "translation": "Norðurþing's municipal executive committee held its last meeting before Christmas yesterday. The committee approved an agreement on a plot at Bakki for the company Bakkavík landeldi. The municipal council still has to confirm the agreement. This is good for jobs in the area."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Á morgun, laugardaginn nítjánda desember, er Aðventuhlaup á Húsavík. Það er gaman að hlaupa saman fyrir jólin.",
+      "translation": "Tomorrow, Saturday the nineteenth of December, there is the Advent Run in Húsavík. It is fun to run together before Christmas."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Á morgun eru líka jólatónleikar á Akureyri. Þar syngja KK, Mugison og Jón Jónsson.",
+      "translation": "Tomorrow there is also a Christmas concert in Akureyri. KK, Mugison and Jón Jónsson perform there."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er hvorugkynsorð.",
+      "translation": "The first word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "frost",
+      "translation": "frost"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frost, temperature below zero.",
+      "translation": "Frost, temperature below zero."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það er frost í dag.",
+      "translation": "It is below freezing today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "It is below freezing today.",
+      "translation": "It is below freezing today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er hvorugkynsorð.",
+      "translation": "The second word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "hlaup",
+      "translation": "run"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A run, a race.",
+      "translation": "A run, a race."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hlaupið er á morgun.",
+      "translation": "The run is tomorrow."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The run is tomorrow.",
+      "translation": "The run is tomorrow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er karlkynsorð í fleirtölu.",
+      "translation": "The third word is a masculine noun in the plural."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "tónleikar",
+      "translation": "concert"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A concert.",
+      "translation": "A concert."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Við förum á tónleika í kvöld.",
+      "translation": "We are going to a concert tonight."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "We are going to a concert tonight.",
+      "translation": "We are going to a concert tonight."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er kvenkynsorð.",
+      "translation": "The fourth word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "atvinna",
+      "translation": "employment"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Employment, jobs.",
+      "translation": "Employment, jobs."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Atvinna er mikilvæg fyrir bæinn.",
+      "translation": "Jobs are important for the town."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Jobs are important for the town.",
+      "translation": "Jobs are important for the town."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að samþykkja",
+      "translation": "to approve"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To approve, to agree to.",
+      "translation": "To approve, to agree to."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ráðið samþykkti samninginn.",
+      "translation": "The committee approved the agreement."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The committee approved the agreement.",
+      "translation": "The committee approved the agreement."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég þarf að skafa snjóinn af bílnum.",
+      "translation": "I need to scrape the snow off the car."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I need to scrape the snow off the car.",
+      "translation": "I need to scrape the snow off the car."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Ég þarf að skafa snjóinn af bílnum.",
+      "translation": "I need to scrape the snow off the car."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "ég þarf að",
+      "translation": "I need to"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I need to.",
+      "translation": "I need to."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að skafa",
+      "translation": "to scrape"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To scrape.",
+      "translation": "To scrape."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "af bílnum",
+      "translation": "off the car"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Off the car.",
+      "translation": "Off the car."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan föstudag og góða helgi! Bless bless.",
+      "translation": "Have a good Friday and a good weekend! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "frost",
+      "english": "frost, temperature below zero"
+    },
+    {
+      "icelandic": "hlaup",
+      "english": "a run, a race"
+    },
+    {
+      "icelandic": "tónleikar",
+      "english": "a concert"
+    },
+    {
+      "icelandic": "atvinna",
+      "english": "employment, jobs"
+    },
+    {
+      "icelandic": "að samþykkja",
+      "english": "to approve"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Ég þarf að skafa snjóinn af bílnum.",
+    "english": "I need to scrape the snow off the car."
+  },
+  "phrases": [
+    {
+      "icelandic": "ég þarf að",
+      "english": "I need to"
+    },
+    {
+      "icelandic": "að skafa",
+      "english": "to scrape"
+    },
+    {
+      "icelandic": "af bílnum",
+      "english": "off the car"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/sidasti-fundur-byggdarrads-nordurthings-fyrir-jol-var-haldinn-i-dag",
+    "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/adventuhlaup-a-husavik",
+    "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/kk-mugison-jon-jonsson-jolatonleiakr"
+  ]
+}

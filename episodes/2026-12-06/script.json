@@ -1,0 +1,386 @@
+{
+  "title": "Jólatorg og heiðskír himinn",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík. Í dag er sunnudagur, sjötti desember. Klukkan er um hálf sjö.",
+      "translation": "Good morning from Húsavík. Today is Sunday, the sixth of December. It is about half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Núna er alskýjað og sjö gráðu hiti. Það er suðvestanátt, tíu metrar á sekúndu. Milli klukkan átta og níu er lítils háttar rigning.",
+      "translation": "Right now it is overcast and seven degrees. There is a southwesterly wind, ten metres per second. Between eight and nine o'clock there is light rain."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Upp úr hádegi verður heiðskírt. Hitinn verður þrjár til fjórar gráður. Síðdegis er vestanátt, átta til tíu metrar á sekúndu. Í kvöld kemur aftur lítils háttar rigning.",
+      "translation": "From midday it will be clear. The temperature will be three to four degrees. In the afternoon there is a westerly wind, eight to ten metres per second. This evening light rain comes again."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp fjórtán mínútur yfir ellefu. Hún sest fjórtán mínútur í þrjú.",
+      "translation": "The sun rises at fourteen minutes past eleven. It sets at fourteen minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Minnum á Jólatorgið á Ráðhústorgi á Akureyri í dag. Það er opið frá klukkan tvö til fimm. Aðgangur er ókeypis og það er gaman fyrir börnin.",
+      "translation": "A reminder about the Christmas market on Ráðhústorg in Akureyri today. It is open from two to five o'clock. Entry is free and there is fun for the children."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Íslenska kvennalandsliðið í fótbolta sigraði Portúgal í gærkvöldi. Liðið keppir á heimsmeistaramótinu í fyrsta sinn.",
+      "translation": "The Icelandic women's national football team beat Portugal last night. The team will play at the World Cup for the first time."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Jólasveinarnir þrettán hittust í Dimmuborgum í gær. Þeir fara þangað á hverju ári á leið í jólabaðið í Jarðböðunum. Þeir tóku á móti gestum.",
+      "translation": "The thirteen Yule Lads met in Dimmuborgir yesterday. They go there every year on their way to the Christmas bath at the Nature Baths. They welcomed visitors."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er kvenkynsorð.",
+      "translation": "The first word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "vestanátt",
+      "translation": "westerly wind"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Westerly wind.",
+      "translation": "Westerly wind."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Síðdegis er vestanátt.",
+      "translation": "In the afternoon there is a westerly wind."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "In the afternoon there is a westerly wind.",
+      "translation": "In the afternoon there is a westerly wind."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er sögn.",
+      "translation": "The second word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að sigra",
+      "translation": "to win, to beat"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To win, to beat.",
+      "translation": "To win, to beat."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ísland sigraði Portúgal.",
+      "translation": "Iceland beat Portugal."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Iceland beat Portugal.",
+      "translation": "Iceland beat Portugal."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er karlkynsorð.",
+      "translation": "The third word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "fyrirliði",
+      "translation": "captain"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Captain.",
+      "translation": "Captain."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Glódís er fyrirliði liðsins.",
+      "translation": "Glódís is the captain of the team."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Glódís is the captain of the team.",
+      "translation": "Glódís is the captain of the team."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er karlkynsorð.",
+      "translation": "The fourth word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "bróðir",
+      "translation": "brother"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Brother.",
+      "translation": "Brother."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Jólasveinarnir eru þrettán bræður.",
+      "translation": "The Yule Lads are thirteen brothers."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The Yule Lads are thirteen brothers.",
+      "translation": "The Yule Lads are thirteen brothers."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að hittast",
+      "translation": "to meet each other"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To meet each other.",
+      "translation": "To meet each other."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Við hittumst á morgun.",
+      "translation": "We meet tomorrow."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "We meet tomorrow.",
+      "translation": "We meet tomorrow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Eigum við að fara á jólamarkaðinn í dag?",
+      "translation": "Shall we go to the Christmas market today?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Shall we go to the Christmas market today?",
+      "translation": "Shall we go to the Christmas market today?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigum við að fara á jólamarkaðinn í dag?",
+      "translation": "Shall we go to the Christmas market today?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Eigum við að",
+      "translation": "Shall we"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Shall we.",
+      "translation": "Shall we."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "fara á",
+      "translation": "go to"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Go to.",
+      "translation": "Go to."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "í dag",
+      "translation": "today"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Today.",
+      "translation": "Today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan sunnudag! Bless bless.",
+      "translation": "Have a good Sunday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "vestanátt",
+      "english": "westerly wind"
+    },
+    {
+      "icelandic": "að sigra",
+      "english": "to win, to beat"
+    },
+    {
+      "icelandic": "fyrirliði",
+      "english": "captain"
+    },
+    {
+      "icelandic": "bróðir",
+      "english": "brother"
+    },
+    {
+      "icelandic": "að hittast",
+      "english": "to meet each other"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Eigum við að fara á jólamarkaðinn í dag?",
+    "english": "Shall we go to the Christmas market today?"
+  },
+  "phrases": [
+    {
+      "icelandic": "Eigum við að",
+      "english": "Shall we"
+    },
+    {
+      "icelandic": "fara á",
+      "english": "go to"
+    },
+    {
+      "icelandic": "í dag",
+      "english": "today"
+    }
+  ],
+  "news_links": [
+    "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-9",
+    "https://www.ruv.is/frettir/ithrottir/2026-12-05-thetta-var-orugglega-minn-seinasti-sens-495196/",
+    "https://www.ruv.is/frettir/innlent/2026-12-05-jolasveinarnir-hittust-i-dimmuborgum-fyrir-jolabadid-495169/"
+  ]
+}

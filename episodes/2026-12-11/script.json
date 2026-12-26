@@ -1,0 +1,368 @@
+{
+  "title": "Hljóður föstudagur í desember",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík. Í dag er föstudagur, ellefti desember. Klukkan er um hálf sjö.",
+      "translation": "Good morning from Húsavík. Today is Friday, the eleventh of December. It is about half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Núna í morgun er alskýjað. Hitinn er ein gráða. Vindurinn er hægur, úr suðaustri.",
+      "translation": "This morning it is overcast. The temperature is one degree. The wind is light, from the southeast."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag verður líka alskýjað. Hitinn verður um eina gráðu allan daginn. Það verður hægur vindur og logn í kvöld. Það verður hvorki rigning né snjór.",
+      "translation": "Today it will also be overcast. The temperature will be about one degree all day. There will be a light wind, and calm this evening. There will be neither rain nor snow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp klukkan ellefu tuttugu og átta. Hún sest klukkan fjórtán þrjátíu og sex.",
+      "translation": "The sun rises at eleven twenty-eight. It sets at fourteen thirty-six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Minnum á að Vitringarnir þrír eru í Hofi á Akureyri í kvöld. Þetta er jólagrín og tónlist. Sýningin byrjar klukkan sjö, og hún er líka á laugardag og sunnudag.",
+      "translation": "A reminder that Vitringarnir 3 are at Hof in Akureyri tonight. It is Christmas comedy and music. The show starts at seven, and it is also on Saturday and Sunday."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Föstudaginn átjánda desember eru jólatónleikar í Akureyrarkirkju. Gissur Páll Gissurarson og Bryndís Guðjónsdóttir koma fram. Tónleikarnir byrja klukkan átta um kvöldið.",
+      "translation": "On Friday the eighteenth of December there is a Christmas concert in Akureyri Church. Gissur Páll Gissurarson and Bryndís Guðjónsdóttir perform. The concert starts at eight in the evening."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í handbolta vann Noregur Svartfjallaland í gær. Leikurinn fór þrjátíu og sex á móti tuttugu og sjö. Norðmenn eru Evrópumeistarar.",
+      "translation": "In handball, Norway beat Montenegro yesterday. The game ended thirty-six to twenty-seven. Norway are the European champions."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er hvorugkynsorð.",
+      "translation": "The first word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "logn",
+      "translation": "calm (no wind)"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Calm, no wind.",
+      "translation": "Calm, no wind."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Í kvöld verður logn.",
+      "translation": "Tonight it will be calm."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Tonight it will be calm.",
+      "translation": "Tonight it will be calm."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er kvenkynsorð.",
+      "translation": "The second word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "kirkja",
+      "translation": "church"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Church.",
+      "translation": "Church."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Tónleikarnir eru í kirkjunni.",
+      "translation": "The concert is in the church."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The concert is in the church.",
+      "translation": "The concert is in the church."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er hvorugkynsorð.",
+      "translation": "The third word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "grín",
+      "translation": "joke, comedy"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Joke, comedy.",
+      "translation": "Joke, comedy."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Þetta er bara grín.",
+      "translation": "It's just a joke."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "It's just a joke.",
+      "translation": "It's just a joke."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er karlkynsorð.",
+      "translation": "The fourth word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "föstudagur",
+      "translation": "Friday"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Friday.",
+      "translation": "Friday."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Í dag er föstudagur.",
+      "translation": "Today is Friday."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Today is Friday.",
+      "translation": "Today is Friday."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að hlusta",
+      "translation": "to listen"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To listen.",
+      "translation": "To listen."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég hlusta á tónlist á morgnana.",
+      "translation": "I listen to music in the mornings."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I listen to music in the mornings.",
+      "translation": "I listen to music in the mornings."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvað ætlar þú að gera um helgina?",
+      "translation": "What are you going to do this weekend?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "What are you going to do this weekend?",
+      "translation": "What are you going to do this weekend?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Hvað ætlar þú að gera um helgina?",
+      "translation": "What are you going to do this weekend?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvað ætlar þú að gera",
+      "translation": "What are you going to do"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "What are you going to do.",
+      "translation": "What are you going to do."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "um helgina",
+      "translation": "this weekend"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "This weekend.",
+      "translation": "This weekend."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan föstudag og góða helgi! Bless bless.",
+      "translation": "Have a good Friday and a good weekend! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "logn",
+      "english": "calm, no wind"
+    },
+    {
+      "icelandic": "kirkja",
+      "english": "church"
+    },
+    {
+      "icelandic": "grín",
+      "english": "joke, comedy"
+    },
+    {
+      "icelandic": "föstudagur",
+      "english": "Friday"
+    },
+    {
+      "icelandic": "að hlusta",
+      "english": "to listen"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Hvað ætlar þú að gera um helgina?",
+    "english": "What are you going to do this weekend?"
+  },
+  "phrases": [
+    {
+      "icelandic": "Hvað ætlar þú að gera",
+      "english": "What are you going to do"
+    },
+    {
+      "icelandic": "um helgina",
+      "english": "this weekend"
+    }
+  ],
+  "news_links": [
+    "https://www.visitakureyri.is/en/whats-on/mak-vitringarnir-3-2027",
+    "https://www.visitakureyri.is/en/whats-on/yfir-fannhvita-jord",
+    "https://www.ruv.is/frettir/ithrottir/2026-12-10-evropumeistararnir-ekki-i-vandraedum-med-svartfellinga-495638/"
+  ]
+}

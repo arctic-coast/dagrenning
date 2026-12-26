@@ -1,0 +1,407 @@
+{
+  "title": "Annar í jólum á Húsavík",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík!",
+      "translation": "Good morning from Húsavík!"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er laugardagur, tuttugasti og sjötti desember. Það er annar í jólum.",
+      "translation": "Today is Saturday, the twenty-sixth of December. It is Boxing Day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Klukkan er rúmlega hálf sjö.",
+      "translation": "It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er lítils háttar snjókoma. Hitinn er í kringum mínus eina gráðu. Vindurinn er hægur.",
+      "translation": "This morning there is light snow. The temperature is around minus one degree. The wind is light."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Um tíuleytið hættir að snjóa og það verður alskýjað. Eftir hádegi léttir til og kólnar.",
+      "translation": "Around ten it stops snowing and it will be overcast. In the afternoon it clears up and gets colder."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í kvöld er heiðskírt. Hitinn í dag er frá mínus sex gráðum upp í núll gráður.",
+      "translation": "This evening the sky is clear. The temperature today is from minus six degrees up to zero degrees."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp klukkan korter í tólf og sest klukkan tuttugu og sex mínútur í þrjú.",
+      "translation": "The sun rises at a quarter to twelve and sets at twenty-six minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Minnum á tónleika í kvöld á Græna hattinum á Akureyri. Hljómsveitin Killer Queen spilar lög eftir Queen. Tónleikarnir byrja klukkan níu.",
+      "translation": "A reminder about a concert tonight at Græni Hatturinn in Akureyri. The band Killer Queen plays songs by Queen. The concert starts at nine."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Hnúfubakar syntu í höfninni í Hafnarfirði á jóladag. Það er algengara en áður að hvalir séu við Ísland á veturna.",
+      "translation": "Humpback whales swam in the harbour in Hafnarfjörður on Christmas Day. It is more common than before for whales to stay near Iceland in winter."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Færri ferðamenn koma til Íslands í vetur en í fyrra. En desember er vinsæll. Margir vilja sjá norðurljós og flugelda.",
+      "translation": "Fewer tourists are coming to Iceland this winter than last year. But December is popular. Many want to see the northern lights and fireworks."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er karlkynsorð.",
+      "translation": "The first word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "hnúfubakur",
+      "translation": "humpback whale"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Humpback whale.",
+      "translation": "Humpback whale."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hnúfubakurinn syndir í höfninni.",
+      "translation": "The humpback whale swims in the harbour."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The humpback whale swims in the harbour.",
+      "translation": "The humpback whale swims in the harbour."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er líka karlkynsorð.",
+      "translation": "The second word is also a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "ferðamaður",
+      "translation": "tourist"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Tourist.",
+      "translation": "Tourist."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Margir ferðamenn koma til Húsavíkur.",
+      "translation": "Many tourists come to Húsavík."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Many tourists come to Húsavík.",
+      "translation": "Many tourists come to Húsavík."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er hvorugkynsorð.",
+      "translation": "The third word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "norðurljós",
+      "translation": "northern lights"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Northern lights.",
+      "translation": "Northern lights."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Í kvöld sjáum við kannski norðurljós.",
+      "translation": "Tonight we might see the northern lights."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Tonight we might see the northern lights.",
+      "translation": "Tonight we might see the northern lights."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er karlkynsorð.",
+      "translation": "The fourth word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "flugeldur",
+      "translation": "firework"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Firework.",
+      "translation": "Firework."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Börnin horfa á flugeldana.",
+      "translation": "The children watch the fireworks."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The children watch the fireworks.",
+      "translation": "The children watch the fireworks."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að dansa",
+      "translation": "to dance"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To dance.",
+      "translation": "To dance."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Við dönsum á tónleikunum.",
+      "translation": "We dance at the concert."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "We dance at the concert.",
+      "translation": "We dance at the concert."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Viltu koma með mér á tónleika í kvöld?",
+      "translation": "Do you want to come with me to a concert tonight?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Do you want to come with me to a concert tonight?",
+      "translation": "Do you want to come with me to a concert tonight?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viltu koma með mér á tónleika í kvöld?",
+      "translation": "Do you want to come with me to a concert tonight?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "viltu koma með mér",
+      "translation": "do you want to come with me"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Do you want to come with me.",
+      "translation": "Do you want to come with me."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "á tónleika",
+      "translation": "to a concert"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To a concert.",
+      "translation": "To a concert."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "í kvöld",
+      "translation": "tonight"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Tonight.",
+      "translation": "Tonight."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan annan í jólum! Bless bless.",
+      "translation": "Have a good Boxing Day! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "hnúfubakur",
+      "english": "humpback whale"
+    },
+    {
+      "icelandic": "ferðamaður",
+      "english": "tourist"
+    },
+    {
+      "icelandic": "norðurljós",
+      "english": "northern lights"
+    },
+    {
+      "icelandic": "flugeldur",
+      "english": "firework"
+    },
+    {
+      "icelandic": "að dansa",
+      "english": "to dance"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Viltu koma með mér á tónleika í kvöld?",
+    "english": "Do you want to come with me to a concert tonight?"
+  },
+  "phrases": [
+    {
+      "icelandic": "viltu koma með mér",
+      "english": "do you want to come with me"
+    },
+    {
+      "icelandic": "á tónleika",
+      "english": "to a concert"
+    },
+    {
+      "icelandic": "í kvöld",
+      "english": "tonight"
+    }
+  ],
+  "news_links": [
+    "https://www.visitakureyri.is/en/whats-on/killer-queen-12",
+    "https://www.ruv.is/frettir/innlent/2026-12-25-hvalir-syntu-i-hafnarfjardarhofn-496923/",
+    "https://www.ruv.is/frettir/innlent/2026-12-25-faerri-ferdamenn-en-i-fyrravetur-en-desember-trekkir-enn-tha-ad-496922/"
+  ]
+}

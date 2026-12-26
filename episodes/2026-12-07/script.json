@@ -1,0 +1,380 @@
+{
+  "title": "Hálka og stjörnur á mánudegi",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík! Í dag er mánudagurinn sjöundi desember. Klukkan er rúmlega hálf sjö.",
+      "translation": "Good morning from Húsavík! Today is Monday, the seventh of December. It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er heiðskírt og kalt. Hitinn er um eina gráðu. Um hádegi er frost, mínus ein gráða. Síðdegis verður skýjað og í kvöld alskýjað. Seint í kvöld hlýnar upp í þrjár gráður. Vindurinn er hægur, suðaustan, þrír til fjórir metrar á sekúndu. Sólin kemur upp sautján mínútur yfir ellefu og sest sautján mínútur í þrjú.",
+      "translation": "This morning it is clear and cold. The temperature is about one degree. Around noon there is frost, minus one degree. In the afternoon it will be cloudy and this evening overcast. Late this evening it warms up to three degrees. The wind is light, from the southeast, three to four metres per second. The sun rises at seventeen minutes past eleven and sets at seventeen minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Norðurþing kynnir breytingu á skipulagi á Bakka. Landsnet vill stækka spennivirki þar. Hægt er að senda athugasemdir til ellefta janúar.",
+      "translation": "Norðurþing is presenting a change to the plan at Bakki. Landsnet wants to enlarge a substation there. Comments can be sent until the eleventh of January."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Jólatorg verður á Ráðhústorgi á Akureyri um helgina. Á laugardaginn, tólfta desember, er opið frá klukkan tvö til sex. Á sunnudaginn, þrettánda desember, er opið frá klukkan tvö til fimm. Aðgangur er ókeypis.",
+      "translation": "There will be a Christmas market on Ráðhústorg in Akureyri this weekend. On Saturday, the twelfth of December, it is open from two to six. On Sunday, the thirteenth of December, it is open from two to five. Admission is free."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Elín Klara Þorkelsdóttir meiddist rétt fyrir Evrópumót kvenna í handbolta. Hún verður í spelku í þrjá mánuði. Hún reynir samt að hugsa jákvætt.",
+      "translation": "Elín Klara Þorkelsdóttir got injured just before the women's European Handball Championship. She will be in a brace for three months. She is still trying to think positively."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er kvenkynsorð.",
+      "translation": "The first word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "hálka",
+      "translation": "ice on the ground"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Slippery ice on roads and paths.",
+      "translation": "Slippery ice on roads and paths."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það getur verið hálka á götunum í dag.",
+      "translation": "There may be ice on the streets today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "There may be ice on the streets today.",
+      "translation": "There may be ice on the streets today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er líka kvenkynsorð.",
+      "translation": "The second word is also a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "stjarna",
+      "translation": "star"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Star.",
+      "translation": "Star."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Í morgun sjást margar stjörnur.",
+      "translation": "Many stars can be seen this morning."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Many stars can be seen this morning.",
+      "translation": "Many stars can be seen this morning."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er hvorugkynsorð.",
+      "translation": "The third word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "skipulag",
+      "translation": "plan, planning"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Plan, or planning.",
+      "translation": "Plan, or planning."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Norðurþing breytir skipulagi á Bakka.",
+      "translation": "Norðurþing is changing the plan at Bakki."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The municipality is changing the plan at Bakki.",
+      "translation": "The municipality is changing the plan at Bakki."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er kvenkynsorð.",
+      "translation": "The fourth word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "athugasemd",
+      "translation": "comment, remark"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Comment, or remark.",
+      "translation": "Comment, or remark."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Má ég gera athugasemd?",
+      "translation": "May I make a comment?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "May I make a comment?",
+      "translation": "May I make a comment?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að meiðast",
+      "translation": "to get injured"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To get injured.",
+      "translation": "To get injured."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hún meiddist rétt fyrir mótið.",
+      "translation": "She got injured just before the tournament."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "She got injured just before the tournament.",
+      "translation": "She got injured just before the tournament."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "The sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Farðu varlega, það er hálka úti.",
+      "translation": "Be careful, it's icy outside."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Be careful, it's icy outside.",
+      "translation": "Be careful, it's icy outside."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Farðu varlega, það er hálka úti.",
+      "translation": "Be careful, it's icy outside."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "farðu varlega",
+      "translation": "be careful"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Be careful.",
+      "translation": "Be careful."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "það er hálka",
+      "translation": "it's icy"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "It's icy.",
+      "translation": "It's icy."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "úti",
+      "translation": "outside"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Outside.",
+      "translation": "Outside."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan mánudag og farðu varlega! Bless bless.",
+      "translation": "Have a good Monday and be careful! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "hálka",
+      "english": "ice on roads and paths"
+    },
+    {
+      "icelandic": "stjarna",
+      "english": "star"
+    },
+    {
+      "icelandic": "skipulag",
+      "english": "plan, planning"
+    },
+    {
+      "icelandic": "athugasemd",
+      "english": "comment, remark"
+    },
+    {
+      "icelandic": "að meiðast",
+      "english": "to get injured"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Farðu varlega, það er hálka úti.",
+    "english": "Be careful, it's icy outside."
+  },
+  "phrases": [
+    {
+      "icelandic": "farðu varlega",
+      "english": "be careful"
+    },
+    {
+      "icelandic": "það er hálka",
+      "english": "it's icy"
+    },
+    {
+      "icelandic": "úti",
+      "english": "outside"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/tillaga-ad-breytingu-deiliskipulags-idnadarsvaedisins-a-bakka-1-afangi",
+    "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-13",
+    "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-10",
+    "https://www.ruv.is/frettir/ithrottir/2026-12-07-elin-um-em-afallid-thetta-er-omurlegt-495253/"
+  ]
+}

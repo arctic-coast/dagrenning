@@ -1,0 +1,400 @@
+{
+  "title": "Jóladagur á Húsavík",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík! Gleðileg jól!",
+      "translation": "Good morning from Húsavík! Merry Christmas!"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er föstudagur, tuttugasti og fimmti desember. Í dag er jóladagur. Klukkan er rúmlega hálf sjö.",
+      "translation": "Today is Friday, the twenty-fifth of December. Today is Christmas Day. It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er skýjað og hitinn er um núll gráður. Það er sunnanátt, sjö til níu metrar á sekúndu.",
+      "translation": "This morning it is cloudy and the temperature is around zero degrees. There is a southerly wind, seven to nine metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Um hádegi léttir til og það verður heiðskírt. Þá verður hvasst, allt að tólf metrar á sekúndu. Hitinn í dag er frá mínus einni gráðu upp í tvær gráður.",
+      "translation": "Around midday it clears up and the sky will be clear. Then it will be windy, up to twelve metres per second. The temperature today is from minus one degree up to two degrees."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í kvöld lægir vindinn. Seint í kvöld kemur lítils háttar snjókoma.",
+      "translation": "This evening the wind dies down. Late this evening there will be light snowfall."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp korter í tólf og sest tuttugu og sjö mínútur í þrjú.",
+      "translation": "The sun rises at a quarter to twelve and sets at twenty-seven minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Minnum á að Sundlaug Húsavíkur er lokuð í dag. Á morgun er hún opin frá klukkan tíu til tvö. Bókasafnið á Húsavík er lokað í dag og á morgun.",
+      "translation": "A reminder that the Húsavík swimming pool is closed today. Tomorrow it is open from ten to two. The library in Húsavík is closed today and tomorrow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er slæmt ferðaveður, sérstaklega á Norðurlandi. Veðrið á að skána síðdegis.",
+      "translation": "Today the weather is bad for travelling, especially in north Iceland. The weather should improve in the afternoon."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Margar lífverur voru flokkaðar sem nýjar á árinu. Meðal þeirra eru kattardýr í Bólivíu og pínulítill, blár kolkrabbi.",
+      "translation": "Many living creatures were classified as new this year. Among them are a cat species in Bolivia and a tiny blue octopus."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er karlkynsorð.",
+      "translation": "The first word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "jóladagur",
+      "translation": "Christmas Day"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Christmas Day.",
+      "translation": "Christmas Day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Í dag er jóladagur.",
+      "translation": "Today is Christmas Day."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Today is Christmas Day.",
+      "translation": "Today is Christmas Day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er hvorugkynsorð.",
+      "translation": "The second word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "ferðaveður",
+      "translation": "travel weather"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Weather for travelling.",
+      "translation": "Weather for travelling."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ferðaveðrið er slæmt í dag.",
+      "translation": "The weather for travelling is bad today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The weather for travelling is bad today.",
+      "translation": "The weather for travelling is bad today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er sögn.",
+      "translation": "The third word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að skána",
+      "translation": "to get better"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To get better, to improve.",
+      "translation": "To get better, to improve."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Veðrið skánar síðdegis.",
+      "translation": "The weather gets better in the afternoon."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The weather gets better in the afternoon.",
+      "translation": "The weather gets better in the afternoon."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er kvenkynsorð.",
+      "translation": "The fourth word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "lífvera",
+      "translation": "living creature"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A living creature.",
+      "translation": "A living creature."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Þetta er ný lífvera.",
+      "translation": "This is a new living creature."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "This is a new living creature.",
+      "translation": "This is a new living creature."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er karlkynsorð.",
+      "translation": "The fifth word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "kolkrabbi",
+      "translation": "octopus"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Octopus.",
+      "translation": "Octopus."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Kolkrabbinn er lítill og blár.",
+      "translation": "The octopus is small and blue."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The octopus is small and blue.",
+      "translation": "The octopus is small and blue."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Gleðileg jól og hafðu það gott yfir hátíðirnar.",
+      "translation": "Merry Christmas and have a good time over the holidays."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Merry Christmas and have a good time over the holidays.",
+      "translation": "Merry Christmas and have a good time over the holidays."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Gleðileg jól og hafðu það gott yfir hátíðirnar.",
+      "translation": "Merry Christmas and have a good time over the holidays."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Gleðileg jól",
+      "translation": "Merry Christmas"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Merry Christmas.",
+      "translation": "Merry Christmas."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "hafðu það gott",
+      "translation": "have a good time"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Have a good time, take care.",
+      "translation": "Have a good time, take care."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "yfir hátíðirnar",
+      "translation": "over the holidays"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Over the holidays.",
+      "translation": "Over the holidays."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu gleðilegan jóladag! Bless bless.",
+      "translation": "Have a merry Christmas Day! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "jóladagur",
+      "english": "Christmas Day"
+    },
+    {
+      "icelandic": "ferðaveður",
+      "english": "weather for travelling"
+    },
+    {
+      "icelandic": "að skána",
+      "english": "to get better, to improve"
+    },
+    {
+      "icelandic": "lífvera",
+      "english": "living creature"
+    },
+    {
+      "icelandic": "kolkrabbi",
+      "english": "octopus"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Gleðileg jól og hafðu það gott yfir hátíðirnar.",
+    "english": "Merry Christmas and have a good time over the holidays."
+  },
+  "phrases": [
+    {
+      "icelandic": "Gleðileg jól",
+      "english": "Merry Christmas"
+    },
+    {
+      "icelandic": "hafðu það gott",
+      "english": "have a good time, take care"
+    },
+    {
+      "icelandic": "yfir hátíðirnar",
+      "english": "over the holidays"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/opnunartimi-yfir-hatidirnar-1",
+    "https://www.ruv.is/frettir/innlent/2026-12-24-leidindavedur-en-verdur-ordid-thokkalegt-a-joladagskvold-496891/",
+    "https://www.ruv.is/frettir/erlent/2026-12-25-sex-nyjar-lifverur-sem-skutu-upp-kollinum-a-arinu-496901/"
+  ]
+}

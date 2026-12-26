@@ -1,0 +1,380 @@
+{
+  "title": "Togari og þyrla",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík! Í dag er mánudagur, fjórtándi desember. Klukkan er rúmlega hálf sjö.",
+      "translation": "Good morning from Húsavík! Today is Monday, the fourteenth of December. It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er alskýjað. Hitinn er ein til tvær gráður. Það er hægur sunnanvindur.",
+      "translation": "This morning it is overcast. The temperature is one to two degrees. There is a light southerly wind."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag hlýnar aðeins. Hitinn verður fjórar til fimm gráður. Um klukkan níu léttir til, en síðan verður aftur alskýjað. Vindurinn er suðlægur, þrír til sjö metrar á sekúndu. Það verður þurrt.",
+      "translation": "Today it gets a little warmer. The temperature will be four to five degrees. Around nine o'clock it clears up a bit, but then it will be overcast again. The wind is from the south, three to seven metres per second. It will be dry."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp klukkan fimm mínútur yfir hálf tólf. Hún sest klukkan tvær mínútur yfir hálf þrjú.",
+      "translation": "The sun rises at twenty-five to twelve. It sets at two minutes past half past two."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Jólatorg verður á Ráðhústorgi á Akureyri um helgina. Á laugardaginn, nítjánda desember, er það opið frá klukkan tvö til sex. Á sunnudaginn, tuttugasta desember, er það opið frá klukkan tvö til fimm. Það er ókeypis og dagskrá fyrir börn.",
+      "translation": "There will be a Christmas market on Ráðhústorg square in Akureyri this weekend. On Saturday, the nineteenth of December, it is open from two to six. On Sunday, the twentieth of December, it is open from two to five. It is free and there is a programme for children."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Undirbúningur fyrir þyrlu Landhelgisgæslunnar á Akureyri er hafinn. Þyrlan fær bækistöð á Akureyrarflugvelli. Byrjað er að grafa holur á lóðinni.",
+      "translation": "Preparation for a Coast Guard helicopter in Akureyri has begun. The helicopter will get a base at Akureyri Airport. Digging of test holes on the plot has started."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Síldarvinnslan hefur keypt nýjan togara. Hann verður stærsta skip í íslenskri eigu. Togarinn kemur á næsta ári.",
+      "translation": "Síldarvinnslan has bought a new trawler. It will be the largest ship in Icelandic ownership. The trawler arrives next year."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins. Fyrsta orðið er karlkynsorð.",
+      "translation": "Five words of the day. The first word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "togari",
+      "translation": "trawler"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Trawler.",
+      "translation": "Trawler."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Togarinn er mjög stór.",
+      "translation": "The trawler is very big."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The trawler is very big.",
+      "translation": "The trawler is very big."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er líka karlkynsorð.",
+      "translation": "The second word is also a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "flugvöllur",
+      "translation": "airport"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Airport.",
+      "translation": "Airport."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Flugvöllurinn er nálægt bænum.",
+      "translation": "The airport is near the town."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The airport is near the town.",
+      "translation": "The airport is near the town."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er kvenkynsorð.",
+      "translation": "The third word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "lóð",
+      "translation": "plot of land"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Plot of land.",
+      "translation": "Plot of land."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Húsið stendur á stórri lóð.",
+      "translation": "The house stands on a big plot."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The house stands on a big plot.",
+      "translation": "The house stands on a big plot."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er sögn.",
+      "translation": "The fourth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að grafa",
+      "translation": "to dig"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To dig.",
+      "translation": "To dig."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Þeir grafa holu í jörðina.",
+      "translation": "They dig a hole in the ground."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "They dig a hole in the ground.",
+      "translation": "They dig a hole in the ground."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er lýsingarorð.",
+      "translation": "The fifth word is an adjective."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "alskýjað",
+      "translation": "overcast"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Overcast.",
+      "translation": "Overcast."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það er alskýjað í dag.",
+      "translation": "It is overcast today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "It is overcast today.",
+      "translation": "It is overcast today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Gætirðu talað aðeins hægar, takk?",
+      "translation": "Could you speak a little slower, please?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Could you speak a little slower, please?",
+      "translation": "Could you speak a little slower, please?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Gætirðu talað aðeins hægar, takk?",
+      "translation": "Could you speak a little slower, please?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Gætirðu",
+      "translation": "Could you"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Could you.",
+      "translation": "Could you."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "talað hægar",
+      "translation": "speak slower"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Speak slower.",
+      "translation": "Speak slower."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "aðeins",
+      "translation": "a little"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A little.",
+      "translation": "A little."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan mánudag! Bless bless.",
+      "translation": "Have a good Monday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "togari",
+      "english": "trawler"
+    },
+    {
+      "icelandic": "flugvöllur",
+      "english": "airport"
+    },
+    {
+      "icelandic": "lóð",
+      "english": "plot of land"
+    },
+    {
+      "icelandic": "að grafa",
+      "english": "to dig"
+    },
+    {
+      "icelandic": "alskýjað",
+      "english": "overcast"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Gætirðu talað aðeins hægar, takk?",
+    "english": "Could you speak a little slower, please?"
+  },
+  "phrases": [
+    {
+      "icelandic": "Gætirðu",
+      "english": "Could you"
+    },
+    {
+      "icelandic": "talað hægar",
+      "english": "speak slower"
+    },
+    {
+      "icelandic": "aðeins",
+      "english": "a little"
+    }
+  ],
+  "news_links": [
+    "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-12",
+    "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-11",
+    "https://www.ruv.is/frettir/innlent/2026-12-13-undirbuningur-fyrir-thyrlu-a-akureyri-hafinn-495885/",
+    "https://www.ruv.is/frettir/innlent/2026-12-14-staersti-togari-islands-vaentanlegur-a-naesta-ari-495889/"
+  ]
+}
