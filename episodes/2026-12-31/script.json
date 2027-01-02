@@ -1,0 +1,396 @@
+{
+  "title": "Gamlársdagur á Húsavík",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík.",
+      "translation": "Good morning from Húsavík."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er fimmtudagurinn þrítugasti og fyrsti desember. Í dag er gamlársdagur.",
+      "translation": "Today is Thursday the thirty-first of December. Today is New Year's Eve."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Klukkan er rúmlega hálf sjö.",
+      "translation": "It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er lítils háttar snjókoma. Hitinn er mínus ein gráða. Það er norðaustanátt, fjórir til fimm metrar á sekúndu.",
+      "translation": "This morning there is light snow. The temperature is minus one degree. There is a north-easterly wind, four to five metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag snjóar lítillega fram eftir degi. Hitinn verður mínus ein til mínus tvær gráður. Vindurinn verður fjórir til sex metrar á sekúndu.",
+      "translation": "Today there will be light snow until late afternoon. The temperature will be minus one to minus two degrees. The wind will be four to six metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Seinni partinn verður skýjað. Í kvöld snjóar aftur lítillega.",
+      "translation": "Later in the afternoon it will be cloudy. This evening there will be light snow again."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp klukkan tuttugu mínútur í tólf og sest klukkan sextán mínútur í þrjú.",
+      "translation": "The sun rises at twenty to twelve and sets at sixteen minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Snjómokstur heldur áfram á Húsavík. Í gær voru helstu göturnar ruddar. Í dag á að moka í suðurbænum.",
+      "translation": "Snow clearing continues in Húsavík. Yesterday the main streets were cleared. Today the plan is to clear the south part of town."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Norðurþing þakkar íbúum fyrir tillitsemina.",
+      "translation": "Norðurþing thanks residents for their consideration."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Minnum á áramótabrennuna á Húsavík í dag. Hún byrjar klukkan fimm síðdegis við Skeiðavöll, fyrir neðan Skjólbrekku. Þar verður líka flugeldasýning.",
+      "translation": "A reminder about the New Year's bonfire in Húsavík today. It starts at five in the afternoon at Skeiðavöllur, below Skjólbrekka. There will also be a fireworks show."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Lagið Kominn heim er lag ársins hjá Rás tvö. Kristmundur Axel og Bubbi Morthens flytja lagið.",
+      "translation": "The song Kominn heim is Rás 2's song of the year. Kristmundur Axel and Bubbi Morthens perform the song."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er karlkynsorð.",
+      "translation": "The first word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "gamlársdagur",
+      "translation": "New Year's Eve"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "New Year's Eve.",
+      "translation": "New Year's Eve."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Í dag er gamlársdagur.",
+      "translation": "Today is New Year's Eve."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Today is New Year's Eve.",
+      "translation": "Today is New Year's Eve."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er karlkynsorð.",
+      "translation": "The second word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "snjómokstur",
+      "translation": "snow clearing"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Snow clearing.",
+      "translation": "Snow clearing."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Snjómokstur byrjar snemma á morgnana.",
+      "translation": "Snow clearing starts early in the morning."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Snow clearing starts early in the morning.",
+      "translation": "Snow clearing starts early in the morning."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er kvenkynsorð.",
+      "translation": "The third word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "gata",
+      "translation": "street"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Street.",
+      "translation": "Street."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Gatan er full af snjó.",
+      "translation": "The street is full of snow."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The street is full of snow.",
+      "translation": "The street is full of snow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er sögn.",
+      "translation": "The fourth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að moka",
+      "translation": "to shovel"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To shovel.",
+      "translation": "To shovel."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég þarf að moka snjó í dag.",
+      "translation": "I need to shovel snow today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I need to shovel snow today.",
+      "translation": "I need to shovel snow today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er hvorugkynsorð.",
+      "translation": "The fifth word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "lag",
+      "translation": "song"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A song.",
+      "translation": "A song."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Þetta er fallegt lag.",
+      "translation": "This is a beautiful song."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "This is a beautiful song.",
+      "translation": "This is a beautiful song."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Gleðilegt nýtt ár og takk fyrir það gamla!",
+      "translation": "Happy New Year, and thanks for the old one!"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Happy New Year, and thanks for the old one!",
+      "translation": "Happy New Year, and thanks for the old one!"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Gleðilegt nýtt ár og takk fyrir það gamla!",
+      "translation": "Happy New Year, and thanks for the old one!"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Gleðilegt nýtt ár",
+      "translation": "Happy New Year"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Happy New Year.",
+      "translation": "Happy New Year."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "takk fyrir það gamla",
+      "translation": "thanks for the old one"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Thanks for the old year.",
+      "translation": "Thanks for the old year."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan gamlársdag! Bless bless.",
+      "translation": "Have a good New Year's Eve! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "gamlársdagur",
+      "english": "New Year's Eve"
+    },
+    {
+      "icelandic": "snjómokstur",
+      "english": "snow clearing"
+    },
+    {
+      "icelandic": "gata",
+      "english": "street"
+    },
+    {
+      "icelandic": "að moka",
+      "english": "to shovel"
+    },
+    {
+      "icelandic": "lag",
+      "english": "song"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Gleðilegt nýtt ár og takk fyrir það gamla!",
+    "english": "Happy New Year, and thanks for the old one!"
+  },
+  "phrases": [
+    {
+      "icelandic": "Gleðilegt nýtt ár",
+      "english": "Happy New Year"
+    },
+    {
+      "icelandic": "takk fyrir það gamla",
+      "english": "thanks for the old (year)"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/tilkynning-vegna-snjomoksturs-a-husavik",
+    "https://www.nordurthing.is/is/frettir/aramotabrennur-i-nordurthingi-2026",
+    "https://www.ruv.is/frettir/menning-og-daegurmal/2026-12-30-kominn-heim-er-lag-arsins-2026-497370/"
+  ]
+}

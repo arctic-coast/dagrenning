@@ -1,0 +1,375 @@
+{
+  "title": "Kaldur sunnudagur og jólamarkaður",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík!",
+      "translation": "Good morning from Húsavík!"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er sunnudagurinn tuttugasti desember. Klukkan er um hálf sjö.",
+      "translation": "Today is Sunday, the twentieth of December. It is about half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er alskýjað. Hitinn er mínus þrjár gráður. Það er norðvestan gola.",
+      "translation": "This morning it is overcast. The temperature is minus three degrees. There is a gentle northwesterly breeze."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag kólnar. Hitinn verður mínus fimm til mínus átta gráður. Eftir hádegi léttir til og það verður heiðskírt. Vindurinn er hægur, af suðri. Það verður þurrt.",
+      "translation": "Today it gets colder. The temperature will be minus five to minus eight degrees. In the afternoon it clears up and the sky will be clear. The wind is light, from the south. It will be dry."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp klukkan sextán mínútur í tólf. Hún sest klukkan tuttugu og níu mínútur yfir tvö.",
+      "translation": "The sun rises at eleven forty-four. It sets at two twenty-nine."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sveitarstjórn Norðurþings samþykkti fjárhagsáætlun fyrir næsta ár. Allir í sveitarstjórninni voru sammála. Áætlunin gerir ráð fyrir jákvæðri niðurstöðu.",
+      "translation": "The Norðurþing council approved the budget for next year. Everyone on the council agreed. The plan expects a positive result."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Jólamarkaður er á Ráðhústorgi á Akureyri í dag. Hann er opinn frá klukkan tvö til fimm. Aðgangur er ókeypis.",
+      "translation": "There is a Christmas market on Ráðhústorg in Akureyri today. It is open from two to five. Entry is free."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Söngkonan Bríet heldur tónleika á Græna hattinum á Akureyri næsta sunnudag, tuttugasta og sjöunda desember. Tónleikarnir byrja klukkan níu um kvöldið.",
+      "translation": "The singer Bríet gives a concert at Græni Hatturinn in Akureyri next Sunday, the twenty-seventh of December. The concert starts at nine in the evening."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er hvorugkynsorð.",
+      "translation": "The first word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "ský",
+      "translation": "cloud"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Cloud.",
+      "translation": "Cloud."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það eru mörg ský á himninum í morgun.",
+      "translation": "There are many clouds in the sky this morning."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "There are many clouds in the sky this morning.",
+      "translation": "There are many clouds in the sky this morning."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er sögn.",
+      "translation": "The second word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að kólna",
+      "translation": "to get colder"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To get colder.",
+      "translation": "To get colder."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það kólnar í kvöld.",
+      "translation": "It gets colder this evening."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "It gets colder this evening.",
+      "translation": "It gets colder this evening."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er karlkynsorð.",
+      "translation": "The third word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "markaður",
+      "translation": "market"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Market.",
+      "translation": "Market."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Markaðurinn er opinn í dag.",
+      "translation": "The market is open today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The market is open today.",
+      "translation": "The market is open today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er kvenkynsorð.",
+      "translation": "The fourth word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "áætlun",
+      "translation": "plan, budget"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Plan, or budget.",
+      "translation": "Plan, or budget."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Við gerum áætlun fyrir næsta ár.",
+      "translation": "We make a plan for next year."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "We make a plan for next year.",
+      "translation": "We make a plan for next year."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er líka kvenkynsorð.",
+      "translation": "The fifth word is also a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "söngkona",
+      "translation": "singer (female)"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A female singer.",
+      "translation": "A female singer."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Bríet er vinsæl söngkona.",
+      "translation": "Bríet is a popular singer."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Bríet is a popular singer.",
+      "translation": "Bríet is a popular singer."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvenær er opið á aðfangadag?",
+      "translation": "When is it open on Christmas Eve?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "When is it open on Christmas Eve?",
+      "translation": "When is it open on Christmas Eve?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Hvenær er opið á aðfangadag?",
+      "translation": "When is it open on Christmas Eve?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvenær er opið?",
+      "translation": "When is it open?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "When is it open?",
+      "translation": "When is it open?"
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "á aðfangadag",
+      "translation": "on Christmas Eve"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "On Christmas Eve.",
+      "translation": "On Christmas Eve."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan sunnudag! Bless bless.",
+      "translation": "Have a good Sunday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "ský",
+      "english": "cloud"
+    },
+    {
+      "icelandic": "að kólna",
+      "english": "to get colder"
+    },
+    {
+      "icelandic": "markaður",
+      "english": "market"
+    },
+    {
+      "icelandic": "áætlun",
+      "english": "plan, budget"
+    },
+    {
+      "icelandic": "söngkona",
+      "english": "female singer"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Hvenær er opið á aðfangadag?",
+    "english": "When is it open on Christmas Eve?"
+  },
+  "phrases": [
+    {
+      "icelandic": "Hvenær er opið?",
+      "english": "When is it open?"
+    },
+    {
+      "icelandic": "á aðfangadag",
+      "english": "on Christmas Eve"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/fjarhagsaaetlun-nordurthings-fyrir-arin-2027-2030-samthykkt-samhljoda-a-169-fundi-sveitarstjornar-thann-10-desember-2026",
+    "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-11",
+    "https://www.visitakureyri.is/en/whats-on/briet-6"
+  ]
+}

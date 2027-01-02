@@ -1,0 +1,2199 @@
+{
+ "duration": 172.748,
+ "segments": [
+  {
+   "index": 0,
+   "lang": "is",
+   "text": "Góðan daginn frá Húsavík. Í dag er miðvikudagur, sextándi desember. Klukkan er um hálf sjö.",
+   "translation": "Good morning from Húsavík. Today is Wednesday, the sixteenth of December. It is about half past six.",
+   "start": 0.0,
+   "end": 7.314,
+   "words": [
+    {
+     "text": "Góðan",
+     "at": 0,
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "text": "daginn",
+     "at": 6,
+     "start": 0.4,
+     "end": 0.72
+    },
+    {
+     "text": "frá",
+     "at": 13,
+     "start": 0.8,
+     "end": 0.96
+    },
+    {
+     "text": "Húsavík",
+     "at": 17,
+     "start": 1.0,
+     "end": 2.0
+    },
+    {
+     "text": "Í",
+     "at": 26,
+     "start": 2.08,
+     "end": 2.16
+    },
+    {
+     "text": "dag",
+     "at": 28,
+     "start": 2.32,
+     "end": 2.48
+    },
+    {
+     "text": "er",
+     "at": 32,
+     "start": 2.56,
+     "end": 2.72
+    },
+    {
+     "text": "miðvikudagur",
+     "at": 35,
+     "start": 2.8,
+     "end": 3.76
+    },
+    {
+     "text": "sextándi",
+     "at": 49,
+     "start": 3.84,
+     "end": 4.4
+    },
+    {
+     "text": "desember",
+     "at": 58,
+     "start": 4.48,
+     "end": 5.44
+    },
+    {
+     "text": "Klukkan",
+     "at": 68,
+     "start": 5.48,
+     "end": 5.92
+    },
+    {
+     "text": "er",
+     "at": 76,
+     "start": 6.0,
+     "end": 6.08
+    },
+    {
+     "text": "um",
+     "at": 79,
+     "start": 6.16,
+     "end": 6.24
+    },
+    {
+     "text": "hálf",
+     "at": 82,
+     "start": 6.32,
+     "end": 6.56
+    },
+    {
+     "text": "sjö",
+     "at": 87,
+     "start": 6.72,
+     "end": 7.28
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "lang": "is",
+   "text": "Veðrið í dag.",
+   "translation": "The weather today.",
+   "start": 7.602,
+   "end": 9.247,
+   "words": [
+    {
+     "text": "Veðrið",
+     "at": 0,
+     "start": 7.602,
+     "end": 8.082
+    },
+    {
+     "text": "í",
+     "at": 7,
+     "start": 8.122,
+     "end": 8.162
+    },
+    {
+     "text": "dag",
+     "at": 9,
+     "start": 8.242,
+     "end": 9.202
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "lang": "is",
+   "text": "Snemma í morgun er slydda. Svo verður alskýjað. Hitinn er um eina gráðu. Það er norðanátt, fjórir til fimm metrar á sekúndu.",
+   "translation": "Early this morning there is sleet. Then it will be overcast. The temperature is about one degree. There is a north wind, four to five metres per second.",
+   "start": 9.535,
+   "end": 20.767,
+   "words": [
+    {
+     "text": "Snemma",
+     "at": 0,
+     "start": 9.535,
+     "end": 10.015
+    },
+    {
+     "text": "í",
+     "at": 7,
+     "start": 10.055,
+     "end": 10.095
+    },
+    {
+     "text": "morgun",
+     "at": 9,
+     "start": 10.175,
+     "end": 10.575
+    },
+    {
+     "text": "er",
+     "at": 16,
+     "start": 10.655,
+     "end": 10.815
+    },
+    {
+     "text": "slydda",
+     "at": 19,
+     "start": 10.895,
+     "end": 11.935
+    },
+    {
+     "text": "Svo",
+     "at": 27,
+     "start": 11.975,
+     "end": 12.175
+    },
+    {
+     "text": "verður",
+     "at": 31,
+     "start": 12.255,
+     "end": 12.575
+    },
+    {
+     "text": "alskýjað",
+     "at": 38,
+     "start": 12.735,
+     "end": 13.935
+    },
+    {
+     "text": "Hitinn",
+     "at": 48,
+     "start": 14.095,
+     "end": 14.495
+    },
+    {
+     "text": "er",
+     "at": 55,
+     "start": 14.535,
+     "end": 14.575
+    },
+    {
+     "text": "um",
+     "at": 58,
+     "start": 14.655,
+     "end": 14.815
+    },
+    {
+     "text": "eina",
+     "at": 61,
+     "start": 14.855,
+     "end": 15.135
+    },
+    {
+     "text": "gráðu",
+     "at": 66,
+     "start": 15.215,
+     "end": 16.175
+    },
+    {
+     "text": "Það",
+     "at": 73,
+     "start": 16.215,
+     "end": 16.335
+    },
+    {
+     "text": "er",
+     "at": 77,
+     "start": 16.415,
+     "end": 16.495
+    },
+    {
+     "text": "norðanátt",
+     "at": 80,
+     "start": 16.575,
+     "end": 17.695
+    },
+    {
+     "text": "fjórir",
+     "at": 91,
+     "start": 17.775,
+     "end": 18.175
+    },
+    {
+     "text": "til",
+     "at": 98,
+     "start": 18.335,
+     "end": 18.495
+    },
+    {
+     "text": "fimm",
+     "at": 102,
+     "start": 18.575,
+     "end": 18.735
+    },
+    {
+     "text": "metrar",
+     "at": 107,
+     "start": 18.815,
+     "end": 19.215
+    },
+    {
+     "text": "á",
+     "at": 114,
+     "start": 19.295,
+     "end": 19.375
+    },
+    {
+     "text": "sekúndu",
+     "at": 116,
+     "start": 19.455,
+     "end": 20.735
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "lang": "is",
+   "text": "Eftir hádegi kólnar og byrjar að snjóa. Síðdegis og í kvöld er snjókoma og mínus ein gráða. Í kvöld hvessir aðeins, upp í átta metra á sekúndu.",
+   "translation": "In the afternoon it gets colder and starts to snow. Later in the afternoon and this evening there is snowfall and minus one degree. This evening the wind picks up a little, up to eight metres per second.",
+   "start": 21.055,
+   "end": 32.522,
+   "words": [
+    {
+     "text": "Eftir",
+     "at": 0,
+     "start": 21.055,
+     "end": 21.375
+    },
+    {
+     "text": "hádegi",
+     "at": 6,
+     "start": 21.415,
+     "end": 22.015
+    },
+    {
+     "text": "kólnar",
+     "at": 13,
+     "start": 22.095,
+     "end": 22.735
+    },
+    {
+     "text": "og",
+     "at": 20,
+     "start": 22.815,
+     "end": 22.895
+    },
+    {
+     "text": "byrjar",
+     "at": 23,
+     "start": 22.935,
+     "end": 23.215
+    },
+    {
+     "text": "að",
+     "at": 30,
+     "start": 23.242,
+     "end": 23.295
+    },
+    {
+     "text": "snjóa",
+     "at": 33,
+     "start": 23.375,
+     "end": 24.455
+    },
+    {
+     "text": "Síðdegis",
+     "at": 40,
+     "start": 24.495,
+     "end": 25.055
+    },
+    {
+     "text": "og",
+     "at": 49,
+     "start": 25.135,
+     "end": 25.215
+    },
+    {
+     "text": "í",
+     "at": 52,
+     "start": 25.295,
+     "end": 25.335
+    },
+    {
+     "text": "kvöld",
+     "at": 54,
+     "start": 25.375,
+     "end": 25.775
+    },
+    {
+     "text": "er",
+     "at": 60,
+     "start": 25.855,
+     "end": 26.015
+    },
+    {
+     "text": "snjókoma",
+     "at": 63,
+     "start": 26.095,
+     "end": 26.815
+    },
+    {
+     "text": "og",
+     "at": 72,
+     "start": 26.895,
+     "end": 26.975
+    },
+    {
+     "text": "mínus",
+     "at": 75,
+     "start": 27.055,
+     "end": 27.535
+    },
+    {
+     "text": "ein",
+     "at": 81,
+     "start": 27.615,
+     "end": 27.775
+    },
+    {
+     "text": "gráða",
+     "at": 85,
+     "start": 27.855,
+     "end": 28.775
+    },
+    {
+     "text": "Í",
+     "at": 92,
+     "start": 28.815,
+     "end": 28.895
+    },
+    {
+     "text": "kvöld",
+     "at": 94,
+     "start": 28.975,
+     "end": 29.295
+    },
+    {
+     "text": "hvessir",
+     "at": 100,
+     "start": 29.375,
+     "end": 29.775
+    },
+    {
+     "text": "aðeins",
+     "at": 108,
+     "start": 29.855,
+     "end": 30.455
+    },
+    {
+     "text": "upp",
+     "at": 116,
+     "start": 30.495,
+     "end": 30.575
+    },
+    {
+     "text": "í",
+     "at": 120,
+     "start": 30.735,
+     "end": 30.775
+    },
+    {
+     "text": "átta",
+     "at": 122,
+     "start": 30.815,
+     "end": 31.055
+    },
+    {
+     "text": "metra",
+     "at": 127,
+     "start": 31.135,
+     "end": 31.455
+    },
+    {
+     "text": "á",
+     "at": 133,
+     "start": 31.535,
+     "end": 31.575
+    },
+    {
+     "text": "sekúndu",
+     "at": 135,
+     "start": 31.615,
+     "end": 32.575
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "lang": "is",
+   "text": "Sólin kemur upp tuttugu og eina mínútu í tólf og sest klukkan hálf þrjú.",
+   "translation": "The sun rises at twenty-one minutes to twelve and sets at half past two.",
+   "start": 32.81,
+   "end": 38.531,
+   "words": [
+    {
+     "text": "Sólin",
+     "at": 0,
+     "start": 32.81,
+     "end": 33.29
+    },
+    {
+     "text": "kemur",
+     "at": 6,
+     "start": 33.37,
+     "end": 33.61
+    },
+    {
+     "text": "upp",
+     "at": 12,
+     "start": 33.69,
+     "end": 33.93
+    },
+    {
+     "text": "tuttugu",
+     "at": 16,
+     "start": 34.01,
+     "end": 34.33
+    },
+    {
+     "text": "og",
+     "at": 24,
+     "start": 34.41,
+     "end": 34.49
+    },
+    {
+     "text": "eina",
+     "at": 27,
+     "start": 34.53,
+     "end": 34.73
+    },
+    {
+     "text": "mínútu",
+     "at": 32,
+     "start": 34.81,
+     "end": 35.21
+    },
+    {
+     "text": "í",
+     "at": 39,
+     "start": 35.29,
+     "end": 35.37
+    },
+    {
+     "text": "tólf",
+     "at": 41,
+     "start": 35.49,
+     "end": 35.77
+    },
+    {
+     "text": "og",
+     "at": 46,
+     "start": 36.17,
+     "end": 36.33
+    },
+    {
+     "text": "sest",
+     "at": 49,
+     "start": 36.41,
+     "end": 36.81
+    },
+    {
+     "text": "klukkan",
+     "at": 54,
+     "start": 36.97,
+     "end": 37.29
+    },
+    {
+     "text": "hálf",
+     "at": 62,
+     "start": 37.33,
+     "end": 37.61
+    },
+    {
+     "text": "þrjú",
+     "at": 67,
+     "start": 37.65,
+     "end": 38.49
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "lang": "is",
+   "text": "Frá Norðurþingi.",
+   "translation": "From Norðurþing.",
+   "start": 38.818,
+   "end": 40.699,
+   "words": [
+    {
+     "text": "Frá",
+     "at": 0,
+     "start": 38.818,
+     "end": 39.058
+    },
+    {
+     "text": "Norðurþingi",
+     "at": 4,
+     "start": 39.138,
+     "end": 40.658
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "lang": "is",
+   "text": "Opnunartími yfir hátíðirnar er kominn. Sundlaug Húsavíkur er opin frá klukkan tíu til klukkan tvö á aðfangadag. Hún er lokuð á jóladag og á nýársdag. Bókasafnið á Húsavík er lokað frá tuttugasta og fjórða til tuttugasta og sjötta desember.",
+   "translation": "The opening hours over the holidays are out. Húsavík swimming pool is open from ten to two on Christmas Eve. It is closed on Christmas Day and New Year's Day. Húsavík library is closed from the twenty-fourth to the twenty-sixth of December.",
+   "start": 40.986,
+   "end": 59.742,
+   "words": [
+    {
+     "text": "Opnunartími",
+     "at": 0,
+     "start": 40.986,
+     "end": 41.946
+    },
+    {
+     "text": "yfir",
+     "at": 12,
+     "start": 41.986,
+     "end": 42.186
+    },
+    {
+     "text": "hátíðirnar",
+     "at": 17,
+     "start": 42.226,
+     "end": 42.986
+    },
+    {
+     "text": "er",
+     "at": 28,
+     "start": 43.066,
+     "end": 43.146
+    },
+    {
+     "text": "kominn",
+     "at": 31,
+     "start": 43.226,
+     "end": 44.386
+    },
+    {
+     "text": "Sundlaug",
+     "at": 39,
+     "start": 44.426,
+     "end": 44.826
+    },
+    {
+     "text": "Húsavíkur",
+     "at": 48,
+     "start": 44.906,
+     "end": 45.626
+    },
+    {
+     "text": "er",
+     "at": 58,
+     "start": 45.706,
+     "end": 45.866
+    },
+    {
+     "text": "opin",
+     "at": 61,
+     "start": 45.946,
+     "end": 46.266
+    },
+    {
+     "text": "frá",
+     "at": 66,
+     "start": 46.346,
+     "end": 46.506
+    },
+    {
+     "text": "klukkan",
+     "at": 70,
+     "start": 46.546,
+     "end": 46.826
+    },
+    {
+     "text": "tíu",
+     "at": 78,
+     "start": 46.906,
+     "end": 47.386
+    },
+    {
+     "text": "til",
+     "at": 82,
+     "start": 47.466,
+     "end": 47.546
+    },
+    {
+     "text": "klukkan",
+     "at": 86,
+     "start": 47.626,
+     "end": 47.946
+    },
+    {
+     "text": "tvö",
+     "at": 94,
+     "start": 48.026,
+     "end": 48.426
+    },
+    {
+     "text": "á",
+     "at": 98,
+     "start": 48.586,
+     "end": 48.626
+    },
+    {
+     "text": "aðfangadag",
+     "at": 100,
+     "start": 48.666,
+     "end": 50.053
+    },
+    {
+     "text": "Hún",
+     "at": 112,
+     "start": 50.079,
+     "end": 50.186
+    },
+    {
+     "text": "er",
+     "at": 116,
+     "start": 50.266,
+     "end": 50.346
+    },
+    {
+     "text": "lokuð",
+     "at": 119,
+     "start": 50.506,
+     "end": 50.906
+    },
+    {
+     "text": "á",
+     "at": 125,
+     "start": 51.066,
+     "end": 51.093
+    },
+    {
+     "text": "jóladag",
+     "at": 127,
+     "start": 51.119,
+     "end": 51.786
+    },
+    {
+     "text": "og",
+     "at": 135,
+     "start": 51.866,
+     "end": 51.946
+    },
+    {
+     "text": "á",
+     "at": 138,
+     "start": 52.026,
+     "end": 52.106
+    },
+    {
+     "text": "nýársdag",
+     "at": 140,
+     "start": 52.146,
+     "end": 53.493
+    },
+    {
+     "text": "Bókasafnið",
+     "at": 150,
+     "start": 53.519,
+     "end": 54.186
+    },
+    {
+     "text": "á",
+     "at": 161,
+     "start": 54.266,
+     "end": 54.306
+    },
+    {
+     "text": "Húsavík",
+     "at": 163,
+     "start": 54.346,
+     "end": 54.986
+    },
+    {
+     "text": "er",
+     "at": 171,
+     "start": 55.066,
+     "end": 55.146
+    },
+    {
+     "text": "lokað",
+     "at": 174,
+     "start": 55.226,
+     "end": 55.706
+    },
+    {
+     "text": "frá",
+     "at": 180,
+     "start": 55.746,
+     "end": 55.946
+    },
+    {
+     "text": "tuttugasta",
+     "at": 184,
+     "start": 55.986,
+     "end": 56.426
+    },
+    {
+     "text": "og",
+     "at": 195,
+     "start": 56.466,
+     "end": 56.506
+    },
+    {
+     "text": "fjórða",
+     "at": 198,
+     "start": 56.586,
+     "end": 57.066
+    },
+    {
+     "text": "til",
+     "at": 205,
+     "start": 57.146,
+     "end": 57.306
+    },
+    {
+     "text": "tuttugasta",
+     "at": 209,
+     "start": 57.346,
+     "end": 57.866
+    },
+    {
+     "text": "og",
+     "at": 220,
+     "start": 57.906,
+     "end": 57.946
+    },
+    {
+     "text": "sjötta",
+     "at": 223,
+     "start": 58.026,
+     "end": 58.426
+    },
+    {
+     "text": "desember",
+     "at": 230,
+     "start": 58.546,
+     "end": 59.786
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "lang": "is",
+   "text": "Viðburðir.",
+   "translation": "Events.",
+   "start": 60.029,
+   "end": 61.675,
+   "words": [
+    {
+     "text": "Viðburðir",
+     "at": 0,
+     "start": 60.029,
+     "end": 61.629
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "lang": "is",
+   "text": "Þriðjudaginn tuttugasta og annan desember eru jólatónleikar í Akureyrarkirkju. Kammerkórinn Hymnodia og Þórhildur Örvarsdóttir syngja. Tónleikarnir byrja klukkan níu um kvöldið.",
+   "translation": "On Tuesday the twenty-second of December there is a Christmas concert in Akureyri Church. The Hymnodia chamber choir and Þórhildur Örvarsdóttir sing. The concert starts at nine in the evening.",
+   "start": 61.962,
+   "end": 75.52,
+   "words": [
+    {
+     "text": "Þriðjudaginn",
+     "at": 0,
+     "start": 61.962,
+     "end": 62.682
+    },
+    {
+     "text": "tuttugasta",
+     "at": 13,
+     "start": 62.722,
+     "end": 63.242
+    },
+    {
+     "text": "og",
+     "at": 24,
+     "start": 63.282,
+     "end": 63.322
+    },
+    {
+     "text": "annan",
+     "at": 27,
+     "start": 63.482,
+     "end": 63.722
+    },
+    {
+     "text": "desember",
+     "at": 33,
+     "start": 63.802,
+     "end": 64.442
+    },
+    {
+     "text": "eru",
+     "at": 42,
+     "start": 64.602,
+     "end": 64.842
+    },
+    {
+     "text": "jólatónleikar",
+     "at": 46,
+     "start": 64.882,
+     "end": 65.882
+    },
+    {
+     "text": "í",
+     "at": 60,
+     "start": 66.042,
+     "end": 66.082
+    },
+    {
+     "text": "Akureyrarkirkju",
+     "at": 62,
+     "start": 66.122,
+     "end": 67.762
+    },
+    {
+     "text": "Kammerkórinn",
+     "at": 79,
+     "start": 67.802,
+     "end": 68.522
+    },
+    {
+     "text": "Hymnodia",
+     "at": 92,
+     "start": 68.562,
+     "end": 69.402
+    },
+    {
+     "text": "og",
+     "at": 101,
+     "start": 69.482,
+     "end": 69.562
+    },
+    {
+     "text": "Þórhildur",
+     "at": 104,
+     "start": 69.642,
+     "end": 70.202
+    },
+    {
+     "text": "Örvarsdóttir",
+     "at": 114,
+     "start": 70.282,
+     "end": 71.002
+    },
+    {
+     "text": "syngja",
+     "at": 127,
+     "start": 71.042,
+     "end": 72.082
+    },
+    {
+     "text": "Tónleikarnir",
+     "at": 135,
+     "start": 72.122,
+     "end": 72.842
+    },
+    {
+     "text": "byrja",
+     "at": 148,
+     "start": 72.882,
+     "end": 73.082
+    },
+    {
+     "text": "klukkan",
+     "at": 154,
+     "start": 73.162,
+     "end": 73.482
+    },
+    {
+     "text": "níu",
+     "at": 162,
+     "start": 73.562,
+     "end": 73.962
+    },
+    {
+     "text": "um",
+     "at": 166,
+     "start": 74.042,
+     "end": 74.122
+    },
+    {
+     "text": "kvöldið",
+     "at": 169,
+     "start": 74.202,
+     "end": 75.562
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "lang": "is",
+   "text": "Fréttir dagsins.",
+   "translation": "Today's news.",
+   "start": 75.807,
+   "end": 77.61,
+   "words": [
+    {
+     "text": "Fréttir",
+     "at": 0,
+     "start": 75.807,
+     "end": 76.367
+    },
+    {
+     "text": "dagsins",
+     "at": 8,
+     "start": 76.407,
+     "end": 77.567
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "lang": "is",
+   "text": "Nunnur í Hafnarfirði smíðuðu jólafjárhús. Þær bjóða bæði dýr og menn velkomin. Þar eru allir vinir.",
+   "translation": "Nuns in Hafnarfjörður built a Christmas sheep shed. They welcome both animals and people. Everyone is friends there.",
+   "start": 77.897,
+   "end": 87.693,
+   "words": [
+    {
+     "text": "Nunnur",
+     "at": 0,
+     "start": 77.897,
+     "end": 78.297
+    },
+    {
+     "text": "í",
+     "at": 7,
+     "start": 78.377,
+     "end": 78.457
+    },
+    {
+     "text": "Hafnarfirði",
+     "at": 9,
+     "start": 78.537,
+     "end": 79.257
+    },
+    {
+     "text": "smíðuðu",
+     "at": 21,
+     "start": 79.417,
+     "end": 79.977
+    },
+    {
+     "text": "jólafjárhús",
+     "at": 29,
+     "start": 80.017,
+     "end": 81.497
+    },
+    {
+     "text": "Þær",
+     "at": 42,
+     "start": 81.537,
+     "end": 81.657
+    },
+    {
+     "text": "bjóða",
+     "at": 46,
+     "start": 81.737,
+     "end": 82.137
+    },
+    {
+     "text": "bæði",
+     "at": 52,
+     "start": 82.177,
+     "end": 82.537
+    },
+    {
+     "text": "dýr",
+     "at": 57,
+     "start": 82.617,
+     "end": 83.017
+    },
+    {
+     "text": "og",
+     "at": 61,
+     "start": 83.097,
+     "end": 83.257
+    },
+    {
+     "text": "menn",
+     "at": 64,
+     "start": 83.337,
+     "end": 83.657
+    },
+    {
+     "text": "velkomin",
+     "at": 69,
+     "start": 83.737,
+     "end": 84.857
+    },
+    {
+     "text": "Þar",
+     "at": 79,
+     "start": 84.897,
+     "end": 85.257
+    },
+    {
+     "text": "eru",
+     "at": 83,
+     "start": 85.337,
+     "end": 85.657
+    },
+    {
+     "text": "allir",
+     "at": 87,
+     "start": 85.737,
+     "end": 86.137
+    },
+    {
+     "text": "vinir",
+     "at": 93,
+     "start": 86.217,
+     "end": 87.657
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "lang": "is",
+   "text": "Fimm orð dagsins. Fyrsta orðið er kvenkynsorð.",
+   "translation": "Five words of the day. The first word is a feminine noun.",
+   "start": 87.98,
+   "end": 92.97,
+   "words": [
+    {
+     "text": "Fimm",
+     "at": 0,
+     "start": 87.98,
+     "end": 88.38
+    },
+    {
+     "text": "orð",
+     "at": 5,
+     "start": 88.46,
+     "end": 88.78
+    },
+    {
+     "text": "dagsins",
+     "at": 9,
+     "start": 88.86,
+     "end": 90.3
+    },
+    {
+     "text": "Fyrsta",
+     "at": 18,
+     "start": 90.34,
+     "end": 90.7
+    },
+    {
+     "text": "orðið",
+     "at": 25,
+     "start": 90.78,
+     "end": 91.26
+    },
+    {
+     "text": "er",
+     "at": 31,
+     "start": 91.34,
+     "end": 91.5
+    },
+    {
+     "text": "kvenkynsorð",
+     "at": 34,
+     "start": 91.54,
+     "end": 92.94
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "lang": "is",
+   "text": "slydda",
+   "translation": "sleet",
+   "start": 93.257,
+   "end": 94.328,
+   "words": [
+    {
+     "text": "slydda",
+     "at": 0,
+     "start": 93.257,
+     "end": 94.377
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "lang": "en",
+   "text": "Sleet.",
+   "translation": "Sleet.",
+   "start": 94.772,
+   "end": 95.687,
+   "words": [
+    {
+     "text": "Sleet",
+     "at": 0,
+     "start": 94.772,
+     "end": 95.732
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "lang": "is",
+   "text": "Það er slydda í morgun.",
+   "translation": "There is sleet this morning.",
+   "start": 96.131,
+   "end": 97.855,
+   "words": [
+    {
+     "text": "Það",
+     "at": 0,
+     "start": 96.131,
+     "end": 96.291
+    },
+    {
+     "text": "er",
+     "at": 4,
+     "start": 96.371,
+     "end": 96.451
+    },
+    {
+     "text": "slydda",
+     "at": 7,
+     "start": 96.491,
+     "end": 96.931
+    },
+    {
+     "text": "í",
+     "at": 14,
+     "start": 96.971,
+     "end": 97.011
+    },
+    {
+     "text": "morgun",
+     "at": 16,
+     "start": 97.091,
+     "end": 97.891
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "lang": "en",
+   "text": "There is sleet this morning.",
+   "translation": "There is sleet this morning.",
+   "start": 98.299,
+   "end": 100.18,
+   "words": [
+    {
+     "text": "There",
+     "at": 0,
+     "start": 98.299,
+     "end": 98.539
+    },
+    {
+     "text": "is",
+     "at": 6,
+     "start": 98.619,
+     "end": 98.699
+    },
+    {
+     "text": "sleet",
+     "at": 9,
+     "start": 98.779,
+     "end": 99.099
+    },
+    {
+     "text": "this",
+     "at": 15,
+     "start": 99.219,
+     "end": 99.339
+    },
+    {
+     "text": "morning",
+     "at": 20,
+     "start": 99.419,
+     "end": 100.219
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "lang": "is",
+   "text": "Annað orðið er líka kvenkynsorð.",
+   "translation": "The second word is also a feminine noun.",
+   "start": 100.624,
+   "end": 103.393,
+   "words": [
+    {
+     "text": "Annað",
+     "at": 0,
+     "start": 100.624,
+     "end": 101.024
+    },
+    {
+     "text": "orðið",
+     "at": 6,
+     "start": 101.104,
+     "end": 101.584
+    },
+    {
+     "text": "er",
+     "at": 12,
+     "start": 101.664,
+     "end": 101.744
+    },
+    {
+     "text": "líka",
+     "at": 15,
+     "start": 101.824,
+     "end": 102.144
+    },
+    {
+     "text": "kvenkynsorð",
+     "at": 20,
+     "start": 102.224,
+     "end": 103.344
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "lang": "is",
+   "text": "snjókoma",
+   "translation": "snowfall",
+   "start": 103.68,
+   "end": 104.908,
+   "words": [
+    {
+     "text": "snjókoma",
+     "at": 0,
+     "start": 103.68,
+     "end": 104.96
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "lang": "en",
+   "text": "Snowfall.",
+   "translation": "Snowfall.",
+   "start": 105.352,
+   "end": 106.58,
+   "words": [
+    {
+     "text": "Snowfall",
+     "at": 0,
+     "start": 105.352,
+     "end": 106.392
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "lang": "is",
+   "text": "Snjókoman byrjar eftir hádegi.",
+   "translation": "The snowfall starts in the afternoon.",
+   "start": 107.024,
+   "end": 109.714,
+   "words": [
+    {
+     "text": "Snjókoman",
+     "at": 0,
+     "start": 107.024,
+     "end": 107.904
+    },
+    {
+     "text": "byrjar",
+     "at": 10,
+     "start": 107.984,
+     "end": 108.384
+    },
+    {
+     "text": "eftir",
+     "at": 17,
+     "start": 108.464,
+     "end": 108.784
+    },
+    {
+     "text": "hádegi",
+     "at": 23,
+     "start": 108.864,
+     "end": 109.744
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "lang": "en",
+   "text": "The snowfall starts in the afternoon.",
+   "translation": "The snowfall starts in the afternoon.",
+   "start": 110.158,
+   "end": 112.588,
+   "words": [
+    {
+     "text": "The",
+     "at": 0,
+     "start": 110.158,
+     "end": 110.318
+    },
+    {
+     "text": "snowfall",
+     "at": 4,
+     "start": 110.398,
+     "end": 110.878
+    },
+    {
+     "text": "starts",
+     "at": 13,
+     "start": 110.958,
+     "end": 111.358
+    },
+    {
+     "text": "in",
+     "at": 20,
+     "start": 111.398,
+     "end": 111.438
+    },
+    {
+     "text": "the",
+     "at": 23,
+     "start": 111.518,
+     "end": 111.558
+    },
+    {
+     "text": "afternoon",
+     "at": 27,
+     "start": 111.598,
+     "end": 112.638
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "lang": "is",
+   "text": "Þriðja orðið er kvenkynsorð.",
+   "translation": "The third word is a feminine noun.",
+   "start": 113.032,
+   "end": 115.618,
+   "words": [
+    {
+     "text": "Þriðja",
+     "at": 0,
+     "start": 113.032,
+     "end": 113.512
+    },
+    {
+     "text": "orðið",
+     "at": 7,
+     "start": 113.592,
+     "end": 114.072
+    },
+    {
+     "text": "er",
+     "at": 13,
+     "start": 114.152,
+     "end": 114.232
+    },
+    {
+     "text": "kvenkynsorð",
+     "at": 16,
+     "start": 114.392,
+     "end": 115.592
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "lang": "is",
+   "text": "sundlaug",
+   "translation": "swimming pool",
+   "start": 115.905,
+   "end": 117.055,
+   "words": [
+    {
+     "text": "sundlaug",
+     "at": 0,
+     "start": 115.905,
+     "end": 117.025
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "lang": "en",
+   "text": "Swimming pool.",
+   "translation": "Swimming pool.",
+   "start": 117.499,
+   "end": 118.727,
+   "words": [
+    {
+     "text": "Swimming",
+     "at": 0,
+     "start": 117.499,
+     "end": 117.979
+    },
+    {
+     "text": "pool",
+     "at": 9,
+     "start": 118.059,
+     "end": 118.779
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "lang": "is",
+   "text": "Sundlaugin er lokuð á jóladag.",
+   "translation": "The swimming pool is closed on Christmas Day.",
+   "start": 119.171,
+   "end": 122.096,
+   "words": [
+    {
+     "text": "Sundlaugin",
+     "at": 0,
+     "start": 119.171,
+     "end": 119.971
+    },
+    {
+     "text": "er",
+     "at": 11,
+     "start": 120.131,
+     "end": 120.291
+    },
+    {
+     "text": "lokuð",
+     "at": 14,
+     "start": 120.411,
+     "end": 120.931
+    },
+    {
+     "text": "á",
+     "at": 20,
+     "start": 121.011,
+     "end": 121.091
+    },
+    {
+     "text": "jóladag",
+     "at": 22,
+     "start": 121.171,
+     "end": 122.131
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "lang": "en",
+   "text": "The swimming pool is closed on Christmas Day.",
+   "translation": "The swimming pool is closed on Christmas Day.",
+   "start": 122.54,
+   "end": 125.466,
+   "words": [
+    {
+     "text": "The",
+     "at": 0,
+     "start": 122.54,
+     "end": 122.62
+    },
+    {
+     "text": "swimming",
+     "at": 4,
+     "start": 122.7,
+     "end": 123.02
+    },
+    {
+     "text": "pool",
+     "at": 13,
+     "start": 123.1,
+     "end": 123.42
+    },
+    {
+     "text": "is",
+     "at": 18,
+     "start": 123.5,
+     "end": 123.66
+    },
+    {
+     "text": "closed",
+     "at": 21,
+     "start": 123.74,
+     "end": 124.22
+    },
+    {
+     "text": "on",
+     "at": 28,
+     "start": 124.3,
+     "end": 124.38
+    },
+    {
+     "text": "Christmas",
+     "at": 31,
+     "start": 124.46,
+     "end": 124.78
+    },
+    {
+     "text": "Day",
+     "at": 41,
+     "start": 124.94,
+     "end": 125.5
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "lang": "is",
+   "text": "Fjórða orðið er hvorugkynsorð.",
+   "translation": "The fourth word is a neuter noun.",
+   "start": 125.91,
+   "end": 128.914,
+   "words": [
+    {
+     "text": "Fjórða",
+     "at": 0,
+     "start": 125.91,
+     "end": 126.39
+    },
+    {
+     "text": "orðið",
+     "at": 7,
+     "start": 126.47,
+     "end": 126.95
+    },
+    {
+     "text": "er",
+     "at": 13,
+     "start": 127.11,
+     "end": 127.27
+    },
+    {
+     "text": "hvorugkynsorð",
+     "at": 16,
+     "start": 127.43,
+     "end": 128.87
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "lang": "is",
+   "text": "dýr",
+   "translation": "animal",
+   "start": 129.202,
+   "end": 130.038,
+   "words": [
+    {
+     "text": "dýr",
+     "at": 0,
+     "start": 129.202,
+     "end": 130.082
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "lang": "en",
+   "text": "Animal.",
+   "translation": "Animal.",
+   "start": 130.482,
+   "end": 131.318,
+   "words": [
+    {
+     "text": "Animal",
+     "at": 0,
+     "start": 130.482,
+     "end": 131.362
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "lang": "is",
+   "text": "Öll dýr eru velkomin.",
+   "translation": "All animals are welcome.",
+   "start": 131.762,
+   "end": 133.878,
+   "words": [
+    {
+     "text": "Öll",
+     "at": 0,
+     "start": 131.762,
+     "end": 132.162
+    },
+    {
+     "text": "dýr",
+     "at": 4,
+     "start": 132.242,
+     "end": 132.562
+    },
+    {
+     "text": "eru",
+     "at": 8,
+     "start": 132.722,
+     "end": 132.882
+    },
+    {
+     "text": "velkomin",
+     "at": 12,
+     "start": 132.962,
+     "end": 133.842
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "lang": "en",
+   "text": "All animals are welcome.",
+   "translation": "All animals are welcome.",
+   "start": 134.322,
+   "end": 136.202,
+   "words": [
+    {
+     "text": "All",
+     "at": 0,
+     "start": 134.322,
+     "end": 134.642
+    },
+    {
+     "text": "animals",
+     "at": 4,
+     "start": 134.722,
+     "end": 135.202
+    },
+    {
+     "text": "are",
+     "at": 12,
+     "start": 135.282,
+     "end": 135.362
+    },
+    {
+     "text": "welcome",
+     "at": 16,
+     "start": 135.442,
+     "end": 136.242
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "lang": "is",
+   "text": "Fimmta orðið er sögn.",
+   "translation": "The fifth word is a verb.",
+   "start": 136.647,
+   "end": 139.076,
+   "words": [
+    {
+     "text": "Fimmta",
+     "at": 0,
+     "start": 136.647,
+     "end": 137.127
+    },
+    {
+     "text": "orðið",
+     "at": 7,
+     "start": 137.207,
+     "end": 137.687
+    },
+    {
+     "text": "er",
+     "at": 13,
+     "start": 137.847,
+     "end": 138.087
+    },
+    {
+     "text": "sögn",
+     "at": 16,
+     "start": 138.327,
+     "end": 139.047
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "lang": "is",
+   "text": "að opna",
+   "translation": "to open",
+   "start": 139.363,
+   "end": 140.513,
+   "words": [
+    {
+     "text": "að",
+     "at": 0,
+     "start": 139.363,
+     "end": 139.603
+    },
+    {
+     "text": "opna",
+     "at": 3,
+     "start": 139.683,
+     "end": 140.483
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "lang": "en",
+   "text": "To open.",
+   "translation": "To open.",
+   "start": 140.957,
+   "end": 141.949,
+   "words": [
+    {
+     "text": "To",
+     "at": 0,
+     "start": 140.957,
+     "end": 141.197
+    },
+    {
+     "text": "open",
+     "at": 3,
+     "start": 141.277,
+     "end": 141.997
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "lang": "is",
+   "text": "Bókasafnið opnar klukkan tíu.",
+   "translation": "The library opens at ten.",
+   "start": 142.393,
+   "end": 144.823,
+   "words": [
+    {
+     "text": "Bókasafnið",
+     "at": 0,
+     "start": 142.393,
+     "end": 143.273
+    },
+    {
+     "text": "opnar",
+     "at": 11,
+     "start": 143.393,
+     "end": 143.753
+    },
+    {
+     "text": "klukkan",
+     "at": 17,
+     "start": 143.833,
+     "end": 144.073
+    },
+    {
+     "text": "tíu",
+     "at": 25,
+     "start": 144.233,
+     "end": 144.873
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "lang": "en",
+   "text": "The library opens at ten.",
+   "translation": "The library opens at ten.",
+   "start": 145.267,
+   "end": 147.461,
+   "words": [
+    {
+     "text": "The",
+     "at": 0,
+     "start": 145.267,
+     "end": 145.427
+    },
+    {
+     "text": "library",
+     "at": 4,
+     "start": 145.707,
+     "end": 145.987
+    },
+    {
+     "text": "opens",
+     "at": 12,
+     "start": 146.147,
+     "end": 146.547
+    },
+    {
+     "text": "at",
+     "at": 18,
+     "start": 146.667,
+     "end": 146.787
+    },
+    {
+     "text": "ten",
+     "at": 21,
+     "start": 146.987,
+     "end": 147.507
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "lang": "is",
+   "text": "Setning dagsins.",
+   "translation": "Sentence of the day.",
+   "start": 147.905,
+   "end": 149.394,
+   "words": [
+    {
+     "text": "Setning",
+     "at": 0,
+     "start": 147.905,
+     "end": 148.385
+    },
+    {
+     "text": "dagsins",
+     "at": 8,
+     "start": 148.465,
+     "end": 149.345
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "lang": "is",
+   "text": "Hvenær opnar sundlaugin á morgun?",
+   "translation": "When does the swimming pool open tomorrow?",
+   "start": 149.682,
+   "end": 152.111,
+   "words": [
+    {
+     "text": "Hvenær",
+     "at": 0,
+     "start": 149.682,
+     "end": 150.162
+    },
+    {
+     "text": "opnar",
+     "at": 7,
+     "start": 150.242,
+     "end": 150.562
+    },
+    {
+     "text": "sundlaugin",
+     "at": 13,
+     "start": 150.642,
+     "end": 151.282
+    },
+    {
+     "text": "á",
+     "at": 24,
+     "start": 151.322,
+     "end": 151.362
+    },
+    {
+     "text": "morgun",
+     "at": 26,
+     "start": 151.402,
+     "end": 152.162
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "lang": "en",
+   "text": "When does the swimming pool open tomorrow?",
+   "translation": "When does the swimming pool open tomorrow?",
+   "start": 152.555,
+   "end": 154.906,
+   "words": [
+    {
+     "text": "When",
+     "at": 0,
+     "start": 152.555,
+     "end": 152.795
+    },
+    {
+     "text": "does",
+     "at": 5,
+     "start": 152.875,
+     "end": 152.955
+    },
+    {
+     "text": "the",
+     "at": 10,
+     "start": 153.035,
+     "end": 153.115
+    },
+    {
+     "text": "swimming",
+     "at": 14,
+     "start": 153.195,
+     "end": 153.515
+    },
+    {
+     "text": "pool",
+     "at": 23,
+     "start": 153.595,
+     "end": 153.755
+    },
+    {
+     "text": "open",
+     "at": 28,
+     "start": 153.835,
+     "end": 154.075
+    },
+    {
+     "text": "tomorrow",
+     "at": 33,
+     "start": 154.155,
+     "end": 154.955
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "lang": "is",
+   "text": "Hvenær opnar sundlaugin á morgun?",
+   "translation": "When does the swimming pool open tomorrow?",
+   "start": 155.35,
+   "end": 157.623,
+   "words": [
+    {
+     "text": "Hvenær",
+     "at": 0,
+     "start": 155.35,
+     "end": 155.75
+    },
+    {
+     "text": "opnar",
+     "at": 7,
+     "start": 155.83,
+     "end": 156.15
+    },
+    {
+     "text": "sundlaugin",
+     "at": 13,
+     "start": 156.23,
+     "end": 156.79
+    },
+    {
+     "text": "á",
+     "at": 24,
+     "start": 156.83,
+     "end": 156.87
+    },
+    {
+     "text": "morgun",
+     "at": 26,
+     "start": 156.91,
+     "end": 157.59
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "lang": "is",
+   "text": "Orðasambönd dagsins.",
+   "translation": "Phrases of the day.",
+   "start": 157.91,
+   "end": 160.183,
+   "words": [
+    {
+     "text": "Orðasambönd",
+     "at": 0,
+     "start": 157.91,
+     "end": 158.79
+    },
+    {
+     "text": "dagsins",
+     "at": 12,
+     "start": 158.87,
+     "end": 160.15
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "lang": "is",
+   "text": "Hvenær opnar",
+   "translation": "When does it open",
+   "start": 160.47,
+   "end": 162.038,
+   "words": [
+    {
+     "text": "Hvenær",
+     "at": 0,
+     "start": 160.47,
+     "end": 161.03
+    },
+    {
+     "text": "opnar",
+     "at": 7,
+     "start": 161.19,
+     "end": 162.07
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "lang": "en",
+   "text": "When does it open.",
+   "translation": "When does it open.",
+   "start": 162.482,
+   "end": 163.788,
+   "words": [
+    {
+     "text": "When",
+     "at": 0,
+     "start": 162.482,
+     "end": 162.722
+    },
+    {
+     "text": "does",
+     "at": 5,
+     "start": 162.802,
+     "end": 162.882
+    },
+    {
+     "text": "it",
+     "at": 10,
+     "start": 162.962,
+     "end": 163.042
+    },
+    {
+     "text": "open",
+     "at": 13,
+     "start": 163.122,
+     "end": 163.842
+    }
+   ]
+  },
+  {
+   "index": 43,
+   "lang": "is",
+   "text": "á morgun",
+   "translation": "tomorrow",
+   "start": 164.232,
+   "end": 165.224,
+   "words": [
+    {
+     "text": "á",
+     "at": 0,
+     "start": 164.232,
+     "end": 164.392
+    },
+    {
+     "text": "morgun",
+     "at": 2,
+     "start": 164.432,
+     "end": 165.272
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "lang": "en",
+   "text": "Tomorrow.",
+   "translation": "Tomorrow.",
+   "start": 165.669,
+   "end": 166.661,
+   "words": [
+    {
+     "text": "Tomorrow",
+     "at": 0,
+     "start": 165.669,
+     "end": 166.629
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "lang": "is",
+   "text": "Klæddu þig vel í snjónum. Eigðu góðan miðvikudag! Bless bless.",
+   "translation": "Dress well in the snow. Have a good Wednesday! Bye bye.",
+   "start": 167.105,
+   "end": 171.703,
+   "words": [
+    {
+     "text": "Klæddu",
+     "at": 0,
+     "start": 167.105,
+     "end": 167.505
+    },
+    {
+     "text": "þig",
+     "at": 7,
+     "start": 167.558,
+     "end": 167.665
+    },
+    {
+     "text": "vel",
+     "at": 11,
+     "start": 167.785,
+     "end": 167.905
+    },
+    {
+     "text": "í",
+     "at": 15,
+     "start": 167.945,
+     "end": 167.985
+    },
+    {
+     "text": "snjónum",
+     "at": 17,
+     "start": 168.065,
+     "end": 168.945
+    },
+    {
+     "text": "Eigðu",
+     "at": 26,
+     "start": 168.985,
+     "end": 169.265
+    },
+    {
+     "text": "góðan",
+     "at": 32,
+     "start": 169.345,
+     "end": 169.585
+    },
+    {
+     "text": "miðvikudag",
+     "at": 38,
+     "start": 169.665,
+     "end": 170.705
+    },
+    {
+     "text": "Bless",
+     "at": 50,
+     "start": 170.785,
+     "end": 170.945
+    },
+    {
+     "text": "bless",
+     "at": 56,
+     "start": 171.025,
+     "end": 171.745
+    }
+   ]
+  }
+ ]
+}

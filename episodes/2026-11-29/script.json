@@ -1,0 +1,407 @@
+{
+  "title": "Jólamarkaður og gola",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík!",
+      "translation": "Good morning from Húsavík!"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er sunnudagur, tuttugasti og níundi nóvember. Klukkan er rúmlega hálf sjö.",
+      "translation": "Today is Sunday, the twenty-ninth of November. It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er fyrsti sunnudagur í aðventu.",
+      "translation": "Today is the first Sunday of Advent."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er heiðskírt á Húsavík. Hitinn er tvær til þrjár gráður. Það er suðaustanátt, sex til átta metrar á sekúndu.",
+      "translation": "This morning it is clear in Húsavík. The temperature is two to three degrees. There is a southeast wind, six to eight metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Seinna í dag verður skýjað. Hitinn verður ein til tvær gráður. Vindurinn minnkar, þrír til fimm metrar á sekúndu. Það verður engin rigning og enginn snjór.",
+      "translation": "Later today it will be cloudy. The temperature will be one to two degrees. The wind drops, three to five metres per second. There will be no rain and no snow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í kvöld kólnar, niður í mínus eina gráðu.",
+      "translation": "This evening it gets colder, down to minus one degree."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólarupprás er klukkan ellefu mínútur í ellefu. Sólsetur er klukkan fjórar mínútur yfir þrjú.",
+      "translation": "Sunrise is at eleven minutes to eleven. Sunset is at four minutes past three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er jólamarkaður á Ráðhústorgi á Akureyri. Hann er opinn frá klukkan tvö til fimm. Það kostar ekkert.",
+      "translation": "Today there is a Christmas market on Ráðhústorg in Akureyri. It is open from two to five o'clock. It is free."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Laugardaginn fimmta desember fara jólasveinarnir í bað í Dimmuborgum. Þetta er viðburður fyrir börn.",
+      "translation": "On Saturday the fifth of December the Yule Lads take a bath in Dimmuborgir. This is an event for children."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Ísland tapaði fyrir Svíþjóð í handbolta í gær. Leikurinn fór þrjátíu og fjögur gegn tuttugu og einu. Þetta var síðasti leikurinn fyrir Evrópumótið, sem hefst þriðja desember.",
+      "translation": "Iceland lost to Sweden in handball yesterday. The game ended thirty-four to twenty-one. This was the last game before the European Championship, which starts on the third of December."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er kvenkynsorð.",
+      "translation": "The first word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "gola",
+      "translation": "breeze"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A light breeze.",
+      "translation": "A light breeze."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það er gola í dag.",
+      "translation": "There is a breeze today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "There is a breeze today.",
+      "translation": "There is a breeze today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er karlkynsorð.",
+      "translation": "The second word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "sunnudagur",
+      "translation": "Sunday"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sunday.",
+      "translation": "Sunday."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Í dag er sunnudagur.",
+      "translation": "Today is Sunday."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Today is Sunday.",
+      "translation": "Today is Sunday."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er hvorugkynsorð.",
+      "translation": "The third word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "bað",
+      "translation": "bath"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A bath.",
+      "translation": "A bath."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég fer í bað á kvöldin.",
+      "translation": "I take a bath in the evenings."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I take a bath in the evenings.",
+      "translation": "I take a bath in the evenings."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er sögn.",
+      "translation": "The fourth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að tapa",
+      "translation": "to lose"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To lose.",
+      "translation": "To lose."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Liðið tapaði leiknum.",
+      "translation": "The team lost the game."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The team lost the game.",
+      "translation": "The team lost the game."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er hvorugkynsorð.",
+      "translation": "The fifth word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "mót",
+      "translation": "tournament"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A tournament, a competition.",
+      "translation": "A tournament, a competition."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Mótið hefst í desember.",
+      "translation": "The tournament starts in December."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The tournament starts in December.",
+      "translation": "The tournament starts in December."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvað ætlar þú að gera í dag?",
+      "translation": "What are you going to do today?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "What are you going to do today?",
+      "translation": "What are you going to do today?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Hvað ætlar þú að gera í dag?",
+      "translation": "What are you going to do today?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvað ætlar þú",
+      "translation": "What are you going to"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "What are you going to.",
+      "translation": "What are you going to."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að gera",
+      "translation": "to do"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To do.",
+      "translation": "To do."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "í dag",
+      "translation": "today"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Today.",
+      "translation": "Today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan sunnudag! Bless bless.",
+      "translation": "Have a good Sunday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "gola",
+      "english": "breeze"
+    },
+    {
+      "icelandic": "sunnudagur",
+      "english": "Sunday"
+    },
+    {
+      "icelandic": "bað",
+      "english": "bath"
+    },
+    {
+      "icelandic": "að tapa",
+      "english": "to lose"
+    },
+    {
+      "icelandic": "mót",
+      "english": "tournament, competition"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Hvað ætlar þú að gera í dag?",
+    "english": "What are you going to do today?"
+  },
+  "phrases": [
+    {
+      "icelandic": "Hvað ætlar þú",
+      "english": "What are you going to"
+    },
+    {
+      "icelandic": "að gera",
+      "english": "to do"
+    },
+    {
+      "icelandic": "í dag",
+      "english": "today"
+    }
+  ],
+  "news_links": [
+    "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-8",
+    "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolabad-jolasveinanna-i-dimmuborgum",
+    "https://www.ruv.is/frettir/ithrottir/2026-11-28-allt-thad-helsta-svithjod-island-494370/"
+  ]
+}

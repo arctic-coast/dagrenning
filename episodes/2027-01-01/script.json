@@ -1,0 +1,368 @@
+{
+  "title": "Gleðilegt nýtt ár frá Húsavík",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík. Í dag er föstudagur, fyrsti janúar. Það er nýársdagur. Klukkan er um hálf sjö.",
+      "translation": "Good morning from Húsavík. Today is Friday, the first of January. It is New Year's Day. It is about half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Núna er alskýjað. Hitinn er mínus þrjár gráður. Það er norðanátt, sjö metrar á sekúndu.",
+      "translation": "Right now it is overcast. The temperature is minus three degrees. There is a north wind, seven metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag verður hitinn frá mínus þremur gráðum upp í núll gráður. Það verður alskýjað. Um klukkan fjögur byrjar að snjóa. Í kvöld hvessir, allt að fjórtán metrar á sekúndu.",
+      "translation": "Today the temperature will be from minus three degrees up to zero degrees. It will be overcast. At about four o'clock it starts to snow. This evening it gets windier, up to fourteen metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp tuttugu og tvær mínútur í tólf og sest þrettán mínútur í þrjú.",
+      "translation": "The sun rises at twenty-two minutes to twelve and sets at thirteen minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Ljótu hálfvitarnir spila á Græna hattinum á Akureyri. Tónleikarnir eru föstudaginn áttunda janúar, klukkan níu um kvöldið.",
+      "translation": "Ljótu hálfvitarnir are playing at Græni Hatturinn in Akureyri. The concert is on Friday the eighth of January, at nine in the evening."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Elvar Már er manneskja ársins. Hann tók þátt í björgun þegar fiskiskipið Jökull sökk í lok síðasta mánaðar. Hann fékk næstum fimmtíu prósent atkvæða.",
+      "translation": "Elvar Már is person of the year. He took part in a rescue when the fishing vessel Jökull sank at the end of last month. He got almost fifty percent of the votes."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Margir fóru á áramótabrennur um allt land í gærkvöld. Brennur voru á fjórtán stöðum á höfuðborgarsvæðinu.",
+      "translation": "Many people went to New Year's bonfires all over the country last night. There were bonfires in fourteen places in the capital area."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er kvenkynsorð.",
+      "translation": "The first word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "norðanátt",
+      "translation": "north wind"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "North wind.",
+      "translation": "North wind."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Í dag er norðanátt og kalt.",
+      "translation": "Today there is a north wind and it is cold."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Today there is a north wind and it is cold.",
+      "translation": "Today there is a north wind and it is cold."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er sögn.",
+      "translation": "The second word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að hvessa",
+      "translation": "to get windy"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To get windy.",
+      "translation": "To get windy."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Í kvöld fer að hvessa.",
+      "translation": "This evening it will start to get windy."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "This evening it will start to get windy.",
+      "translation": "This evening it will start to get windy."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er kvenkynsorð.",
+      "translation": "The third word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "manneskja",
+      "translation": "person"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Person.",
+      "translation": "Person."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hún er góð manneskja.",
+      "translation": "She is a good person."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "She is a good person.",
+      "translation": "She is a good person."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er hvorugkynsorð.",
+      "translation": "The fourth word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "fiskiskip",
+      "translation": "fishing vessel"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fishing vessel.",
+      "translation": "Fishing vessel."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Fiskiskipið er við bryggju.",
+      "translation": "The fishing vessel is at the pier."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The fishing vessel is at the pier.",
+      "translation": "The fishing vessel is at the pier."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er kvenkynsorð.",
+      "translation": "The fifth word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "kosning",
+      "translation": "vote, election"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Vote, or election.",
+      "translation": "Vote, or election."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hann vann kosninguna.",
+      "translation": "He won the vote."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "He won the vote.",
+      "translation": "He won the vote."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Gleðilegt nýtt ár og takk fyrir það gamla.",
+      "translation": "Happy New Year and thanks for the old one."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Happy New Year, and thanks for the old one.",
+      "translation": "Happy New Year, and thanks for the old one."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Gleðilegt nýtt ár og takk fyrir það gamla.",
+      "translation": "Happy New Year and thanks for the old one."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "gleðilegt nýtt ár",
+      "translation": "happy New Year"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Happy New Year.",
+      "translation": "Happy New Year."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "takk fyrir það gamla",
+      "translation": "thanks for the old one"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Thanks for the old one.",
+      "translation": "Thanks for the old one."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan nýársdag! Bless bless.",
+      "translation": "Have a good New Year's Day! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "norðanátt",
+      "english": "north wind"
+    },
+    {
+      "icelandic": "að hvessa",
+      "english": "to get windy"
+    },
+    {
+      "icelandic": "manneskja",
+      "english": "person"
+    },
+    {
+      "icelandic": "fiskiskip",
+      "english": "fishing vessel"
+    },
+    {
+      "icelandic": "kosning",
+      "english": "vote, election"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Gleðilegt nýtt ár og takk fyrir það gamla.",
+    "english": "Happy New Year, and thanks for the old one."
+  },
+  "phrases": [
+    {
+      "icelandic": "gleðilegt nýtt ár",
+      "english": "happy New Year"
+    },
+    {
+      "icelandic": "takk fyrir það gamla",
+      "english": "thanks for the old one"
+    }
+  ],
+  "news_links": [
+    "https://www.visitakureyri.is/en/whats-on/ljotu-halfvitarnir-33",
+    "https://www.ruv.is/frettir/innlent/2026-12-31-elvar-mar-er-manneskja-arsins-497409/",
+    "https://www.ruv.is/frettir/innlent/2027-01-01-fjolmennt-a-aramotabrennum-497419/"
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "title": "Verkfall á miðnætti",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Gott kvöld frá Húsavík. Í dag er fimmtudagurinn tíundi desember. Klukkan er um tuttugu mínútur í sjö.",
+      "translation": "Good evening from Húsavík. Today is Thursday the tenth of December. It is about twenty to seven."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í kvöld.",
+      "translation": "The weather this evening."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Það er kalt í kvöld. Hitinn er um mínus fimm gráður. Það er að þykkna upp. Seinna í kvöld verður alskýjað. Fyrir miðnætti fer hitinn upp í mínus tvær gráður. Það er hæg suðaustanátt, tveir til þrír metrar á sekúndu.",
+      "translation": "It is cold this evening. The temperature is about minus five degrees. It is clouding over. Later this evening it will be overcast. Before midnight the temperature rises to minus two degrees. There is a light southeasterly wind, two to three metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kom upp klukkan tuttugu og sex mínútur yfir ellefu. Hún settist klukkan tuttugu og þrjár mínútur í þrjú.",
+      "translation": "The sun rose at twenty-six minutes past eleven. It set at twenty-three minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fundur sveitarstjórnar Norðurþings var á dagskrá í dag klukkan eitt, í Orkustöðinni. Rætt var meðal annars um gjöld fyrir næsta ár og um þyrlu á Akureyri.",
+      "translation": "A meeting of the Norðurþing municipal council was scheduled today at one o'clock, in Orkustöðin. Topics included fees for next year and a helicopter in Akureyri."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Flugmenn og Icelandair funda í dag. Ef ekkert breytist hefst verkfall flugmanna á miðnætti.",
+      "translation": "Pilots and Icelandair are meeting today. If nothing changes, a pilots' strike begins at midnight."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Anne Carson tekur við Nóbelsverðlaununum í bókmenntum. Hún er fædd í Kanada, en hún er líka íslenskur ríkisborgari.",
+      "translation": "Anne Carson receives the Nobel Prize in Literature. She was born in Canada, but she is also an Icelandic citizen."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins. Fyrsta orðið er hvorugkynsorð.",
+      "translation": "Five words of the day. The first word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "verkfall",
+      "translation": "strike"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A strike.",
+      "translation": "A strike."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Verkfallið hefst á miðnætti.",
+      "translation": "The strike begins at midnight."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The strike begins at midnight.",
+      "translation": "The strike begins at midnight."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er karlkynsorð.",
+      "translation": "The second word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "flugmaður",
+      "translation": "pilot"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A pilot.",
+      "translation": "A pilot."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Flugmaðurinn er í verkfalli.",
+      "translation": "The pilot is on strike."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The pilot is on strike.",
+      "translation": "The pilot is on strike."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er hvorugkynsorð.",
+      "translation": "The third word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "miðnætti",
+      "translation": "midnight"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Midnight.",
+      "translation": "Midnight."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég fer að sofa fyrir miðnætti.",
+      "translation": "I go to bed before midnight."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I go to bed before midnight.",
+      "translation": "I go to bed before midnight."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er karlkynsorð.",
+      "translation": "The fourth word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "rithöfundur",
+      "translation": "writer"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A writer, an author.",
+      "translation": "A writer, an author."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hún er frægur rithöfundur.",
+      "translation": "She is a famous writer."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "She is a famous writer.",
+      "translation": "She is a famous writer."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að fljúga",
+      "translation": "to fly"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To fly.",
+      "translation": "To fly."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég ætla að fljúga til Reykjavíkur á morgun.",
+      "translation": "I am going to fly to Reykjavík tomorrow."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I am going to fly to Reykjavík tomorrow.",
+      "translation": "I am going to fly to Reykjavík tomorrow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég ætla að fara snemma að sofa í kvöld.",
+      "translation": "I'm going to go to bed early tonight."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I'm going to go to bed early tonight.",
+      "translation": "I'm going to go to bed early tonight."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Ég ætla að fara snemma að sofa í kvöld.",
+      "translation": "I'm going to go to bed early tonight."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "ég ætla að",
+      "translation": "I am going to"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I am going to.",
+      "translation": "I am going to."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að fara að sofa",
+      "translation": "to go to bed"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To go to bed.",
+      "translation": "To go to bed."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "í kvöld",
+      "translation": "tonight"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Tonight, this evening.",
+      "translation": "Tonight, this evening."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu gott fimmtudagskvöld! Bless bless.",
+      "translation": "Have a good Thursday evening! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "verkfall",
+      "english": "strike"
+    },
+    {
+      "icelandic": "flugmaður",
+      "english": "pilot"
+    },
+    {
+      "icelandic": "miðnætti",
+      "english": "midnight"
+    },
+    {
+      "icelandic": "rithöfundur",
+      "english": "writer, author"
+    },
+    {
+      "icelandic": "að fljúga",
+      "english": "to fly"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Ég ætla að fara snemma að sofa í kvöld.",
+    "english": "I'm going to go to bed early tonight."
+  },
+  "phrases": [
+    {
+      "icelandic": "ég ætla að",
+      "english": "I am going to"
+    },
+    {
+      "icelandic": "að fara að sofa",
+      "english": "to go to bed"
+    },
+    {
+      "icelandic": "í kvöld",
+      "english": "tonight, this evening"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/169-fundur-sveitarstjornar-nordurthings",
+    "https://www.ruv.is/frettir/innlent/2026-12-10-icelandair-og-flugmenn-funda-en-ekki-hja-rikissattasemjara-495605/",
+    "https://www.ruv.is/frettir/menning-og-daegurmal/2026-12-10-anne-carson-tekur-vid-nobelsverdlaununum-495608/"
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "title": "Aðfangadagur á Húsavík",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík. Í dag er fimmtudagurinn tuttugasti og fjórði desember. Það er aðfangadagur. Klukkan er rúmlega hálf sjö.",
+      "translation": "Good morning from Húsavík. Today is Thursday the twenty-fourth of December. It is Christmas Eve. It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er hitinn í kringum núll gráður. Núna er léttskýjað, en svo verður alskýjað. Um níuleytið hvessir úr austsuðaustri, ellefu til þrettán metrar á sekúndu.",
+      "translation": "This morning the temperature is around zero degrees. Right now there are few clouds, but then it becomes overcast. Around nine o'clock the wind picks up from the east-southeast, eleven to thirteen metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag verður hitinn ein til þrjár gráður. Eftir hádegi byrjar að rigna. Í kvöld kólnar og þá kemur slydda eða snjókoma. Sólin kemur upp klukkan fjórtán mínútur í tólf og sest upp úr hálf þrjú.",
+      "translation": "Today the temperature will be one to three degrees. After noon it starts to rain. This evening it gets colder and then there will be sleet or snow. The sun rises at fourteen minutes to twelve and sets just after half past two."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Norðurþing óskar öllum íbúum gleðilegra jóla og farsældar á nýju ári.",
+      "translation": "Norðurþing wishes all residents a merry Christmas and prosperity in the new year."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Minnum á að sundlaugin á Húsavík er opin í dag frá klukkan tíu til klukkan tvö. Bókasafnið á Húsavík er lokað í dag. Á morgun, jóladag, er sundlaugin lokuð.",
+      "translation": "A reminder that the Húsavík swimming pool is open today from ten to two. The Húsavík library is closed today. Tomorrow, Christmas Day, the pool is closed."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í nótt var ofurmáni á himni. Tunglið var óvenju nálægt jörðu. Stjörnufræðingur segir að það sé í fyrsta sinn í átta ár.",
+      "translation": "Last night there was a supermoon in the sky. The moon was unusually close to the Earth. An astronomer says it is the first time in eight years."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er karlkynsorð.",
+      "translation": "The first word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "aðfangadagur",
+      "translation": "Christmas Eve"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Christmas Eve.",
+      "translation": "Christmas Eve."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Á aðfangadag borðum við góðan mat.",
+      "translation": "On Christmas Eve we eat good food."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "On Christmas Eve we eat good food.",
+      "translation": "On Christmas Eve we eat good food."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er hvorugkynsorð.",
+      "translation": "The second word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "tungl",
+      "translation": "moon"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Moon.",
+      "translation": "Moon."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Tunglið er stórt í nótt.",
+      "translation": "The moon is big tonight."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The moon is big tonight.",
+      "translation": "The moon is big tonight."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er kvenkynsorð.",
+      "translation": "The third word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "jörð",
+      "translation": "earth"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Earth.",
+      "translation": "Earth."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Tunglið er nálægt jörðu.",
+      "translation": "The moon is close to the Earth."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The moon is close to the Earth.",
+      "translation": "The moon is close to the Earth."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er karlkynsorð.",
+      "translation": "The fourth word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "íbúi",
+      "translation": "resident"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Resident.",
+      "translation": "Resident."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég er íbúi á Húsavík.",
+      "translation": "I am a resident of Húsavík."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I am a resident of Húsavík.",
+      "translation": "I am a resident of Húsavík."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að sjá",
+      "translation": "to see"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To see.",
+      "translation": "To see."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég sé tunglið á himninum.",
+      "translation": "I see the moon in the sky."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I see the moon in the sky.",
+      "translation": "I see the moon in the sky."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Gleðileg jól, hafðu það gott um hátíðirnar.",
+      "translation": "Merry Christmas, have a good time over the holidays."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Merry Christmas, have a good time over the holidays.",
+      "translation": "Merry Christmas, have a good time over the holidays."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Gleðileg jól, hafðu það gott um hátíðirnar.",
+      "translation": "Merry Christmas, have a good time over the holidays."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Gleðileg jól",
+      "translation": "Merry Christmas"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Merry Christmas.",
+      "translation": "Merry Christmas."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "hafðu það gott",
+      "translation": "have a good time"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Have a good time, take care.",
+      "translation": "Have a good time, take care."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "um hátíðirnar",
+      "translation": "over the holidays"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Over the holidays.",
+      "translation": "Over the holidays."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan aðfangadag og gleðileg jól! Bless bless.",
+      "translation": "Have a good Christmas Eve and merry Christmas! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "aðfangadagur",
+      "english": "Christmas Eve"
+    },
+    {
+      "icelandic": "tungl",
+      "english": "moon"
+    },
+    {
+      "icelandic": "jörð",
+      "english": "earth"
+    },
+    {
+      "icelandic": "íbúi",
+      "english": "resident"
+    },
+    {
+      "icelandic": "að sjá",
+      "english": "to see"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Gleðileg jól, hafðu það gott um hátíðirnar.",
+    "english": "Merry Christmas, have a good time over the holidays."
+  },
+  "phrases": [
+    {
+      "icelandic": "Gleðileg jól",
+      "english": "Merry Christmas"
+    },
+    {
+      "icelandic": "hafðu það gott",
+      "english": "have a good time, take care"
+    },
+    {
+      "icelandic": "um hátíðirnar",
+      "english": "over the holidays"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/jolakvedja-fra-sveitarfelaginu",
+    "https://www.nordurthing.is/is/frettir/opnunartimi-yfir-hatidirnar-1",
+    "https://www.ruv.is/frettir/innlent/2026-12-23-ofurmani-heilsar-a-adfangadagsmorgun-496832/"
+  ]
+}

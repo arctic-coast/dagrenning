@@ -1,0 +1,358 @@
+{
+  "title": "Snjór og slydda á mánudegi",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík. Í dag er mánudagurinn tuttugasti og áttundi desember. Klukkan er rúmlega hálf sjö.",
+      "translation": "Good morning from Húsavík. Today is Monday the twenty-eighth of December. It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag. Núna er skýjað og ein gráða. Vindurinn er hægur, úr suðaustri.",
+      "translation": "The weather today. Right now it is cloudy and one degree. The wind is light, from the southeast."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Um klukkan níu byrjar að snjóa. Í hádeginu er lítils háttar slydda. Eftir hádegi er alskýjað. Í kvöld kemur aftur snjókoma og slydda. Hitinn er frá mínus einni gráðu upp í eina gráðu. Vindurinn er hægur í allan dag.",
+      "translation": "Around nine it starts to snow. At noon there is light sleet. In the afternoon it is overcast. In the evening snow and sleet come again. The temperature is from minus one degree up to one degree. The wind is light all day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp klukkan sautján mínútur í tólf og sest klukkan tuttugu og tvær mínútur í þrjú.",
+      "translation": "The sun rises at seventeen minutes to twelve and sets at twenty-two minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir. Una Torfa syngur á Græna hattinum á Akureyri í kvöld. Tónleikarnir byrja klukkan níu í kvöld.",
+      "translation": "Events. Una Torfa sings at Græni Hatturinn in Akureyri tonight. The concert starts at nine this evening."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins. Skíðalyftan Fjarki bilaði. Bilunin var í rafmagnsöryggi. Lyftan opnar kannski í dag, ef veðrið leyfir.",
+      "translation": "Today's news. The ski lift Fjarki broke down. The fault was in an electrical fuse. The lift may open today, if the weather allows."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Verslanir opnuðu aftur eftir jólin. Fólk skilar og skiptir jólagjöfum. Í flestum verslunum má skipta vörum fram í byrjun janúar.",
+      "translation": "Shops opened again after Christmas. People return and exchange Christmas presents. In most shops you can exchange goods until early January."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins. Fyrsta orðið er hvorugkynsorð.",
+      "translation": "Five words of the day. The first word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "veður",
+      "translation": "weather"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Weather.",
+      "translation": "Weather."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Veðrið er kalt í dag.",
+      "translation": "The weather is cold today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The weather is cold today.",
+      "translation": "The weather is cold today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er kvenkynsorð.",
+      "translation": "The second word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "skíðalyfta",
+      "translation": "ski lift"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Ski lift.",
+      "translation": "Ski lift."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Skíðalyftan opnar í dag.",
+      "translation": "The ski lift opens today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The ski lift opens today.",
+      "translation": "The ski lift opens today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er kvenkynsorð.",
+      "translation": "The third word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "bilun",
+      "translation": "fault"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fault, breakdown.",
+      "translation": "Fault, breakdown."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það var bilun í lyftunni.",
+      "translation": "There was a fault in the lift."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "There was a fault in the lift.",
+      "translation": "There was a fault in the lift."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er kvenkynsorð.",
+      "translation": "The fourth word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "verslun",
+      "translation": "shop"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Shop.",
+      "translation": "Shop."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Verslunin opnar klukkan tíu.",
+      "translation": "The shop opens at ten."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The shop opens at ten.",
+      "translation": "The shop opens at ten."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að skipta",
+      "translation": "to exchange"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To exchange, to change.",
+      "translation": "To exchange, to change."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég ætla að skipta jólagjöfinni.",
+      "translation": "I am going to exchange the Christmas present."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I am going to exchange the Christmas present.",
+      "translation": "I am going to exchange the Christmas present."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Má ég skipta þessari peysu í aðra stærð?",
+      "translation": "Can I exchange this sweater for another size?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Can I exchange this sweater for another size?",
+      "translation": "Can I exchange this sweater for another size?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Má ég skipta þessari peysu í aðra stærð?",
+      "translation": "Can I exchange this sweater for another size?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Má ég",
+      "translation": "May I"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "May I, can I.",
+      "translation": "May I, can I."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "skipta þessari peysu",
+      "translation": "exchange this sweater"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Exchange this sweater.",
+      "translation": "Exchange this sweater."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "í aðra stærð",
+      "translation": "for another size"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "For another size.",
+      "translation": "For another size."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan mánudag! Bless bless.",
+      "translation": "Have a good Monday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "veður",
+      "english": "weather"
+    },
+    {
+      "icelandic": "skíðalyfta",
+      "english": "ski lift"
+    },
+    {
+      "icelandic": "bilun",
+      "english": "fault, breakdown"
+    },
+    {
+      "icelandic": "verslun",
+      "english": "shop"
+    },
+    {
+      "icelandic": "að skipta",
+      "english": "to exchange, to change"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Má ég skipta þessari peysu í aðra stærð?",
+    "english": "Can I exchange this sweater for another size?"
+  },
+  "phrases": [
+    {
+      "icelandic": "Má ég",
+      "english": "May I, can I"
+    },
+    {
+      "icelandic": "skipta þessari peysu",
+      "english": "exchange this sweater"
+    },
+    {
+      "icelandic": "í aðra stærð",
+      "english": "for another size"
+    }
+  ],
+  "news_links": [
+    "https://www.visitakureyri.is/en/whats-on/una-torfa-3",
+    "https://www.ruv.is/frettir/innlent/2026-12-27-orsok-bilunar-i-skidalyftu-fundin-497022/",
+    "https://www.ruv.is/frettir/innlent/2026-12-27-fyrsti-opnunardagur-eftir-jol-skilad-og-skipt-i-kringlunni-497015/"
+  ]
+}

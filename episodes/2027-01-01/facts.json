@@ -1,0 +1,1265 @@
+{
+  "place": "Húsavík",
+  "date": "2027-01-01",
+  "weekday_index": 4,
+  "generated_at": "06:31",
+  "sunrise": "11:38",
+  "sunset": "14:47",
+  "forecast": [
+    {
+      "time": "06:00",
+      "temp_c": -3,
+      "wind_ms": 7,
+      "wind_dir": "N",
+      "description": "Alskýjað"
+    },
+    {
+      "time": "07:00",
+      "temp_c": -3,
+      "wind_ms": 7,
+      "wind_dir": "N",
+      "description": "Alskýjað"
+    },
+    {
+      "time": "08:00",
+      "temp_c": -3,
+      "wind_ms": 7,
+      "wind_dir": "NNV",
+      "description": "Alskýjað"
+    },
+    {
+      "time": "09:00",
+      "temp_c": -3,
+      "wind_ms": 7,
+      "wind_dir": "N",
+      "description": "Alskýjað"
+    },
+    {
+      "time": "10:00",
+      "temp_c": -3,
+      "wind_ms": 8,
+      "wind_dir": "NNV",
+      "description": "Alskýjað"
+    },
+    {
+      "time": "11:00",
+      "temp_c": -3,
+      "wind_ms": 8,
+      "wind_dir": "NNV",
+      "description": "Alskýjað"
+    },
+    {
+      "time": "12:00",
+      "temp_c": -3,
+      "wind_ms": 8,
+      "wind_dir": "NNV",
+      "description": "Alskýjað"
+    },
+    {
+      "time": "13:00",
+      "temp_c": -3,
+      "wind_ms": 9,
+      "wind_dir": "NV",
+      "description": "Alskýjað"
+    },
+    {
+      "time": "14:00",
+      "temp_c": -3,
+      "wind_ms": 9,
+      "wind_dir": "NV",
+      "description": "Alskýjað"
+    },
+    {
+      "time": "15:00",
+      "temp_c": -2,
+      "wind_ms": 10,
+      "wind_dir": "NV",
+      "description": "Alskýjað"
+    },
+    {
+      "time": "16:00",
+      "temp_c": -2,
+      "wind_ms": 11,
+      "wind_dir": "VNV",
+      "description": "Snjókoma"
+    },
+    {
+      "time": "17:00",
+      "temp_c": -1,
+      "wind_ms": 10,
+      "wind_dir": "NV",
+      "description": "Snjókoma"
+    },
+    {
+      "time": "18:00",
+      "temp_c": 0,
+      "wind_ms": 9,
+      "wind_dir": "N",
+      "description": "Snjókoma"
+    },
+    {
+      "time": "19:00",
+      "temp_c": -1,
+      "wind_ms": 9,
+      "wind_dir": "N",
+      "description": "Lítils háttar snjókoma"
+    },
+    {
+      "time": "20:00",
+      "temp_c": -1,
+      "wind_ms": 10,
+      "wind_dir": "N",
+      "description": "Snjókoma"
+    },
+    {
+      "time": "21:00",
+      "temp_c": -1,
+      "wind_ms": 11,
+      "wind_dir": "NNV",
+      "description": "Snjókoma"
+    },
+    {
+      "time": "22:00",
+      "temp_c": -1,
+      "wind_ms": 14,
+      "wind_dir": "NNV",
+      "description": "Snjókoma"
+    },
+    {
+      "time": "23:00",
+      "temp_c": 0,
+      "wind_ms": 12,
+      "wind_dir": "N",
+      "description": "Snjókoma"
+    }
+  ],
+  "news": [
+    {
+      "title": "Dauðarefsingar verða ekki mildaðar í líftíðardóma",
+      "summary": "Ríkisstjóri Kaliforníu tilkynnti í nóvember að hann ætlaði að milda allar dauðarefsingar í ríkinu í lífstíðarfangelsi. Hæstiréttur Kaliforníu hefur hafnað þessari beiðni. Alls eru 547 fangar á dauðadeild í Kaliforníu.",
+      "link": "https://www.ruv.is/frettir/erlent/2027-01-01-daudarefsingar-verda-ekki-mildadar-i-liftidardoma-497422/",
+      "published": "Fri, 01 Jan 2027 05:36:39 +0000"
+    },
+    {
+      "title": "23 slösuðust í sprengingu á áramótabrennu í Montataire",
+      "summary": "Minnst 23 eru slasaðir, þar af sex alvarlega, eftir mikla sprengingu sem varð á áramótabrennu í Montataire, norðan við París í Frakklandi í gær.",
+      "link": "https://www.ruv.is/frettir/erlent/2027-01-01-23-slosudust-i-sprengingu-a-aramotabrennu-i-montataire-497421/",
+      "published": "Fri, 01 Jan 2027 04:01:03 +0000"
+    },
+    {
+      "title": "Trump hækkar tolla á kanadíska bíla og varahluti upp í 35%",
+      "summary": "Bandaríkjaforseti hefur ákveðið að hækka innflutningstolla á kanadíska bíla og bílavarahluti úr 25 prósentum í 35 prósent. Forsætisráðherra Kanada segir tollana óréttlætanlega.",
+      "link": "https://www.ruv.is/frettir/erlent/2027-01-01-trump-haekkar-tolla-a-kanadiska-bila-og-varahluti-upp-i-35-497420/",
+      "published": "Fri, 01 Jan 2027 03:29:08 +0000"
+    },
+    {
+      "title": "Fjölmennt á áramótabrennum",
+      "summary": "Það var glatt á hjalla á áramótabrennum víða um land í gærkvöld. Ungir sem aldnir lögðu leið sína á brennur sem voru á alls 14 stöðum á höfuðborgarsvæðinu.",
+      "link": "https://www.ruv.is/frettir/innlent/2027-01-01-fjolmennt-a-aramotabrennum-497419/",
+      "published": "Fri, 01 Jan 2027 02:23:03 +0000"
+    },
+    {
+      "title": "Áramótaávarp Kristrúnar: Núllið akkeri í ólgusjó efnahagsmálanna",
+      "summary": "Efnahagsmálin, núllið og aðgerðir ríkisstjórnarinnar var meðal þess sem Kristrún Frostadóttir fór yfir í áramótaávarpi sínu í kvöld. Hún sagði að nú sjáist loks til lands og verðbólga fari lækkandi.",
+      "link": "https://www.ruv.is/frettir/innlent/2026-12-31-aramotaavarp-kristrunar-nullid-akkeri-i-olgusjo-efnahagsmalanna-497418/",
+      "published": "Thu, 31 Dec 2026 23:24:05 +0000"
+    },
+    {
+      "title": "Fréttastofa óskar landsmönnum gleðilegs árs",
+      "summary": "Fréttastofa Ríkisútvarpsins óskar landsmönnum öllum gleðilegs nýs árs og þakkar samfylgdina á árinu sem er að líða.",
+      "link": "https://www.ruv.is/frettir/innlent/2026-12-31-frettastofa-oskar-landsmonnum-gledilegs-ars-497399/",
+      "published": "Thu, 31 Dec 2026 16:59:30 +0000"
+    },
+    {
+      "title": "Útlit er fyrir að áramótavopnahléð haldi",
+      "summary": "Útlit er fyrir að vopnahlé Rússa og Úkraínumanna virðist halda. Þó hafa borist tilkynningar um vopnahlésbrot úr ranni beggja. Vopnahléð stendur í tvo sólarhringa yfir áramótin. Mannréttindastjóri SÞ brýnir stríðandi fylkingar til að halda friðinn.",
+      "link": "https://www.ruv.is/frettir/erlent/2026-12-31-utlit-er-fyrir-ad-aramotavopnahled-haldi-497410/",
+      "published": "Thu, 31 Dec 2026 16:35:30 +0000"
+    },
+    {
+      "title": "Heil kynslóð vaxið úr grasi sem kann að fara með flugelda",
+      "summary": "Talið er að fyrsta flugeldasýningin hafi verið haldin við erfðahyllinguna 1662. Fram til aldamótanna 1900 fer litlum sögum af skoteldum á Íslandi. Björgunarsveitarmaður segir að á undanförnum árum hafi orðið til kynslóð sem kann að fara með flugelda.",
+      "link": "https://www.ruv.is/frettir/innlent/2026-12-31-heil-kynslod-vaxid-ur-grasi-sem-kann-ad-fara-med-flugelda-497396/",
+      "published": "Thu, 31 Dec 2026 16:03:30 +0000"
+    },
+    {
+      "title": "Elvar Már er manneskja ársins",
+      "summary": "Elvar Már tók þátt í umfangsmiklum björgunaraðgerðum Landhelgisgæslunnar þegar fiskiskipið Jökull ÞH sökk í vonskuveðri austur af landinu í lok síðasta mánaðar. Hann vann kosninguna með tæplega fimmtíu prósent atkvæða.",
+      "link": "https://www.ruv.is/frettir/innlent/2026-12-31-elvar-mar-er-manneskja-arsins-497409/",
+      "published": "Thu, 31 Dec 2026 15:28:04 +0000"
+    },
+    {
+      "title": "Rafmagn komið á að nýju á Kjalarnesi og Mosfellsbæ",
+      "summary": "Rafmagn er komið á Kjalarnes og þann hluta Mosfellbæjar sem varð án rafmagns vegna bilunar sem varð á fjórða tímanum í dag. Silja Ingólfsdóttir upplýsingafulltrúa Veitna sagði leitað hafi verið að biluninni eins hratt og verða mætti, með öryggi í fyrirrúmi.",
+      "link": "https://www.ruv.is/frettir/innlent/2026-12-31-rafmagn-komid-a-ad-nyju-a-kjalarnesi-og-mosfellsbae-497408/",
+      "published": "Thu, 31 Dec 2026 15:24:31 +0000"
+    },
+    {
+      "title": "Mannskætt snjóflóð á Indlandi: 65 hið minnsta látnir",
+      "summary": "Talið er að snjóflóðið, sem féll á afskekkt þorp í Kashmír-héraði á Indlandi, hafi fallið fyrir tveimur til þremur dögum síðan. Þar sem lítið samband er á svæðinu bárust ekki fregnir af því fyrr en nú.",
+      "link": "https://www.ruv.is/frettir/erlent/2026-12-31-mannskaett-snjoflod-a-indlandi-65-hid-minnsta-latnir-497407/",
+      "published": "Thu, 31 Dec 2026 14:59:52 +0000"
+    },
+    {
+      "title": "Alkemía Antoníu með jöklaleirinn",
+      "summary": "Antonía er mikill náttúrugrúskari og hefur legið yfir íslenskum jökulleir í áraraðir.",
+      "link": "https://www.ruv.is/frettir/menning-og-daegurmal/2026-12-31-alkemia-antoniu-med-joklaleirinn-496265/",
+      "published": "Thu, 31 Dec 2026 14:00:30 +0000"
+    },
+    {
+      "title": "Elísa og Davíð Freyr unnu Gamlárshlaupið",
+      "summary": "Hið árlega Gamlárshlaup ÍR fór fram í miðborg Reykjavíkur í dag. Hlaupið fagnar í ár 50 ára afmæli sínu. Fyrsta hlaupið fór fram árið 1976 og þá kepptu 10. Í dag voru þátttakendur hátt í tvö þúsund talsins, langflestir í 10 km hlaupi en einnig var hægt að hlaupa 3 km skemmtiskokk.",
+      "link": "https://www.ruv.is/frettir/ithrottir/2026-12-31-elisa-og-david-freyr-unnu-gamlarshlaupid-497405/",
+      "published": "Thu, 31 Dec 2026 13:28:19 +0000"
+    },
+    {
+      "title": "Misjöfn áramótaheit og gengur misvel að halda þau",
+      "summary": "Margir ætla að huga betur að heilsunni á nýju ári, ef eitthvað er að marka áramótaheit fólks sem fréttastofa hitti á förnum vegi. Fólki gengur misvel að standa við fyrirheitin.",
+      "link": "https://www.ruv.is/frettir/innlent/2026-12-31-misjofn-aramotaheit-og-gengur-misvel-ad-halda-thau-497404/",
+      "published": "Thu, 31 Dec 2026 13:17:48 +0000"
+    },
+    {
+      "title": "Minnst 65 látin í snjóflóði",
+      "summary": "Að minnsta kosti 65 eru látin eftir að mjög stórt snjóflóð féll á afskekkt þorp í indverska hluta Kasmír. Enn er óljóst hvenær það féll og hversu umfangsmiklar hamfarirnar eru.",
+      "link": "https://www.ruv.is/frettir/erlent/2026-12-31-minnst-65-latin-i-snjoflodi-497402/",
+      "published": "Thu, 31 Dec 2026 13:17:21 +0000"
+    }
+  ],
+  "local_notices": [
+    {
+      "title": "Tilkynning vegna snjómoksturs á Húsavík",
+      "posted": "2026-12-30",
+      "category": "Tilkynningar",
+      "link": "https://www.nordurthing.is/is/frettir/tilkynning-vegna-snjomoksturs-a-husavik",
+      "text": "Verið er að leggja allt kapp á að sinna snjómokstri á Húsavík og hefur þegar verið lokið við að ryðja helstu stofngötur bæjarins í morgun. Nú stendur yfir hreinsun í norðurbænum og að henni lokinni verður haldið áfram í miðbænum, eftir því sem veður leyfir. Áætlað er að hefja hreinsun í suðurbænum snemma í fyrramálið og verður unnið að mokstri í bænum fram eftir degi. Fyrirfram þökkum við íbúum fyrir tillitsemi í garð þeirra sem sinna snjómokstri."
+    },
+    {
+      "title": "Áramótabrennur í Norðurþingi 2026",
+      "posted": "2026-12-26",
+      "category": "Tilkynningar",
+      "link": "https://www.nordurthing.is/is/frettir/aramotabrennur-i-nordurthingi-2026",
+      "text": "Líkt og fyrri ár þá verða þrjár áramótabrennur í Norðurþingi! Komum saman og eigum góða stund! Á Húsavík verður áramótabrenna og flugeldasýning kl. 17:00. Brennan verður staðsett við Skeiðavöll fyrir neðan Skjólbrekku. Á Kópaskeri verður áramótabrenna og flugeldasýning kl. 20:30 við sorpurðunarsvæðið. Á Raufarhöfn verður áramótabrenna upp á Höfða kl. 21:00 ATH: Engar þrettándabrennur verða hjá sveitarfélagin 6.janúar 2027."
+    },
+    {
+      "title": "Jólakveðja frá sveitarfélaginu",
+      "posted": "2026-12-23",
+      "category": "Tilkynningar",
+      "link": "https://www.nordurthing.is/is/frettir/jolakvedja-fra-sveitarfelaginu",
+      "text": "Norðurþing óskar íbúum sveitarfélagsins og landsmönnum öllum gleðilegra jóla og farsældar á komandi ári."
+    }
+  ],
+  "events": [
+    {
+      "source": "Visit North Iceland",
+      "title": "Stefnumót við fortíðina",
+      "dates": "1. jan. - 31. maí",
+      "category": "Culture",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/stefnumot-vid-fortidina"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Uppistand með Pernille Haaland",
+      "dates": "30. jan.",
+      "category": "Culture",
+      "area": "akureyrarbaer",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/uppistand-med-pernille-haaland"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Stefnumót við fortíðina",
+      "dates": "1. jan. - 31. maí",
+      "category": "Culture",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/stefnumot-vid-fortidina"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Vetrarhátíð við Mývatn",
+      "dates": "26. feb. - 7. mar.",
+      "category": "Culture",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/myvatn-winter-festival"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Stefnumót við fortíðina",
+      "dates": "1. jan. - 31. maí",
+      "category": "Culture",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/stefnumot-vid-fortidina"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Vetrarhátíð við Mývatn",
+      "dates": "26. feb. - 7. mar.",
+      "category": "Culture",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/myvatn-winter-festival"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Stefnumót við fortíðina",
+      "dates": "1. jan. - 31. maí",
+      "category": "Culture",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/stefnumot-vid-fortidina"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Stefnumót við fortíðina",
+      "dates": "1. jan. - 31. maí",
+      "category": "Culture",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/stefnumot-vid-fortidina"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Mývatnshringurinn 2027",
+      "dates": "29. maí",
+      "category": "Outdoor",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/myvatn-cycling-race-2027"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Mývatnsmaraþonið 2027",
+      "dates": "29. maí",
+      "category": "Outdoor",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/myvatn-marathon-2027"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Hraunhlaupið 2027",
+      "dates": "29. maí",
+      "category": "Outdoor",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/myvatn-lava-run-2027"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Under Occupation",
+      "dates": "June 6 - December 31",
+      "time": "11:00-17:00",
+      "venue": "Minjasafnið á Akureyri",
+      "description": "The war years in Akureyri through the eyes of soldiers and locals",
+      "categories": [],
+      "link": "https://www.visitakureyri.is/en/whats-on/i-hers-hondum"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "FFA New Year's Hike",
+      "dates": "January 1",
+      "time": "13:00-15:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Join in Akureyri Touring Clubs (FFA) New Year's Hike",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/nyarsganga-ffa-2"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Parents' mornings every Tuesday at Amtsbókasafnið",
+      "dates": "January 5",
+      "time": "10:00-12:00",
+      "venue": "Amtsbókasafnið",
+      "description": "Cozy time together",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/foreldramorgnar-alla-thridjudaga-a-amtsbokasafninu-29"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Skilaboðaskjóðan in storytime",
+      "dates": "January 7",
+      "time": "16:30-18:00",
+      "venue": "Amtsbókasafnið, Akureyri, Ísland",
+      "description": "",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/skilabodaskjodan-heimsaekir-sogustund"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Best books",
+      "dates": "January 8",
+      "time": "17:00-18:30",
+      "venue": "Amtsbókasafnið á Akureyri",
+      "description": "Looking for your next great read?",
+      "categories": [
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/bestu-baekurnar-4"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Ljótu hálfvitarnir",
+      "dates": "January 8",
+      "time": "21:00-23:30",
+      "venue": "Græni Hatturinn",
+      "description": "The year doesn't truly begin until Ljótu Hálfvitarnir have played at Græni Hatturinn!",
+      "categories": [
+        "Festivals",
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/ljotu-halfvitarnir-33"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Puzzle Championship",
+      "dates": "January 9",
+      "time": "13:00-15:00",
+      "venue": "Amtsbókasafnið á Akureyri",
+      "description": "Do you love puzzles?",
+      "categories": [
+        "Akureyrarvaka 2026"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/hradpusl"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Ljótu hálfvitarnir",
+      "dates": "January 9",
+      "time": "21:00-23:30",
+      "venue": "Græni Hatturinn",
+      "description": "The year doesn't truly begin until Ljótu Hálfvitarnir have played at Græni Hatturinn!",
+      "categories": [
+        "Festivals",
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/ljotu-halfvitarnir-34"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Í tunglsljósi á ís",
+      "dates": "January 10",
+      "time": "16:00-18:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "New Year’s Concert by the North Iceland Symphony Orchestra & Akureyri School of Music",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-i-tunglsljosi-a-is-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Parents' mornings every Tuesday at Amtsbókasafnið",
+      "dates": "January 12",
+      "time": "10:00-12:00",
+      "venue": "Amtsbókasafnið",
+      "description": "Cozy time together",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/foreldramorgnar-alla-thridjudaga-a-amtsbokasafninu-30"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Story time every Thursday at 4:30pm",
+      "dates": "January 14",
+      "time": "16:30-18:00",
+      "venue": "Amtsbókasafnið",
+      "description": "Storytime and craft",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/sogustundir-alla-fimmtudaga-klukkan-1750"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "January 17",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Concert by the North Iceland Chamber Choir",
+      "dates": "January 17",
+      "time": "15:00-17:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "The North Iceland Chamber Choir (Kammerkór Norðurlands), conducted by Guðmundur Óli Gunnarsson, will perform a concert in Hamrar at Hof Cultural House.",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-nykveikt-tungl-kammerkor-nordurlands-undir-stjorn-gudmundar-ola-gunnarssonar-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Parent´s educational morning",
+      "dates": "January 19",
+      "time": "10:00-12:00",
+      "venue": "Amtsbókasafnið, Akureyri, Ísland",
+      "description": "Understanding a Child’s Play – Schema-based Behavior and Sensory Play",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/foreldrafraedslumorgunn-2"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "120th Anniversary of Samkomuhúsið",
+      "dates": "January 20 - February 6",
+      "time": "20:00-22:00",
+      "venue": "Samkomuhúsið",
+      "description": "120th Anniversary of Samkomuhúsið",
+      "categories": [
+        "Concert",
+        "Theater"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-120-ara-afmaeli-samkomuhussins-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Story time every Thursday at 4:30pm",
+      "dates": "January 21",
+      "time": "16:30-18:00",
+      "venue": "Amtsbókasafnið, Akureyri, Ísland",
+      "description": "Storytime and craft",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/sogustundir-alla-fimmtudaga-klukkan-1749"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "January 24",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202701241000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Pernille Haaland - Nordic AF",
+      "dates": "January 30",
+      "time": "20:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "Award winning comedian Pernille Haaland (HBO Max, Netflix, Discovery, NRK, TV2)",
+      "categories": [
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-nordic-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "January 31",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202701311000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "February 7",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202702071000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "1991",
+      "dates": "February 12",
+      "time": "20:00-22:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "At this concert, we'll take you back to 1991 – the year that gave us some of the most influential, greatest and most unforgettable rock songs in music history.",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-1992"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "A Country Night in Nashville",
+      "dates": "February 13",
+      "time": "20:00-22:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "Dominic Halpin is an exceptionally charismatic singer who comes to Hof with his talented band",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-a-country-night-in-nashville-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "February 14",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202702141000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "February 21",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202702211000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Daníel Bjarnason conducts Brahms",
+      "dates": "February 21",
+      "time": "16:00-18:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "Daníel Bjarnason conducts the North Iceland Symphony Orchestra in performances of two of Johannes Brahms’ most beloved works",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-daniel-bjarnason-stjornar-brahms-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "February 28",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202702281000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "March 7",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202703071000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "March 14",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202703141000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "March 21",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202703211000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "March 28",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202703281000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "April 4",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202704041000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "April 11",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202704111000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "April 18",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202704181000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "April 25",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202704251000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Gæðablóð",
+      "dates": "April 29 - April 30",
+      "time": "20:00-22:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "“I want tourists to see me and ask: ‘Where is Hallgrímskirkja?’” In icelandic",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-gaedablod-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "May 2",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202705021000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "May 9",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202705091000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "BaKaBa – Spring Quartet Fun",
+      "dates": "May 9",
+      "time": "16:00-18:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "The string quartet of the North Iceland Symphony Orchestra takes on a spectacular and lively spring programme",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-bakaba-kvartettfjor-ad-vori-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "May 16",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202705161000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "May 23",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202705231000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "May 30",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202705301000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "June 6",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202706061000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "June 13",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202706131000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "June 20",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202706201000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "June 27",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202706271000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "July 4",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202707041000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "July 11",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202707111000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "July 18",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202707181000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "July 25",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202707251000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "August 1",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202708011000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "August 8",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202708081000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "August 15",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202708151000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "August 22",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202708221000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "August 29",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202708291000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "September 5",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202709051000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "September 12",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202709121000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Nýdönsk – 40th Anniversary Concerts",
+      "dates": "September 18",
+      "time": "21:00-23:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "The Icelandic band Nýdönsk will celebrate its 40th anniversary next year",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-nydonsk-40-ara-afmaelistonleikar-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "September 19",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202709191000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "September 26",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202709261000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "October 3",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202710031000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "October 10",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202710101000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "October 17",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202710171000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "October 24",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202710241000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "October 31",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202710311000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "November 7",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202711071000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "November 14",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202711141000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "November 21",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202711211000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "November 28",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071002-202711281000"
+    }
+  ],
+  "problems": []
+}

@@ -1,0 +1,393 @@
+{
+  "title": "Brenna og Bríet",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík. Í dag er sunnudagur, tuttugasti og sjöundi desember. Klukkan er um hálf sjö.",
+      "translation": "Good morning from Húsavík. Today is Sunday, the twenty-seventh of December. It is about half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er alskýjað og kalt. Hitinn er um mínus tvær gráður. Vindurinn er hægur.",
+      "translation": "This morning it is overcast and cold. The temperature is about minus two degrees. The wind is light."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag hlýnar smám saman. Hitinn verður frá mínus tveimur gráðum upp í tvær gráður. Um klukkan fjögur byrjar að snjóa svolítið. Í kvöld kemur slydda og svo smá rigning. Vindurinn er af suðri, tveir til fimm metrar á sekúndu.",
+      "translation": "Today it gradually gets warmer. The temperature will be from minus two degrees up to two degrees. Around four o'clock it starts to snow a little. This evening there will be sleet and then a little rain. The wind is from the south, two to five metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp klukkan sextán mínútur í tólf. Hún sest klukkan tuttugu og fjórar mínútur í þrjú.",
+      "translation": "The sun rises at sixteen minutes to twelve. It sets at twenty-four minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þrjár áramótabrennur verða í Norðurþingi. Á Húsavík verður brenna og flugeldasýning klukkan fimm. Brennan verður við Skeiðavöll, fyrir neðan Skjólbrekku.",
+      "translation": "There will be three New Year's bonfires in Norðurþing. In Húsavík there will be a bonfire and a fireworks show at five o'clock. The bonfire will be at Skeiðavöllur, below Skjólbrekka."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Minnum á að söngkonan Bríet syngur á Græna hattinum á Akureyri í kvöld. Tónleikarnir byrja klukkan níu.",
+      "translation": "A reminder that the singer Bríet sings at Græni Hatturinn in Akureyri tonight. The concert starts at nine o'clock."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Skíðafólk í Reykjavík var glatt í gær. Flestar brekkur í Bláfjöllum voru opnaðar.",
+      "translation": "Skiers in Reykjavík were happy yesterday. Most of the slopes in Bláfjöll were opened."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er kvenkynsorð.",
+      "translation": "The first word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "brenna",
+      "translation": "bonfire"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Bonfire.",
+      "translation": "Bonfire."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Brennan er stór og heit.",
+      "translation": "The bonfire is big and hot."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The bonfire is big and hot.",
+      "translation": "The bonfire is big and hot."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er hvorugkynsorð í fleirtölu.",
+      "translation": "The second word is a neuter noun in the plural."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "áramót",
+      "translation": "New Year"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "New Year, the turn of the year.",
+      "translation": "New Year, the turn of the year."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Við förum á brennu um áramótin.",
+      "translation": "We go to a bonfire at New Year."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "We go to a bonfire at New Year.",
+      "translation": "We go to a bonfire at New Year."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er sögn.",
+      "translation": "The third word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að hlýna",
+      "translation": "to get warmer"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To get warmer.",
+      "translation": "To get warmer."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Í dag hlýnar í veðri.",
+      "translation": "Today the weather gets warmer."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Today the weather gets warmer.",
+      "translation": "Today the weather gets warmer."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er kvenkynsorð.",
+      "translation": "The fourth word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "brekka",
+      "translation": "slope, hill"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Slope, or hill.",
+      "translation": "Slope, or hill."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Börnin renna sér niður brekkuna.",
+      "translation": "The children slide down the hill."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The children slide down the hill.",
+      "translation": "The children slide down the hill."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er hvorugkynsorð.",
+      "translation": "The fifth word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "kvöld",
+      "translation": "evening"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Evening.",
+      "translation": "Evening."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Bríet syngur í kvöld.",
+      "translation": "Bríet sings tonight."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Bríet sings tonight.",
+      "translation": "Bríet sings tonight."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Eigum við að fara saman á brennuna?",
+      "translation": "Shall we go to the bonfire together?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Shall we go to the bonfire together?",
+      "translation": "Shall we go to the bonfire together?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigum við að fara saman á brennuna?",
+      "translation": "Shall we go to the bonfire together?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "eigum við að",
+      "translation": "shall we"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Shall we.",
+      "translation": "Shall we."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "fara saman",
+      "translation": "go together"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Go together.",
+      "translation": "Go together."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "á brennuna",
+      "translation": "to the bonfire"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To the bonfire.",
+      "translation": "To the bonfire."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan sunnudag! Bless bless.",
+      "translation": "Have a good Sunday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "brenna",
+      "english": "bonfire"
+    },
+    {
+      "icelandic": "áramót",
+      "english": "New Year, the turn of the year"
+    },
+    {
+      "icelandic": "að hlýna",
+      "english": "to get warmer"
+    },
+    {
+      "icelandic": "brekka",
+      "english": "slope, hill"
+    },
+    {
+      "icelandic": "kvöld",
+      "english": "evening"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Eigum við að fara saman á brennuna?",
+    "english": "Shall we go to the bonfire together?"
+  },
+  "phrases": [
+    {
+      "icelandic": "eigum við að",
+      "english": "shall we"
+    },
+    {
+      "icelandic": "fara saman",
+      "english": "go together"
+    },
+    {
+      "icelandic": "á brennuna",
+      "english": "to the bonfire"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/aramotabrennur-i-nordurthingi-2026",
+    "https://www.visitakureyri.is/en/whats-on/briet-6",
+    "https://www.ruv.is/frettir/innlent/2026-12-26-fyrsti-i-skidum-franskar-skidi-og-kako-besta-blandan-496971/"
+  ]
+}

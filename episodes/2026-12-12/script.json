@@ -1,0 +1,400 @@
+{
+  "title": "Heiðskírt laugardagsfrost",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík. Þetta er Dagrenning.",
+      "translation": "Good morning from Húsavík. This is Dagrenning."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er laugardagur, tólfti desember. Klukkan er um hálf sjö.",
+      "translation": "Today is Saturday, the twelfth of December. It is about half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "Today's weather."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Núna er skýjað og hitinn er núll gráður. Um klukkan átta verður heiðskírt.",
+      "translation": "Right now it is cloudy and the temperature is zero degrees. Around eight o'clock it will be clear."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag verður bjart og kalt. Hitinn verður mínus ein til mínus þrjár gráður.",
+      "translation": "Today will be bright and cold. The temperature will be minus one to minus three degrees."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Vindurinn er hægur, tveir til þrír metrar á sekúndu. Í kvöld verður skýjað aftur.",
+      "translation": "The wind is light, two to three metres per second. This evening it will be cloudy again."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp rétt eftir hálf tólf og sest rétt eftir hálf þrjú.",
+      "translation": "The sun rises just after half past eleven and sets just after half past two."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er jólamarkaður á Ráðhústorgi á Akureyri. Hann er frá klukkan tvö til klukkan sex. Það kostar ekkert.",
+      "translation": "Today there is a Christmas market on Ráðhústorg in Akureyri. It runs from two o'clock to six o'clock. It costs nothing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Ari Eldjárn er með uppistand í Hofi á Akureyri. Það er laugardaginn nítjánda desember klukkan níu um kvöldið. Sýningin er á íslensku.",
+      "translation": "Ari Eldjárn has a stand-up show at Hof in Akureyri. It is on Saturday the nineteenth of December at nine in the evening. The show is in Icelandic."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Íslenska kvennalandsliðið í fótbolta spilar á HM á næsta ári. Liðið byrjar og endar í Salvador. Það ferðast líka til Belo Horizonte.",
+      "translation": "Iceland's women's national football team plays at the World Cup next year. The team starts and ends in Salvador. It also travels to Belo Horizonte."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er karlkynsorð.",
+      "translation": "The first word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "vindur",
+      "translation": "wind"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Wind.",
+      "translation": "Wind."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Vindurinn er hægur í dag.",
+      "translation": "The wind is light today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The wind is light today.",
+      "translation": "The wind is light today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er hvorugkynsorð.",
+      "translation": "The second word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "uppistand",
+      "translation": "stand-up comedy"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Stand-up comedy.",
+      "translation": "Stand-up comedy."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Mér finnst uppistand skemmtilegt.",
+      "translation": "I think stand-up comedy is fun."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I think stand-up comedy is fun.",
+      "translation": "I think stand-up comedy is fun."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er hvorugkynsorð.",
+      "translation": "The third word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "ferðalag",
+      "translation": "journey, trip"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A journey, a trip.",
+      "translation": "A journey, a trip."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ferðalagið til Akureyrar tekur eina klukkustund.",
+      "translation": "The trip to Akureyri takes one hour."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The trip to Akureyri takes one hour.",
+      "translation": "The trip to Akureyri takes one hour."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er sögn.",
+      "translation": "The fourth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að byrja",
+      "translation": "to begin"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To begin, to start.",
+      "translation": "To begin, to start."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Markaðurinn byrjar klukkan tvö.",
+      "translation": "The market starts at two o'clock."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The market starts at two o'clock.",
+      "translation": "The market starts at two o'clock."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er kvenkynsorð.",
+      "translation": "The fifth word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "jólagjöf",
+      "translation": "Christmas present"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A Christmas present.",
+      "translation": "A Christmas present."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég kaupi jólagjöf á markaðnum.",
+      "translation": "I am buying a Christmas present at the market."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I am buying a Christmas present at the market.",
+      "translation": "I am buying a Christmas present at the market."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ætlarðu að koma með mér á jólamarkaðinn í dag?",
+      "translation": "Are you going to come with me to the Christmas market today?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Are you going to come with me to the Christmas market today?",
+      "translation": "Are you going to come with me to the Christmas market today?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Ætlarðu að koma með mér á jólamarkaðinn í dag?",
+      "translation": "Are you going to come with me to the Christmas market today?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ætlarðu að",
+      "translation": "Are you going to"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Are you going to.",
+      "translation": "Are you going to."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "koma með mér",
+      "translation": "come with me"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Come with me.",
+      "translation": "Come with me."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "í dag",
+      "translation": "today"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Today.",
+      "translation": "Today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan laugardag! Bless bless.",
+      "translation": "Have a good Saturday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "vindur",
+      "english": "wind"
+    },
+    {
+      "icelandic": "uppistand",
+      "english": "stand-up comedy"
+    },
+    {
+      "icelandic": "ferðalag",
+      "english": "journey, trip"
+    },
+    {
+      "icelandic": "að byrja",
+      "english": "to begin, to start"
+    },
+    {
+      "icelandic": "jólagjöf",
+      "english": "Christmas present"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Ætlarðu að koma með mér á jólamarkaðinn í dag?",
+    "english": "Are you going to come with me to the Christmas market today?"
+  },
+  "phrases": [
+    {
+      "icelandic": "Ætlarðu að",
+      "english": "Are you going to"
+    },
+    {
+      "icelandic": "koma með mér",
+      "english": "come with me"
+    },
+    {
+      "icelandic": "í dag",
+      "english": "today"
+    }
+  ],
+  "news_links": [
+    "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-13",
+    "https://www.visitakureyri.is/en/whats-on/mak-ari-eldjarn-2",
+    "https://www.ruv.is/frettir/ithrottir/2026-12-11-islenska-lidid-nokkud-heppid-med-ferdalog-a-hm-495756/"
+  ]
+}

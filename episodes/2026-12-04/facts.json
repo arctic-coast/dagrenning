@@ -1,0 +1,1038 @@
+{
+  "place": "Húsavík",
+  "date": "2026-12-04",
+  "weekday_index": 4,
+  "generated_at": "06:30",
+  "sunrise": "11:07",
+  "sunset": "14:51",
+  "forecast": [
+    {
+      "time": "06:00",
+      "temp_c": 5,
+      "wind_ms": 8,
+      "wind_dir": "SSA",
+      "description": "Heiðskírt"
+    },
+    {
+      "time": "07:00",
+      "temp_c": 5,
+      "wind_ms": 9,
+      "wind_dir": "SSA",
+      "description": "Heiðskírt"
+    },
+    {
+      "time": "08:00",
+      "temp_c": 5,
+      "wind_ms": 9,
+      "wind_dir": "SSA",
+      "description": "Heiðskírt"
+    },
+    {
+      "time": "09:00",
+      "temp_c": 4,
+      "wind_ms": 9,
+      "wind_dir": "SSA",
+      "description": "Heiðskírt"
+    },
+    {
+      "time": "10:00",
+      "temp_c": 4,
+      "wind_ms": 10,
+      "wind_dir": "SSA",
+      "description": "Heiðskírt"
+    },
+    {
+      "time": "11:00",
+      "temp_c": 4,
+      "wind_ms": 9,
+      "wind_dir": "SSA",
+      "description": "Heiðskírt"
+    },
+    {
+      "time": "12:00",
+      "temp_c": 4,
+      "wind_ms": 9,
+      "wind_dir": "SSA",
+      "description": "Heiðskírt"
+    },
+    {
+      "time": "13:00",
+      "temp_c": 5,
+      "wind_ms": 8,
+      "wind_dir": "S",
+      "description": "Heiðskírt"
+    },
+    {
+      "time": "14:00",
+      "temp_c": 4,
+      "wind_ms": 8,
+      "wind_dir": "S",
+      "description": "Heiðskírt"
+    },
+    {
+      "time": "15:00",
+      "temp_c": 5,
+      "wind_ms": 8,
+      "wind_dir": "S",
+      "description": "Heiðskírt"
+    },
+    {
+      "time": "16:00",
+      "temp_c": 4,
+      "wind_ms": 7,
+      "wind_dir": "S",
+      "description": "Léttskýjað"
+    },
+    {
+      "time": "17:00",
+      "temp_c": 4,
+      "wind_ms": 4,
+      "wind_dir": "SSA",
+      "description": "Alskýjað"
+    },
+    {
+      "time": "18:00",
+      "temp_c": 3,
+      "wind_ms": 4,
+      "wind_dir": "SSA",
+      "description": "Alskýjað"
+    },
+    {
+      "time": "19:00",
+      "temp_c": 3,
+      "wind_ms": 5,
+      "wind_dir": "S",
+      "description": "Alskýjað"
+    },
+    {
+      "time": "20:00",
+      "temp_c": 3,
+      "wind_ms": 7,
+      "wind_dir": "S",
+      "description": "Alskýjað"
+    },
+    {
+      "time": "21:00",
+      "temp_c": 2,
+      "wind_ms": 6,
+      "wind_dir": "S",
+      "description": "Alskýjað"
+    },
+    {
+      "time": "22:00",
+      "temp_c": 3,
+      "wind_ms": 6,
+      "wind_dir": "S",
+      "description": "Alskýjað"
+    },
+    {
+      "time": "23:00",
+      "temp_c": 3,
+      "wind_ms": 7,
+      "wind_dir": "S",
+      "description": "Alskýjað"
+    }
+  ],
+  "news": [
+    {
+      "title": "Snýr heim úr tveggja ára útlegð",
+      "summary": "Venesúelski stjórnarandstæðingurinn Edmundo González Urrutia var talinn hafa sigrað Nicholas Maduro forseta í forsetakosningunum 2024, en hann þurfti að flýja land eftir að handtökuskipun á hendur honum var gefin út.",
+      "link": "https://www.ruv.is/frettir/erlent/2026-12-04-snyr-heim-ur-tveggja-ara-utlegd-494971/",
+      "published": "Fri, 04 Dec 2026 06:11:47 +0000"
+    },
+    {
+      "title": "Kannski um þessi jól",
+      "summary": "Á bak við fjórða glugga Jólalagatals Rásar 2 leynist fyrsta lagið sem sungið er á ensku. Það er lagið Maybe this Christmas sem Friðrik Dór flutti á Aðventugleði Rásar 2018.",
+      "link": "https://www.ruv.is/frettir/menning-og-daegurmal/2026-12-04-kannski-um-thessi-jol-494914/",
+      "published": "Fri, 04 Dec 2026 06:00:20 +0000"
+    },
+    {
+      "title": "Sumarveðrið kostaði evrópska hagkerfið 112 milljarða evra",
+      "summary": "Hitabylgjur, þurrkar og flóð í Evrópu í sumar ollu 112 milljarða evra efnahagslegu tjóni í álfunni samkvæmt nýrri rannsókn. Frakkland varð verst úti og spáð er vaxandi tjóni og hækkandi matvælaverði á næstunni.",
+      "link": "https://www.ruv.is/frettir/erlent/2026-12-04-sumarvedrid-kostadi-evropska-hagkerfid-112-milljarda-evra-494965/",
+      "published": "Fri, 04 Dec 2026 05:20:35 +0000"
+    },
+    {
+      "title": "Guterres vill að Ísraelar opni fyrir neyðaraðstoð til Gaza",
+      "summary": "Aðalframkvæmdastjóri Sameinuðu þjóðanna skorar á ísraelsk yfirvöld að fjarlægja allar hindranir svo hægt sé að koma mannúðaraðstoð til Gaza. Mikið neyðarástand er á Gaza eftir rigningar og flóð á undanförnum vikum.",
+      "link": "https://www.ruv.is/frettir/erlent/2026-12-04-guterres-vill-ad-israelar-opni-fyrir-neydaradstod-til-gaza-494970/",
+      "published": "Fri, 04 Dec 2026 04:08:03 +0000"
+    },
+    {
+      "title": "Forvitinn heimilisköttur ferðaðist 900 kílómetra",
+      "summary": "Heimilisköttur í Suður-Dakóta í Bandaríkjunum mun eflaust hugsa sig um tvisvar áður hann treður sér næst ofan í pappakassa.",
+      "link": "https://www.ruv.is/frettir/erlent/2026-12-04-forvitinn-heimiliskottur-ferdadist-900-kilometra-494968/",
+      "published": "Fri, 04 Dec 2026 03:05:11 +0000"
+    },
+    {
+      "title": "Evrópskir þjóðaröryggisráðgjafar funduðu í Washington",
+      "summary": "Þjóðaröryggisráðgjafar frá Frakklandi, Bretlandi og Þýskalandi funduðu með sérstökum erindrekum Bandaríkjastjórnar í málefnum Úkraínu. Öryggisráðgjafarnir hitta einnig öldungadeildarþingmenn og utanríkisráðherra Bandaríkjanna.",
+      "link": "https://www.ruv.is/frettir/erlent/2026-12-04-evropskir-thjodaroryggisradgjafar-fundudu-i-washington-494966/",
+      "published": "Fri, 04 Dec 2026 01:31:28 +0000"
+    },
+    {
+      "title": "Íslenskt verkefni fær vilyrði fyrir 1,9 milljarða styrk frá Evrópusambandinu",
+      "summary": "Íslenska samstarfsverkefnið Circle of LIFE fær 1,9 milljarða króna styrk úr LIFE-áætlun ESB til sex ára frá mars. Umhverfis- og orkustofnun leiðir það til að flýta hringrásarhagkerfinu og bæta úrgangsnýtingu.",
+      "link": "https://www.ruv.is/frettir/innlent/2026-12-04-islenskt-verkefni-faer-vilyrdi-fyrir-19-milljarda-styrk-fra-evropusambandinu-494964/",
+      "published": "Fri, 04 Dec 2026 00:12:56 +0000"
+    },
+    {
+      "title": "Grýla, Leppalúði og leikskólabörn opnuðu jólaskóginn",
+      "summary": "Grýla og Leppalúði opnuðu jólaskóginn í Tjarnarsal Ráðhúss Reykjavíkur á miðvikudag. Leikskólabörn sem voru viðstödd opnunina eru með dagskrá jólanna alveg á hreinu.",
+      "link": "https://www.ruv.is/frettir/innlent/2026-12-03-gryla-leppaludi-og-leikskolaborn-opnudu-jolaskoginn-494763/",
+      "published": "Thu, 03 Dec 2026 23:20:27 +0000"
+    },
+    {
+      "title": "Jón Gnarr stofnar nýjan stjórnmálaflokk",
+      "summary": "Þingmaðurinn Jón Gnarr hefur stofnað stjórnmálasamtök sem heita Sjálfstætt fólk. Tilgangur flokksins er að bjóða fram í þingkosningum og sveitarstjórnarkosningum.",
+      "link": "https://www.ruv.is/frettir/innlent/2026-12-03-jon-gnarr-stofnar-nyjan-stjornmalaflokk-494963/",
+      "published": "Thu, 03 Dec 2026 22:55:45 +0000"
+    },
+    {
+      "title": "Segir nóg komið af skattlagningu á ferðaþjónustuna",
+      "summary": "Formaður Samtaka ferðaþjónustunnar segir nóg komið af sköttum og gjöldum á greinina og er andvígur fyrirhuguðu náttúru- og innviðagjaldi stjórnvalda. Hann óttast að verði frumvarpið að lögum muni enn frekari gjöld bætast við á komandi árum.",
+      "link": "https://www.ruv.is/frettir/innlent/2026-12-03-segir-nog-komid-af-skattlagningu-a-ferdathjonustuna-494957/",
+      "published": "Thu, 03 Dec 2026 22:42:44 +0000"
+    },
+    {
+      "title": "Tottenham og Fulham gerðu jafntefli",
+      "summary": "Þrettándu umferð ensku úrvalsdeildarinnar í fótbolta lauk í kvöld með 1-1 jafntefli Tottenham og Fulham. Rodrigo Muniz kom Fulham yfir á 21. mínútu en Lucas Bergvall jafnaði fyrir Tottenham á 60. mínútu.",
+      "link": "https://www.ruv.is/frettir/ithrottir/2026-12-03-tottenham-og-fulham-gerdu-jafntefli-494960/",
+      "published": "Thu, 03 Dec 2026 21:55:13 +0000"
+    },
+    {
+      "title": "Haukar ósigraðir og KA-menn næstir",
+      "summary": "Haukar eru áfram ósigraðir í Olísdeild karla í handbolta. Þeir léku tólfta leik sinn á tímabilinu þegar þeir unnu stórsigur á Stjörnunni á Ásvöllum í kvöld 34-16. Fjórum mörkum munaði í leikhléi; 14-10. Haukar eru nú með 24 stig á toppnum, fullt hús stiga. Stjörnumenn eru í níunda sæti með átta stig.",
+      "link": "https://www.ruv.is/frettir/ithrottir/2026-12-03-haukar-osigradir-og-ka-menn-naestir-494959/",
+      "published": "Thu, 03 Dec 2026 21:42:51 +0000"
+    },
+    {
+      "title": "Álftanes áfram á flugi",
+      "summary": "Álftanes komst í kvöld upp að hlið KR á toppi Bónusdeildar karla í körfubolta. Álftnesingar sóttu Njarðvíkinga heim og unnu 111-82. Álftanes hefur nú unnið sjö leiki af átta en Vesturbæingar eiga leik til góða gegn Keflavík annað kvöld.",
+      "link": "https://www.ruv.is/frettir/ithrottir/2026-12-03-alftanes-afram-a-flugi-494958/",
+      "published": "Thu, 03 Dec 2026 21:19:20 +0000"
+    },
+    {
+      "title": "Þjóðin valdi Lovísu besta",
+      "summary": "Lovísa Thompson var valin sú besta í leik Slóveníu og Íslands af áhorfendum. Lovísa skoraði níu mörk í 33-29 tapi Íslands.",
+      "link": "https://www.ruv.is/frettir/ithrottir/2026-12-03-thjodin-valdi-lovisu-besta-494955/",
+      "published": "Thu, 03 Dec 2026 20:57:13 +0000"
+    },
+    {
+      "title": "Kaffistofa Samhjálpar fer á götuna",
+      "summary": "Matargjafir Kaffistofu Samhjálpar verða úti á götu frá og með áramótum, en starfsemin fær ekkert húsnæði. Framkvæmdastjóri segir þetta skelfilega lausn - en ekkert annað sé í stöðunni.",
+      "link": "https://www.ruv.is/frettir/innlent/2026-12-03-kaffistofa-samhjalpar-fer-a-gotuna-494933/",
+      "published": "Thu, 03 Dec 2026 20:54:39 +0000"
+    }
+  ],
+  "local_notices": [
+    {
+      "title": "Laus staða forstöðumanns í Miðjunni – hæfingu og dagþjónustu",
+      "posted": "2026-12-01",
+      "category": "Störf í boði",
+      "link": "https://www.nordurthing.is/is/frettir/laus-stada-forstodumanns-i-midjunni-haefingu-og-dagthjonustu",
+      "text": "Félagsþjónusta Norðurþings óskar eftir að ráða öflugan, metnaðarfullan og lausnamiðaðan einstakling í starf forstöðumanns í Miðjunni á Húsavík. Um er að ræða 100% starf. Miðjan er hæfing og dagþjónusta sem hefur það að markmiði að efla alhliða þroska og sjálfstæði einstaklingsins og viðhalda og auka færni hans. Í Miðjunni er unnið eftir hugmyndafræðinni um þjónandi leiðsögn (Gentle Teaching) með virðingu, vinsemd og einstaklingsmiðaða þjónustu að leiðarljósi. Forstöðumaður ber faglega og rekstrarlega ábyrgð á starfseminni. Helstu verkefni og ábyrgðarsvið: Faglegt starf og efling þátttöku notenda Daglegur rekstur, fjármál, áætlanagerð, stjórnun og mannauðsmál. Skipulagning, þróun og eftirfylgni með hæfingu og dagþjónustu í samráði við notendur. Eftirfylgni með lögum, reglugerðum og samþykktum verkferlum sveitarfélagsins. Náin samvinna við notendur, aðstandendur, félagsþjónustu og aðra þjó"
+    },
+    {
+      "title": "Útilistaverk á Húsavík – Saga og menning gerð aðgengileg almenningi",
+      "posted": "2026-11-30",
+      "category": "Fréttir",
+      "link": "https://www.nordurthing.is/is/frettir/utilistaverk-a-husavik-saga-og-menning-gerd-adgengileg-almenningi-1",
+      "text": "Verkefnið Útilistaverk á Húsavík hófst hjá Helgu Dagnýju Einarsdóttur sem sjálfstætt þróunarverkefni í meistaranámi í kennslu sjónlista við Háskóla Íslands. Markmið þess var að rannsaka sögu og tilurð útilistaverka á Húsavík og skoða hvernig nýta mætti þau sem uppsprettu fræðslu, skapandi kennslu og samfélagstengsla. Upphaflega voru sjö útilistaverk valin til skoðunar. Verkefnið hefur síðan verið útvíkkað og nær nú til allra níu útilistaverkanna sem skráð hafa verið á Húsavík en Helga Dagný hlaut nýverið styrk úr Lista- og menningarsjóði Norðurþings til að ljúka við verkið. Upplýsingar um öll níu útilistaverkin hafa verið tekin saman og fræðsluefnið útbúið, sem nú aðgengilegt á heimasíðu sveitarfélagsins. Við hvert verk eru upplýsingar um sögu þess og listamanninn ásamt spurningum sem ætlað er að vekja forvitni, hvetja til ígrundunar og skapa samtal. Einnig hefur QR-kóðum verið komið fyr"
+    },
+    {
+      "title": "Jólamarkaður Miðjunnar",
+      "posted": "2026-11-30",
+      "category": "Tilkynningar",
+      "link": "https://www.nordurthing.is/is/frettir/jolamarkadur-midjunnar-3",
+      "text": "Hinn árlegi jólamarkaður Miðjunnar verður í haldinn í sal Framsýnar þann 3. desember næskomandi klukkan 14:00-18:00. Allur ágóði sölunnar rennur til félagsstarfs Miðjunnar hæfingar og dagþjónustu. Öll hjartanlega velkomin, hlökkum til að sjá sem flesta."
+    },
+    {
+      "title": "Tillaga að breytingu deiliskipulags iðnaðarsvæðisins á Bakka 1. áfangi",
+      "posted": "2026-11-30",
+      "category": "Tilkynningar",
+      "link": "https://www.nordurthing.is/is/frettir/tillaga-ad-breytingu-deiliskipulags-idnadarsvaedisins-a-bakka-1-afangi",
+      "text": "Skipulags- og framkvæmdaráð samþykkti á fundi sínum þann 24. nóvember 2026 að kynna breytingu á deiliskipulagi iðnaðarsvæðisins á Bakka 1. áfanga, skv. 1. mgr. 43. gr. skipulagslaga nr. 123/2010. Breytingin felst í stækkun byggingarreits lóðar spennivirkis Landsnets að Tröllabakka 6. Megin forsendur skipulagsins eru að skapa svigrúm fyrir stækkun og endurbætur spennivirkis til að mæta raforkuþörf á iðnaðarsvæðinu á Bakka. Lóðarstærð og heimilað byggingarmagn breytast ekki. Breytingartillaga ásamt greinargerð er sett fram á einu blaði í stærð A2. Tillagan er nú til kynningar á skipulagsgátt Húsnæðis-, mannvirkja- og skipulagsstofnunar og heimasíðu Norðurþings (nordurthing.is). Kynningartími skipulagsins er frá 30.11.2026 – 11.01.2027. Þeim sem kynnu að hafa ábendingar eða athugasemdir við breytingarnar er bent á að koma þeim á framfæri við Norðurþing fyrir 11.01.2027. Tekið er við ábendin"
+    },
+    {
+      "title": "Kaldavatnslaust á Kópaskeri",
+      "posted": "2026-11-27",
+      "category": "Tilkynningar",
+      "link": "https://www.nordurthing.is/is/frettir/kaldavatnslaust-a-kopaskeri",
+      "text": "Kaldavatnslaust verður á Kópaskeri í dag, 27.11.2026, frá hádegi og fram eftir degi vegna viðgerð á dreifikerfi. Sjá svæði á meðfylgjandi mynd. Orkuveita Húsavíkur biður viðskiptavini sína velvirðingar á þeim óþægindum sem þetta kann að valda og þakkar fyrir sýndan skilning. Starfsfólk Orkuveitu Húsavíkur"
+    },
+    {
+      "title": "Útboð - snjómokstur á Raufarhöfn",
+      "posted": "2026-11-27",
+      "category": "Tilkynningar",
+      "link": "https://www.nordurthing.is/is/frettir/utbod-snjomokstur-a-raufarhofn",
+      "text": "Sveitarfélagið Norðurþing óskar eftir tilboðum í almennan snjómokstur á Raufarhöfn 2027-2029. Um er að ræða mokstur vega/gatna á Raufarhöfn samkvæmt verklýsingu. Útboðsgögn verða afhent rafrænt frá og með mánudeginum 30. nóvember 2026. Óska skal eftir gögnum með því að senda beiðni um slíkt á netfangið rab@verkis.is . Í þeirri beiðni skal koma fram nafn þess fyrirtækis sem óskar eftir gögnunum og hver forráðamaður þess er. Tilboðum skal skila rafrænt á netfangið rab@verkis.is ekki síðar en þriðjudaginn 15. desember kl. 10.00."
+    },
+    {
+      "title": "Kveðja frá Norðurþingi",
+      "posted": "2026-11-26",
+      "category": "Tilkynningar",
+      "link": "https://www.nordurthing.is/is/frettir/kvedja",
+      "text": "Sveitarstjórn og starfsfólk Norðurþings vottar fjölskyldum og ástvinum þeirra þriggja skipverja Jökuls ÞH sem fórust sína innilegustu samúð. Hugur okkar allra er hjá áhöfninni, fjölskyldum hennar, ástvinum, starfsfólki og eigendum GPG Seafood ehf. í kjölfar hins hörmulega sjóslyss sem varð í gær. Við færum viðbragðsaðilum, áhöfnum nærliggjandi skipa og öllu því hugrakka fólki sem kom að björgunaraðgerðum innilegar þakkir fyrir það þrekvirki sem unnið var við erfiðar aðstæður. Það verður aldrei fullþakkað. Vakin er athygli íbúa á að Húsavíkurkirkja verður opin fyrir öll í dag þar sem séra Magnús Gunnarsson og séra Sólveig Halla Kristjánsdóttir verða á staðnum ásamt fulltrúum Rauða Krossins sem veita áfallahjálp. Bænastund verður haldin kl. 17:00."
+    },
+    {
+      "title": "Bænastund í Húsavíkurkirkju",
+      "posted": "2026-11-26",
+      "category": "Tilkynningar",
+      "link": "https://www.nordurthing.is/is/frettir/baenastund-i-husavikurkirkju",
+      "text": "Vakin er athygli íbúa á því að Húsavíkurkirkja verður opin fyrir alla í dag þar sem Séra Magnús Gunnarsson prestur og Séra Sólveig Halla Kristjánsdóttir prestur verða á staðnum ásamt fulltrúum frá Rauða Krossinum sem veita áfallahjálp. Bænastund verður haldin kl. 17:00."
+    }
+  ],
+  "events": [
+    {
+      "source": "Visit North Iceland",
+      "title": "Jólaglögg",
+      "dates": "27. nóv - 4. des",
+      "category": "Bæjarhátíðir",
+      "area": "akureyrarbaer",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolaglogg"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Jólaglögg",
+      "dates": "27. nóv - 4. des",
+      "category": "Bæjarhátíðir",
+      "area": "akureyrarbaer",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolaglogg"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Aðventuævintýri á Akureyri",
+      "dates": "5.-23. des",
+      "category": "Matarviðburðir og markaðir",
+      "area": "akureyrarbaer",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/adventuaevintyri-a-akureyri-1"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Jólasveinarnir í Dimmuborgum",
+      "dates": "5.-23. des",
+      "category": "Menning",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolasveinarnir-i-dimmuborgum-1"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Jólamarkaður í Skjólbrekku",
+      "dates": "5.- 6. des",
+      "category": "Matarviðburðir og markaðir",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolamarkadur-i-skjolbrekku-1"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Jólamarkaður í Bifröst á Króknum",
+      "dates": "5.- 6. des",
+      "category": "Matarviðburðir og markaðir",
+      "area": "saudarkrokur-skagafjordur-northwestern-region-550",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolamarkadur-i-bifrost-a-kroknum"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Jóla kaffihlaðborð Áskaffi góðgæti í Héðinsminni",
+      "dates": "5.- 6. des",
+      "category": "Bæjarhátíðir",
+      "area": "varmahlid-skagafjordur-northwestern-region-560",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jola-kaffihladbord-askaffi-godgaeti-i-hedinsminni"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Jólabað jólasveinanna í Dimmuborgum",
+      "dates": "5. des",
+      "category": "Börn",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolabad-jolasveinanna-i-dimmuborgum"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Ásgeir Trausti ferðast um landið á aðventunni",
+      "dates": "5.- 9. des",
+      "category": "Menning",
+      "area": "husavik-nordurthing-640",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/asgeir-trausti-ferdast-um-landid-a-adventunni"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Jólahlaðborð í Héðinsminni, Skagafirði.",
+      "dates": "18. des",
+      "category": "Matarviðburðir og markaðir",
+      "area": "varmahlid-skagafjordur-northwestern-region-560",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/jolahladbord-i-hedinsminni-skagafirdi-1"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Stefnumót við fortíðina",
+      "dates": "1. jan - 31. maí",
+      "category": "Menning",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/stefnumot-vid-fortidina"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Stefnumót við fortíðina",
+      "dates": "1. jan - 31. maí",
+      "category": "Menning",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/stefnumot-vid-fortidina"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Vetrarhátíð við Mývatn",
+      "dates": "26. feb - 7. mar",
+      "category": "Menning",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/myvatn-winter-festival"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Stefnumót við fortíðina",
+      "dates": "1. jan - 31. maí",
+      "category": "Menning",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/stefnumot-vid-fortidina"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Vetrarhátíð við Mývatn",
+      "dates": "26. feb - 7. mar",
+      "category": "Menning",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/myvatn-winter-festival"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Stefnumót við fortíðina",
+      "dates": "1. jan - 31. maí",
+      "category": "Menning",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/stefnumot-vid-fortidina"
+    },
+    {
+      "source": "Visit North Iceland",
+      "title": "Stefnumót við fortíðina",
+      "dates": "1. jan - 31. maí",
+      "category": "Menning",
+      "area": "",
+      "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/stefnumot-vid-fortidina"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Under Occupation",
+      "dates": "June 6 - December 31",
+      "time": "11:00-17:00",
+      "venue": "Minjasafnið á Akureyri",
+      "description": "The war years in Akureyri through the eyes of soldiers and locals",
+      "categories": [],
+      "link": "https://www.visitakureyri.is/en/whats-on/i-hers-hondum"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Jólaglögg",
+      "dates": "December 4 - December 5",
+      "time": "18:30-21:00",
+      "venue": "Samkomuhúsið",
+      "description": "Umskiptingar are back with their hilarious Christmas show. In icelandic",
+      "categories": [
+        "Theater"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-jolaglogg-3"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "At a Red Light",
+      "dates": "December 4 - December 6",
+      "time": "20:00-22:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "Kristín Þóra Haraldsdóttir is heading north with her hugely popular comedy show. In icelandic.",
+      "categories": [
+        "Theater"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-a-raudu-ljosi-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Lunchtime Poetry Reading at Eymundsson",
+      "dates": "December 4",
+      "time": "12:00-13:00",
+      "venue": "Penninn Eymundsson",
+      "description": "Three poets from the south of Iceland are visiting Akureyri to read from their newly published works",
+      "categories": [
+        "Lectures",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/hadegislestur-i-eymundsson"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Skoppa and Skritla´s Christmas party!",
+      "dates": "December 4 - December 5",
+      "time": "15:00-16:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "The hit family show returns and now at Hof, Akureyri´s cultural center!",
+      "categories": [
+        "Dance",
+        "For the kids",
+        "Theater",
+        "Festivals",
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/jolaparty-skoppu-og-skritlu"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Christmas Market",
+      "dates": "December 5",
+      "time": "14:00-18:00",
+      "venue": "Ráðhústorg, Akureyri",
+      "description": "The program Saturday, 5th December.",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-14"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Rögnvaldur kammerráð - A legend of Akureyri",
+      "dates": "December 5",
+      "time": "14:00-15:30",
+      "venue": "Skáld Hótel Akureyri",
+      "description": "Exhibition celebrating Rögnvaldur Rögnvaldsson kammerráð, a true character, a master of words and a living legend in the literary town of Akureyri.",
+      "categories": [
+        "Lectures",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/rognvaldur-kammerrad-godsogn-akureyrar"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "A trio of poets from the south",
+      "dates": "December 5",
+      "time": "15:30-16:30",
+      "venue": "Skáld Hótel Akureyri",
+      "description": "Three poets will be travelling north to read from their newly published works",
+      "categories": [
+        "Lectures",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/skaldatrio-ad-sunnan"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Bubbi - Þorláksmessutónleikar",
+      "dates": "December 5",
+      "time": "20:30-22:30",
+      "venue": "Menningarhúsið Hof",
+      "description": "Bubbi Morthens’ Þorláksmessa concert series is one of Iceland’s longest-running Christmas traditions",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-bubbi-thorlaksmessutonleikar-4"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "December 6",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071001-202612061000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Art and Poetry at Ketilkaffi",
+      "dates": "December 6",
+      "time": "12:00-13:00",
+      "venue": "Ketilkaffi",
+      "description": "A lunchtime poetry gathering on Sunday. Readings from a selection of newly published poetry books.",
+      "categories": [
+        "Lectures",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/list-og-ljod-a-ketilkaffi"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Preparing for Christmas at Nonni's house",
+      "dates": "December 6",
+      "time": "13:00-16:00",
+      "venue": "Minjasafnið á Akureyri",
+      "description": "Festivities at one of Akureyri's historic houses - Nonni's house.þ",
+      "categories": [
+        "For the kids",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/undirbuningur-jolanna-i-nonnahusi"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Christmas Market",
+      "dates": "December 6",
+      "time": "14:00-17:00",
+      "venue": "Ráðhústorg, Akureyri",
+      "description": "The program Sunday, 6th December.",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-9"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Story time every Thursday at 4:30pm",
+      "dates": "December 10",
+      "time": "16:30-18:00",
+      "venue": "Amtsbókasafnið",
+      "description": "Christmas storytime and craft",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/sogustundir-alla-fimmtudaga-klukkan-1747"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Best books",
+      "dates": "December 11",
+      "time": "17:00-18:30",
+      "venue": "Amtsbókasafnið á Akureyri",
+      "description": "Looking for your next great read?",
+      "categories": [
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/bestu-baekurnar-3"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Vitringarnir 3 - 2026",
+      "dates": "December 11 - December 13",
+      "time": "19:00-21:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "Vitringarnir 3 are coming to town this December, bringing their trademark outrageous Christmas comedy",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-vitringarnir-3-2027"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Christmas Social",
+      "dates": "December 11",
+      "time": "20:30-23:30",
+      "venue": "Vamos",
+      "description": "Free admission and everyone welcome!",
+      "categories": [
+        "Dance",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/salsa-og-bachata-danskvold-4"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Christmas Market",
+      "dates": "December 12",
+      "time": "14:00-18:00",
+      "venue": "Ráðhústorg, Akureyri",
+      "description": "The program Saturday, 12th December.",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-13"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "December 13",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071001-202612131000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Christmas Market",
+      "dates": "December 13",
+      "time": "14:00-17:00",
+      "venue": "Ráðhústorg, Akureyri",
+      "description": "The program Sunday, 13th December.",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-10"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Improving Health Literacy – Where Can I Turn for Help?",
+      "dates": "December 14",
+      "time": "14:00-15:00",
+      "venue": "Háskólinn á Akureyri",
+      "description": "Healthcare professionals explain how our healthcare services work together.",
+      "categories": [
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/aukid-heilsulaesi-hvert-leita-eg"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Christmas concert",
+      "dates": "December 18",
+      "time": "20:00-21:30",
+      "venue": "Akureyrarkirkja",
+      "description": "Gissur Páll Gissurarson and Bryndís Guðjónsdóttir bring the spirit of Christmas into our hearts in this intimate, festive concert",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/yfir-fannhvita-jord"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Christmas Market",
+      "dates": "December 19",
+      "time": "14:00-18:00",
+      "venue": "Ráðhústorg, Akureyri",
+      "description": "The program Saturday, 19th December.",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-12"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Ari Eldjárn: Áramótaskop 2026",
+      "dates": "December 19",
+      "time": "21:00-22:30",
+      "venue": "Menningarhúsið Hof",
+      "description": "Ari Eldjárn invites you to bid farewell to the year with his unforgettable stand-up show. NB in icelandic",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-ari-eldjarn-2"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "December 20",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071001-202612201000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Christmas Market",
+      "dates": "December 20",
+      "time": "14:00-17:00",
+      "venue": "Ráðhústorg, Akureyri",
+      "description": "The program Sunday, 20th December.",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-11"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Festive organ concert in Akureyrarkirkja",
+      "dates": "December 20",
+      "time": "16:00",
+      "venue": "Akureyrarkirkja",
+      "description": "Organist Pétur Nói Stefánsson performs a selection of festive music on the magnificent organ of Akureyri Church.",
+      "categories": [
+        "No charge",
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/hatidlegir-orgeltonleikar-i-akureyrarkirkju"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Killer Queen - Tribute concert.",
+      "dates": "December 26",
+      "time": "21:00-23:30",
+      "venue": "Græni Hatturinn",
+      "description": "Killer Queen takes the stage at Græni Hatturinn, performing the greatest and most popular hits of the legendary rock band Queen!",
+      "categories": [
+        "Festivals",
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/killer-queen-12"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Let’s Take a Step",
+      "dates": "December 27",
+      "time": "10:00-11:00",
+      "venue": "Ferðafélag Akureyrar",
+      "description": "Exercise, fresh air, and good company – everyone is welcome!",
+      "categories": [
+        "Daytrips",
+        "Sport",
+        "No charge"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/tokum-skrefid-9-202512071001-202612271000"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Organ & Trumpet",
+      "dates": "December 27",
+      "time": "16:00-17:00",
+      "venue": "Akureyrarkirkja",
+      "description": "Celebrate the Christmas season with us at Akureyri Church and enjoy the beautiful sounds of organ and trumpet!",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/orgel-trompet"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Bríet",
+      "dates": "December 27",
+      "time": "21:00-23:30",
+      "venue": "Græni Hatturinn",
+      "description": "Bríet is coming to Græni Hatturinn with her fantastic band",
+      "categories": [
+        "Festivals",
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/briet-6"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Una Torfa",
+      "dates": "December 28",
+      "time": "21:00-23:30",
+      "venue": "Græni Hatturinn",
+      "description": "Una Torfa is heading north to Græni Hatturinn after the Christmas festivities",
+      "categories": [
+        "Festivals",
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/una-torfa-3"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Parents' mornings every Tuesday at Amtsbókasafnið",
+      "dates": "January 5",
+      "time": "10:00-12:00",
+      "venue": "Amtsbókasafnið, Akureyri, Ísland",
+      "description": "Cozy time together",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/foreldramorgnar-alla-thridjudaga-a-amtsbokasafninu-29"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Story time every Thursday at 4:30pm",
+      "dates": "January 7",
+      "time": "16:30-18:00",
+      "venue": "Amtsbókasafnið",
+      "description": "Storytime and craft",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/sogustundir-alla-fimmtudaga-klukkan-1749"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Ljótu hálfvitarnir",
+      "dates": "January 8",
+      "time": "21:00-23:30",
+      "venue": "Græni Hatturinn",
+      "description": "The year doesn't truly begin until Ljótu Hálfvitarnir have played at Græni Hatturinn!",
+      "categories": [
+        "Festivals",
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/ljotu-halfvitarnir-33"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Ljótu hálfvitarnir",
+      "dates": "January 9",
+      "time": "21:00-23:30",
+      "venue": "Græni Hatturinn",
+      "description": "The year doesn't truly begin until Ljótu Hálfvitarnir have played at Græni Hatturinn!",
+      "categories": [
+        "Festivals",
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/ljotu-halfvitarnir-34"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Í tunglsljósi á ís",
+      "dates": "January 10",
+      "time": "16:00-18:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "New Year’s Concert by the North Iceland Symphony Orchestra & Akureyri School of Music",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-i-tunglsljosi-a-is-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Parents' mornings every Tuesday at Amtsbókasafnið",
+      "dates": "January 12",
+      "time": "10:00-12:00",
+      "venue": "Amtsbókasafnið",
+      "description": "Cozy time together",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/foreldramorgnar-alla-thridjudaga-a-amtsbokasafninu-30"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Story time every Thursday at 4:30pm",
+      "dates": "January 14",
+      "time": "16:30-18:00",
+      "venue": "Amtsbókasafnið",
+      "description": "Storytime and craft",
+      "categories": [
+        "For the kids",
+        "No charge",
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/sogustundir-alla-fimmtudaga-klukkan-1750"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "120th Anniversary of Samkomuhúsið",
+      "dates": "January 20 - February 6",
+      "time": "20:00-22:00",
+      "venue": "Samkomuhúsið",
+      "description": "120th Anniversary of Samkomuhúsið",
+      "categories": [
+        "Concert",
+        "Theater"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-120-ara-afmaeli-samkomuhussins-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Pernille Haaland - Nordic AF",
+      "dates": "January 30",
+      "time": "20:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "Award winning comedian Pernille Haaland (HBO Max, Netflix, Discovery, NRK, TV2)",
+      "categories": [
+        "Festivals"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-nordic-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "1991",
+      "dates": "February 12",
+      "time": "20:00-22:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "At this concert, we'll take you back to 1991 – the year that gave us some of the most influential, greatest and most unforgettable rock songs in music history.",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-1992"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "A Country Night in Nashville",
+      "dates": "February 13",
+      "time": "20:00-22:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "Dominic Halpin is an exceptionally charismatic singer who comes to Hof with his talented band",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-a-country-night-in-nashville-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Daníel Bjarnason conducts Brahms",
+      "dates": "February 21",
+      "time": "16:00-18:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "Daníel Bjarnason conducts the North Iceland Symphony Orchestra in performances of two of Johannes Brahms’ most beloved works",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-daniel-bjarnason-stjornar-brahms-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Gæðablóð",
+      "dates": "April 29 - April 30",
+      "time": "20:00-22:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "“I want tourists to see me and ask: ‘Where is Hallgrímskirkja?’” In icelandic",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-gaedablod-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "BaKaBa – Spring Quartet Fun",
+      "dates": "May 9",
+      "time": "16:00-18:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "The string quartet of the North Iceland Symphony Orchestra takes on a spectacular and lively spring programme",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-bakaba-kvartettfjor-ad-vori-1"
+    },
+    {
+      "source": "Visit Akureyri",
+      "title": "Nýdönsk – 40th Anniversary Concerts",
+      "dates": "September 18",
+      "time": "21:00-23:00",
+      "venue": "Menningarhúsið Hof",
+      "description": "The Icelandic band Nýdönsk will celebrate its 40th anniversary next year",
+      "categories": [
+        "Concert"
+      ],
+      "link": "https://www.visitakureyri.is/en/whats-on/mak-nydonsk-40-ara-afmaelistonleikar-1"
+    }
+  ],
+  "problems": []
+}

@@ -1,0 +1,421 @@
+{
+  "title": "Dagrenning á Þorláksmessu",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík.",
+      "translation": "Good morning from Húsavík."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er miðvikudagur, tuttugasti og þriðji desember. Það er Þorláksmessa.",
+      "translation": "Today is Wednesday, the twenty-third of December. It is St. Thorlak's Day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Klukkan er rúmlega hálf sjö.",
+      "translation": "It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er alskýjað og nánast logn. Hitinn er um mínus eina gráðu.",
+      "translation": "This morning it is overcast and almost calm. The temperature is about minus one degree."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag hlýnar aðeins. Hitinn verður um núll gráður.",
+      "translation": "It gets a little warmer today. The temperature will be about zero degrees."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Síðdegis, frá klukkan þrjú til fimm, kemur lítils háttar slydda. Vindurinn er hægur allan daginn.",
+      "translation": "In the afternoon, from three to five, there will be light sleet. The wind is light all day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp klukkan fjórtán mínútur í tólf og sest klukkan hálf þrjú.",
+      "translation": "The sun rises at eleven forty-six and sets at half past two."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Minnum á opnunartíma yfir hátíðirnar. Í dag er sundlaugin á Húsavík opin frá korter yfir sjö til klukkan sjö í kvöld.",
+      "translation": "A reminder about opening hours over the holidays. Today the swimming pool in Húsavík is open from a quarter past seven until seven this evening."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Bókasafnið á Húsavík er opið í dag frá tíu til tvö. Á morgun er sundlaugin opin frá tíu til tvö.",
+      "translation": "The library in Húsavík is open today from ten to two. Tomorrow the pool is open from ten to two."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í kvöld spilar Villi vandræðaskáld notaleg jólalög á LYST í Lystigarðinum á Akureyri. Tónleikarnir byrja klukkan hálf níu. Það er ókeypis inn.",
+      "translation": "Tonight Villi vandræðaskáld plays cosy Christmas songs at LYST in the Botanical Garden in Akureyri. The concert starts at half past eight. Entry is free."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag segja íþróttafréttamenn frá tíu efstu í kjöri á íþróttamanni ársins. Hver verður íþróttamaður ársins?",
+      "translation": "Today sports journalists announce the top ten in the vote for Sportsperson of the Year. Who will be Sportsperson of the Year?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er kvenkynsorð.",
+      "translation": "The first word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Þorláksmessa.",
+      "translation": "St. Thorlak's Day."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "St. Thorlak's Day, the twenty-third of December.",
+      "translation": "St. Thorlak's Day, the twenty-third of December."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Á Þorláksmessu borða margir skötu.",
+      "translation": "On St. Thorlak's Day many people eat skate."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "On St. Thorlak's Day many people eat skate.",
+      "translation": "On St. Thorlak's Day many people eat skate."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er karlkynsorð.",
+      "translation": "The second word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Opnunartími.",
+      "translation": "Opening hours."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Opening hours.",
+      "translation": "Opening hours."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hver er opnunartíminn í dag?",
+      "translation": "What are the opening hours today?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "What are the opening hours today?",
+      "translation": "What are the opening hours today?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er sögn.",
+      "translation": "The third word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Að synda.",
+      "translation": "To swim."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To swim.",
+      "translation": "To swim."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég ætla að synda í sundlauginni í dag.",
+      "translation": "I am going to swim in the pool today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I am going to swim in the pool today.",
+      "translation": "I am going to swim in the pool today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er karlkynsorð.",
+      "translation": "The fourth word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Íþróttamaður.",
+      "translation": "Athlete."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Athlete, sportsperson.",
+      "translation": "Athlete, sportsperson."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hún er góður íþróttamaður.",
+      "translation": "She is a good athlete."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "She is a good athlete.",
+      "translation": "She is a good athlete."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er hvorugkynsorð.",
+      "translation": "The fifth word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ár.",
+      "translation": "Year."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Year.",
+      "translation": "Year."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Gleðilegt nýtt ár!",
+      "translation": "Happy New Year!"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Happy New Year!",
+      "translation": "Happy New Year!"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Veistu hvenær er opið á morgun?",
+      "translation": "Do you know when it is open tomorrow?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Do you know when it is open tomorrow?",
+      "translation": "Do you know when it is open tomorrow?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veistu hvenær er opið á morgun?",
+      "translation": "Do you know when it is open tomorrow?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Veistu.",
+      "translation": "Do you know."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Do you know.",
+      "translation": "Do you know."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvenær er opið.",
+      "translation": "When is it open."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "When is it open.",
+      "translation": "When is it open."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Á morgun.",
+      "translation": "Tomorrow."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Tomorrow.",
+      "translation": "Tomorrow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Gleðilega Þorláksmessu! Bless bless.",
+      "translation": "Happy St. Thorlak's Day! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "Þorláksmessa",
+      "english": "St. Thorlak's Day (December 23)"
+    },
+    {
+      "icelandic": "opnunartími",
+      "english": "opening hours"
+    },
+    {
+      "icelandic": "að synda",
+      "english": "to swim"
+    },
+    {
+      "icelandic": "íþróttamaður",
+      "english": "athlete, sportsperson"
+    },
+    {
+      "icelandic": "ár",
+      "english": "year"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Veistu hvenær er opið á morgun?",
+    "english": "Do you know when it is open tomorrow?"
+  },
+  "phrases": [
+    {
+      "icelandic": "veistu",
+      "english": "do you know"
+    },
+    {
+      "icelandic": "hvenær er opið",
+      "english": "when is it open"
+    },
+    {
+      "icelandic": "á morgun",
+      "english": "tomorrow"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/opnunartimi-yfir-hatidirnar-1",
+    "https://www.visitakureyri.is/en/whats-on/villi-vandraedaskald-kosy-jolatonar-a-thorlaksmessu",
+    "https://www.ruv.is/frettir/ithrottir/2026-12-23-hver-verdur-ithrottamadur-arsins-2026-496681/"
+  ]
+}

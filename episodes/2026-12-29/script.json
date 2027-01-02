@@ -1,0 +1,385 @@
+{
+  "title": "Snjóflóð og frost á þriðjudegi",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík!",
+      "translation": "Good morning from Húsavík!"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er þriðjudagur, tuttugasti og níundi desember. Klukkan er rúmlega hálf sjö.",
+      "translation": "Today is Tuesday, the twenty-ninth of December. It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Núna er mínus tvær gráður og alskýjað. Það er nánast logn. Milli níu og ellefu snjóar aðeins.",
+      "translation": "Right now it is minus two degrees and overcast. It is almost calm. Between nine and eleven there will be a little snow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag verður hitinn frá mínus þremur gráðum upp í mínus eina gráðu. Það verður alskýjað og lítill vindur.",
+      "translation": "Today the temperature will be from minus three degrees up to minus one degree. It will be overcast with little wind."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Seinni partinn snjóar aftur aðeins. Seint í kvöld kemur snjókoma, svo slydda og meiri vindur.",
+      "translation": "In the late afternoon there will be a little snow again. Late this evening snow comes, then sleet and more wind."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp átján mínútur í tólf. Hún sest tuttugu mínútur í þrjú.",
+      "translation": "The sun rises at eighteen minutes to twelve. It sets at twenty minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Snjóflóð féll á Siglufjarðarveg í gærkvöldi. Vegurinn var lokaður. Vegagerðin sagði að hann yrði lokaður til morguns.",
+      "translation": "An avalanche fell on the Siglufjörður road last night. The road was closed. The Road Administration said it would be closed until morning."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Jöklar á Íslandi minnkuðu minna á þessu ári en síðustu ár. En þeir halda samt áfram að minnka.",
+      "translation": "Glaciers in Iceland shrank less this year than in recent years. But they still keep on shrinking."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er hvorugkynsorð.",
+      "translation": "The first word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "snjóflóð",
+      "translation": "avalanche"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Avalanche.",
+      "translation": "Avalanche."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Snjóflóð féll á veginn.",
+      "translation": "An avalanche fell on the road."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "An avalanche fell on the road.",
+      "translation": "An avalanche fell on the road."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er karlkynsorð.",
+      "translation": "The second word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "vegur",
+      "translation": "road"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Road.",
+      "translation": "Road."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Vegurinn er lokaður.",
+      "translation": "The road is closed."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The road is closed.",
+      "translation": "The road is closed."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er sögn.",
+      "translation": "The third word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að loka",
+      "translation": "to close"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To close.",
+      "translation": "To close."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Viltu loka glugganum?",
+      "translation": "Will you close the window?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Will you close the window?",
+      "translation": "Will you close the window?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er karlkynsorð.",
+      "translation": "The fourth word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "jökull",
+      "translation": "glacier"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Glacier.",
+      "translation": "Glacier."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Jökullinn er stór og hvítur.",
+      "translation": "The glacier is big and white."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The glacier is big and white.",
+      "translation": "The glacier is big and white."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er kvenkynsorð.",
+      "translation": "The fifth word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "gráða",
+      "translation": "degree"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Degree.",
+      "translation": "Degree."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það er mínus ein gráða úti.",
+      "translation": "It is minus one degree outside."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "It is minus one degree outside.",
+      "translation": "It is minus one degree outside."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvað ætlar þú að gera um áramótin?",
+      "translation": "What are you going to do over New Year?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "What are you going to do over New Year?",
+      "translation": "What are you going to do over New Year?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Hvað ætlar þú að gera um áramótin?",
+      "translation": "What are you going to do over New Year?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvað ætlar þú",
+      "translation": "What are you going to"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "What are you going to.",
+      "translation": "What are you going to."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að gera",
+      "translation": "to do"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To do.",
+      "translation": "To do."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "um áramótin",
+      "translation": "over New Year"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Over New Year.",
+      "translation": "Over New Year."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Klæddu þig vel í dag. Eigðu góðan þriðjudag! Bless bless.",
+      "translation": "Dress warmly today. Have a good Tuesday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "snjóflóð",
+      "english": "avalanche"
+    },
+    {
+      "icelandic": "vegur",
+      "english": "road"
+    },
+    {
+      "icelandic": "að loka",
+      "english": "to close"
+    },
+    {
+      "icelandic": "jökull",
+      "english": "glacier"
+    },
+    {
+      "icelandic": "gráða",
+      "english": "degree"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Hvað ætlar þú að gera um áramótin?",
+    "english": "What are you going to do over New Year?"
+  },
+  "phrases": [
+    {
+      "icelandic": "Hvað ætlar þú",
+      "english": "What are you going to"
+    },
+    {
+      "icelandic": "að gera",
+      "english": "to do"
+    },
+    {
+      "icelandic": "um áramótin",
+      "english": "over New Year"
+    }
+  ],
+  "news_links": [
+    "https://www.ruv.is/frettir/innlent/2026-12-28-siglufjardarvegur-lokadur-vegna-snjoflods-497139/",
+    "https://www.ruv.is/frettir/innlent/2026-12-28-ekki-merki-um-vidsnuning-i-ryrnun-jokla-497127/"
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "title": "Jólakort og kafbátar",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík! Í dag er þriðjudagur, áttundi desember. Klukkan er rúmlega hálf sjö.",
+      "translation": "Good morning from Húsavík! Today is Tuesday, the eighth of December. It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Núna er smá rigning og fjórar gráður. Svo verður alskýjað og þurrt.",
+      "translation": "Right now there is light rain and it is four degrees. Then it will be overcast and dry."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag verða þrjár til fjórar gráður. Það er hægur vindur í morgun. Eftir hádegi kemur norðvestanátt, sjö til átta metrar á sekúndu.",
+      "translation": "Today it will be three to four degrees. There is a light wind this morning. In the afternoon a northwesterly wind comes, seven to eight metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í kvöld léttir til og verður heiðskírt. Í nótt fer hitinn niður í mínus eina gráðu.",
+      "translation": "This evening it clears up and the sky will be clear. Tonight the temperature drops to minus one degree."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp tuttugu mínútur yfir ellefu og sest nítján mínútur í þrjú.",
+      "translation": "The sun rises at twenty past eleven and sets at nineteen minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Ísland tapaði fyrir Ungverjalandi á EM kvenna í handbolta. Leikurinn fór tuttugu og fjögur gegn þrjátíu og fimm. Sara Dögg Hjartardóttir skoraði sjö mörk fyrir Ísland.",
+      "translation": "Iceland lost to Hungary at the Women's European Handball Championship. The game ended twenty-four to thirty-five. Sara Dögg Hjartardóttir scored seven goals for Iceland."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Börn á Egilsstöðum bjuggu til jólakort. Kortin fara ekki með póstinum. Jólasveinar ætla að ganga með kortin til Mosfellsbæjar.",
+      "translation": "Children in Egilsstaðir made Christmas cards. The cards are not going by post. Yule Lads are going to walk with the cards to Mosfellsbær."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrirtækið Icelandic Port Services notar fjarstýrða kafbáta. Kafbátarnir þrífa skip. Þeim er stýrt með Xbox-fjarstýringu. Þetta er í fyrsta sinn á Íslandi.",
+      "translation": "The company Icelandic Port Services uses remote-controlled submarines. The submarines clean ships. They are steered with an Xbox controller. This is the first time in Iceland."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er hvorugkynsorð.",
+      "translation": "The first word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "jólakort",
+      "translation": "Christmas card"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Christmas card.",
+      "translation": "Christmas card."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég skrifa jólakort til vina minna.",
+      "translation": "I write Christmas cards to my friends."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I write Christmas cards to my friends.",
+      "translation": "I write Christmas cards to my friends."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er karlkynsorð.",
+      "translation": "The second word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "kafbátur",
+      "translation": "submarine"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Submarine.",
+      "translation": "Submarine."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Kafbáturinn er í sjónum.",
+      "translation": "The submarine is in the sea."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The submarine is in the sea.",
+      "translation": "The submarine is in the sea."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er sögn.",
+      "translation": "The third word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að þrífa",
+      "translation": "to clean"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To clean.",
+      "translation": "To clean."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég þríf eldhúsið á laugardögum.",
+      "translation": "I clean the kitchen on Saturdays."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I clean the kitchen on Saturdays.",
+      "translation": "I clean the kitchen on Saturdays."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er kvenkynsorð.",
+      "translation": "The fourth word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "nótt",
+      "translation": "night"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Night.",
+      "translation": "Night."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Í nótt verður kalt.",
+      "translation": "Tonight it will be cold."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Tonight it will be cold.",
+      "translation": "Tonight it will be cold."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er hvorugkynsorð.",
+      "translation": "The fifth word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "barn",
+      "translation": "child"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Child.",
+      "translation": "Child."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Barnið leikur sér úti.",
+      "translation": "The child is playing outside."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The child is playing outside.",
+      "translation": "The child is playing outside."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvenær lokar búðin í dag?",
+      "translation": "When does the shop close today?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "When does the shop close today?",
+      "translation": "When does the shop close today?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Hvenær lokar búðin í dag?",
+      "translation": "When does the shop close today?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvenær",
+      "translation": "When"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "When.",
+      "translation": "When."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "lokar búðin",
+      "translation": "does the shop close"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The shop closes.",
+      "translation": "The shop closes."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "í dag",
+      "translation": "today"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Today.",
+      "translation": "Today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan þriðjudag! Bless bless.",
+      "translation": "Have a good Tuesday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "jólakort",
+      "english": "Christmas card"
+    },
+    {
+      "icelandic": "kafbátur",
+      "english": "submarine"
+    },
+    {
+      "icelandic": "að þrífa",
+      "english": "to clean"
+    },
+    {
+      "icelandic": "nótt",
+      "english": "night"
+    },
+    {
+      "icelandic": "barn",
+      "english": "child"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Hvenær lokar búðin í dag?",
+    "english": "When does the shop close today?"
+  },
+  "phrases": [
+    {
+      "icelandic": "Hvenær",
+      "english": "When"
+    },
+    {
+      "icelandic": "lokar búðin",
+      "english": "the shop closes"
+    },
+    {
+      "icelandic": "í dag",
+      "english": "today"
+    }
+  ],
+  "news_links": [
+    "https://www.ruv.is/frettir/ithrottir/2026-12-07-allt-thad-helsta-island-ungverjaland-495391/",
+    "https://www.ruv.is/frettir/ithrottir/2026-12-07-thjodin-valdi-soru-dogg-besta-495389/",
+    "https://www.ruv.is/frettir/innlent/2026-12-07-skyrgamur-kemur-jolakortum-barnanna-a-afangastad-495291/",
+    "https://www.ruv.is/frettir/innlent/2026-12-07-fjarstyrdir-kafbatar-thrifa-skipsskrokka-i-fyrsta-sinn-a-islandi-495011/"
+  ]
+}

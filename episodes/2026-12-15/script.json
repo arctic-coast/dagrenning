@@ -1,0 +1,400 @@
+{
+  "title": "Flugstöð og gróðurhús",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík. Í dag er þriðjudagur, fimmtándi desember. Klukkan er um hálf sjö.",
+      "translation": "Good morning from Húsavík. Today is Tuesday, the fifteenth of December. It is about half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Núna er skýjað og hitinn er tvær gráður. Það er hægur vindur úr suðaustri.",
+      "translation": "Right now it is cloudy and the temperature is two degrees. There is a light wind from the southeast."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Um níuleytið léttir til og það verður heiðskírt. Hitinn verður frá núll og upp í þrjár gráður. Eftir hádegi verður hitinn um núll gráður.",
+      "translation": "Around nine o'clock it clears up and the sky will be clear. The temperature will be from zero up to three degrees. In the afternoon it will be around zero degrees."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Það verður þurrt í dag. Vindurinn verður hægur, þrír til fjórir metrar á sekúndu. Í kvöld verður skýjað.",
+      "translation": "It will be dry today. The wind will be light, three to four metres per second. This evening it will be cloudy."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp klukkan tuttugu og þrjár mínútur í tólf og sest klukkan hálf þrjú.",
+      "translation": "The sun rises at twenty-three minutes to twelve and sets at half past two."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjögur verkefni í Norðurþingi fá styrk. Markmiðið er að efla samveru íbúa. Eitt verkefnið er gróðurhús á bókasafninu á Raufarhöfn.",
+      "translation": "Four projects in Norðurþing receive a grant. The goal is to strengthen community among residents. One of the projects is a greenhouse at the library in Raufarhöfn."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Laugardaginn nítjánda desember eru jólatónleikar í Akureyrarkirkju. Jónína Björt Gunnarsdóttir kemur fram. Tónleikarnir hefjast klukkan átta um kvöldið.",
+      "translation": "On Saturday the nineteenth of December there is a Christmas concert in Akureyri Church. Jónína Björt Gunnarsdóttir performs. The concert starts at eight in the evening."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Engar viðgerðir eru fram undan á flugstöðinni á Húsavíkurflugvelli. Þetta segir Isavia. Það breytist ekki þó að flugstöðin verði ekki seld.",
+      "translation": "No repairs are planned for the terminal at Húsavík Airport. Isavia says so. That does not change even if the terminal is not sold."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er kvenkynsorð.",
+      "translation": "The first word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "flugstöð",
+      "translation": "airport terminal"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Airport terminal.",
+      "translation": "Airport terminal."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Flugstöðin er lítil.",
+      "translation": "The terminal is small."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The terminal is small.",
+      "translation": "The terminal is small."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er sögn.",
+      "translation": "The second word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að gera við",
+      "translation": "to repair"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To repair, to fix.",
+      "translation": "To repair, to fix."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hann ætlar að gera við bílinn.",
+      "translation": "He is going to fix the car."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "He is going to fix the car.",
+      "translation": "He is going to fix the car."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er karlkynsorð.",
+      "translation": "The third word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "styrkur",
+      "translation": "grant"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A grant.",
+      "translation": "A grant."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Verkefnið fær styrk.",
+      "translation": "The project gets a grant."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The project gets a grant.",
+      "translation": "The project gets a grant."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er hvorugkynsorð.",
+      "translation": "The fourth word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "gróðurhús",
+      "translation": "greenhouse"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A greenhouse.",
+      "translation": "A greenhouse."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það er heitt í gróðurhúsinu.",
+      "translation": "It is warm in the greenhouse."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "It is warm in the greenhouse.",
+      "translation": "It is warm in the greenhouse."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er líka hvorugkynsorð.",
+      "translation": "The fifth word is also a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "bókasafn",
+      "translation": "library"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A library.",
+      "translation": "A library."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég fer á bókasafnið í dag.",
+      "translation": "I am going to the library today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I am going to the library today.",
+      "translation": "I am going to the library today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Veistu hvenær bókasafnið opnar í dag?",
+      "translation": "Do you know when the library opens today?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Do you know when the library opens today?",
+      "translation": "Do you know when the library opens today?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veistu hvenær bókasafnið opnar í dag?",
+      "translation": "Do you know when the library opens today?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Veistu",
+      "translation": "Do you know"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Do you know.",
+      "translation": "Do you know."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "hvenær opnar",
+      "translation": "when does it open"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "When does it open.",
+      "translation": "When does it open."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "í dag",
+      "translation": "today"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Today.",
+      "translation": "Today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan þriðjudag! Bless bless.",
+      "translation": "Have a good Tuesday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "flugstöð",
+      "english": "airport terminal"
+    },
+    {
+      "icelandic": "að gera við",
+      "english": "to repair, to fix"
+    },
+    {
+      "icelandic": "styrkur",
+      "english": "grant"
+    },
+    {
+      "icelandic": "gróðurhús",
+      "english": "greenhouse"
+    },
+    {
+      "icelandic": "bókasafn",
+      "english": "library"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Veistu hvenær bókasafnið opnar í dag?",
+    "english": "Do you know when the library opens today?"
+  },
+  "phrases": [
+    {
+      "icelandic": "Veistu",
+      "english": "Do you know"
+    },
+    {
+      "icelandic": "hvenær opnar",
+      "english": "when does it open"
+    },
+    {
+      "icelandic": "í dag",
+      "english": "today"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/fjogur-samfelagsverkefni-i-nordurthingi-hljota-styrk-virkjum-ibua",
+    "https://www.visitakureyri.is/en/whats-on/hatidartonar",
+    "https://www.ruv.is/frettir/innlent/2026-12-14-isavia-ser-ekki-fram-a-vidgerdir-tho-ekkert-verdi-af-solu-flugstodvar-495963/"
+  ]
+}

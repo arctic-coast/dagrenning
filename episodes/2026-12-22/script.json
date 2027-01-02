@@ -1,0 +1,393 @@
+{
+  "title": "Hvalir og höfnin",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík! Í dag er þriðjudagur, tuttugasti og annar desember. Klukkan er rúmlega hálf sjö. Það eru bara tveir dagar til jóla.",
+      "translation": "Good morning from Húsavík! Today is Tuesday, the twenty-second of December. It is just after half past six. There are only two days until Christmas."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er lítils háttar rigning. Hitinn er tvær gráður. Það er norðvestanátt, fimm til sex metrar á sekúndu.",
+      "translation": "This morning there is light rain. The temperature is two degrees. There is a northwesterly wind, five to six metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Um níuleytið hættir að rigna og það verður alskýjað. Eftir hádegi léttir til og vindurinn verður hægur. Í kvöld verður frost, mínus tvær til mínus þrjár gráður.",
+      "translation": "Around nine it stops raining and it will be overcast. In the afternoon it clears up and the wind will be light. This evening there will be frost, minus two to minus three degrees."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp klukkan korter í tólf og sest klukkan tuttugu og níu mínútur yfir tvö.",
+      "translation": "The sun rises at a quarter to twelve and sets at twenty-nine minutes past two."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Um hundrað tuttugu og fimm þúsund manns fóru í hvalaskoðun frá Húsavík á þessu ári. Það er færra en í fyrra. Færri skemmtiferðaskip komu til Húsavíkur.",
+      "translation": "About one hundred and twenty-five thousand people went whale watching from Húsavík this year. That is fewer than last year. Fewer cruise ships came to Húsavík."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Laugardaginn tuttugasta og sjötta desember spilar hljómsveitin Killer Queen á Græna hattinum á Akureyri. Hún spilar lög hljómsveitarinnar Queen. Tónleikarnir byrja klukkan níu um kvöldið.",
+      "translation": "On Saturday the twenty-sixth of December the band Killer Queen plays at Græni Hatturinn in Akureyri. It plays songs by the band Queen. The concert starts at nine in the evening."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Ísbjörn var felldur á Skaga í Húnabyggð. Engar vísbendingar eru um fleiri ísbirni þar. Veðrið versnaði hratt eftir leitina.",
+      "translation": "A polar bear was killed on Skagi in Húnabyggð. There are no signs of more polar bears there. The weather got worse quickly after the search."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er karlkynsorð.",
+      "translation": "The first word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "hvalur",
+      "translation": "whale"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Whale.",
+      "translation": "Whale."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég sá stóran hval í dag.",
+      "translation": "I saw a big whale today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I saw a big whale today.",
+      "translation": "I saw a big whale today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er kvenkynsorð.",
+      "translation": "The second word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "höfn",
+      "translation": "harbour"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Harbour.",
+      "translation": "Harbour."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Báturinn er í höfninni.",
+      "translation": "The boat is in the harbour."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The boat is in the harbour.",
+      "translation": "The boat is in the harbour."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er hvorugkynsorð.",
+      "translation": "The third word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "skip",
+      "translation": "ship"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Ship.",
+      "translation": "Ship."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Skipið kemur á morgun.",
+      "translation": "The ship comes tomorrow."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The ship comes tomorrow.",
+      "translation": "The ship comes tomorrow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er kvenkynsorð.",
+      "translation": "The fourth word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "hljómsveit",
+      "translation": "band"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Band.",
+      "translation": "Band."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hljómsveitin er mjög góð.",
+      "translation": "The band is very good."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The band is very good.",
+      "translation": "The band is very good."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að spila",
+      "translation": "to play"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To play.",
+      "translation": "To play."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hún spilar á gítar.",
+      "translation": "She plays the guitar."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "She plays the guitar.",
+      "translation": "She plays the guitar."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvenær er opið hjá ykkur á morgun?",
+      "translation": "When are you open tomorrow?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "When are you open tomorrow?",
+      "translation": "When are you open tomorrow?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Hvenær er opið hjá ykkur á morgun?",
+      "translation": "When are you open tomorrow?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "hvenær er opið",
+      "translation": "when is it open"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "When is it open.",
+      "translation": "When is it open."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "hjá ykkur",
+      "translation": "at your place"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "At your place.",
+      "translation": "At your place."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "á morgun",
+      "translation": "tomorrow"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Tomorrow.",
+      "translation": "Tomorrow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan þriðjudag! Bless bless.",
+      "translation": "Have a good Tuesday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "hvalur",
+      "english": "whale"
+    },
+    {
+      "icelandic": "höfn",
+      "english": "harbour"
+    },
+    {
+      "icelandic": "skip",
+      "english": "ship"
+    },
+    {
+      "icelandic": "hljómsveit",
+      "english": "band"
+    },
+    {
+      "icelandic": "að spila",
+      "english": "to play"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Hvenær er opið hjá ykkur á morgun?",
+    "english": "When are you open tomorrow?"
+  },
+  "phrases": [
+    {
+      "icelandic": "hvenær er opið",
+      "english": "when is it open"
+    },
+    {
+      "icelandic": "hjá ykkur",
+      "english": "at your place"
+    },
+    {
+      "icelandic": "á morgun",
+      "english": "tomorrow"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/125-thusund-manns-i-hvalaskodun-fra-husavik-arid-2026",
+    "https://www.visitakureyri.is/en/whats-on/killer-queen-12",
+    "https://www.ruv.is/frettir/innlent/2026-12-21-engar-visbendingar-um-fleiri-isbirni-a-skaga-496646/"
+  ]
+}

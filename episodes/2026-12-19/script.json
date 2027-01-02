@@ -1,0 +1,386 @@
+{
+  "title": "Kuldi og jólatónleikar",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan dag frá Húsavík! Í dag er laugardagur, nítjándi desember. Klukkan er rúmlega hálf sjö.",
+      "translation": "Good morning from Húsavík! Today is Saturday, the nineteenth of December. It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er alskýjað. Hitinn er mínus tvær gráður. Vindurinn er norðnorðvestan, sjö metrar á sekúndu. Um klukkan níu snjóar aðeins.",
+      "translation": "This morning it is overcast. The temperature is minus two degrees. The wind is north-northwest, seven metres per second. Around nine o'clock it snows a little."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er hitinn mínus tvær til mínus þrjár gráður. Það er alskýjað og vindurinn er sjö til átta metrar á sekúndu. Í kvöld snjóar aðeins aftur.",
+      "translation": "Today the temperature is minus two to minus three degrees. It is overcast and the wind is seven to eight metres per second. In the evening it snows a little again."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp klukkan sautján mínútur í tólf. Hún sest klukkan tuttugu og níu mínútur yfir tvö.",
+      "translation": "The sun rises at seventeen minutes to twelve. It sets at twenty-nine minutes past two."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sveitarstjórn Norðurþings styður nýja ákvörðun. Ný björgunarþyrla á að vera á Akureyri. Þá kemur hjálp fyrr á Norðurlandi og Austurlandi.",
+      "translation": "The Norðurþing municipal council supports a new decision. A new rescue helicopter is to be based in Akureyri. Then help will arrive sooner in North and East Iceland."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Minnum á aðventuhlaupið á Húsavík í dag.",
+      "translation": "A reminder about the Advent run in Húsavík today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag eru líka jólatónleikar á Akureyri. Þar syngja KK, Mugison og Jón Jónsson.",
+      "translation": "Today there is also a Christmas concert in Akureyri. KK, Mugison and Jón Jónsson perform there."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er karlkynsorð.",
+      "translation": "The first word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "kuldi",
+      "translation": "cold"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Cold, coldness.",
+      "translation": "Cold, coldness."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það er mikill kuldi í dag.",
+      "translation": "It is very cold today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "It is very cold today.",
+      "translation": "It is very cold today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er hvorugkynsorð.",
+      "translation": "The second word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "él",
+      "translation": "snow shower"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A snow shower.",
+      "translation": "A snow shower."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Í kvöld koma nokkur él.",
+      "translation": "This evening there will be a few snow showers."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "This evening there will be a few snow showers.",
+      "translation": "This evening there will be a few snow showers."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er kvenkynsorð.",
+      "translation": "The third word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "björgun",
+      "translation": "rescue"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Rescue.",
+      "translation": "Rescue."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Þyrlan er notuð við björgun.",
+      "translation": "The helicopter is used for rescue."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The helicopter is used for rescue.",
+      "translation": "The helicopter is used for rescue."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er líka kvenkynsorð.",
+      "translation": "The fourth word is also a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "sveitarstjórn",
+      "translation": "municipal council"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Municipal council.",
+      "translation": "Municipal council."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Sveitarstjórnin heldur fund í dag.",
+      "translation": "The municipal council is holding a meeting today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The municipal council is holding a meeting today.",
+      "translation": "The municipal council is holding a meeting today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að hlaupa",
+      "translation": "to run"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To run.",
+      "translation": "To run."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég ætla að hlaupa í dag.",
+      "translation": "I am going to run today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I am going to run today.",
+      "translation": "I am going to run today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég ætla að klæða mig vel í dag.",
+      "translation": "I am going to dress warmly today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I am going to dress warmly today.",
+      "translation": "I am going to dress warmly today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Ég ætla að klæða mig vel í dag.",
+      "translation": "I am going to dress warmly today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "ég ætla að",
+      "translation": "I am going to"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I am going to.",
+      "translation": "I am going to."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að klæða sig vel",
+      "translation": "to dress warmly"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To dress warmly.",
+      "translation": "To dress warmly."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "í dag",
+      "translation": "today"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Today.",
+      "translation": "Today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan laugardag og klæddu þig vel! Bless bless.",
+      "translation": "Have a good Saturday and dress warmly! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "kuldi",
+      "english": "cold, coldness"
+    },
+    {
+      "icelandic": "él",
+      "english": "snow shower"
+    },
+    {
+      "icelandic": "björgun",
+      "english": "rescue"
+    },
+    {
+      "icelandic": "sveitarstjórn",
+      "english": "municipal council"
+    },
+    {
+      "icelandic": "að hlaupa",
+      "english": "to run"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Ég ætla að klæða mig vel í dag.",
+    "english": "I am going to dress warmly today."
+  },
+  "phrases": [
+    {
+      "icelandic": "ég ætla að",
+      "english": "I am going to"
+    },
+    {
+      "icelandic": "að klæða sig vel",
+      "english": "to dress warmly"
+    },
+    {
+      "icelandic": "í dag",
+      "english": "today"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/alyktun-sveitarstjornar-vegna-akvordunar-um-stadsetningu-thyrlu-a-akureyri",
+    "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/adventuhlaup-a-husavik",
+    "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/kk-mugison-jon-jonsson-jolatonleiakr"
+  ]
+}

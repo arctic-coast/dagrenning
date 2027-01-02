@@ -1,0 +1,421 @@
+{
+  "title": "Slydda og snjóflóðahætta",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík.",
+      "translation": "Good morning from Húsavík."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er miðvikudagur, þrítugasti desember.",
+      "translation": "Today is Wednesday, the thirtieth of December."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Klukkan er rúmlega hálf sjö. Á morgun er gamlársdagur.",
+      "translation": "It is just after half past six. Tomorrow is New Year's Eve."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er slydda og ein gráða.",
+      "translation": "This morning there is sleet and one degree."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Vindurinn er norðnorðaustan, ellefu til tólf metrar á sekúndu.",
+      "translation": "The wind is from the north-northeast, eleven to twelve metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag verður slydda áfram. Hitinn verður núll til ein gráða.",
+      "translation": "Today the sleet continues. The temperature will be zero to one degree."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Það verður alskýjað og hvasst, átta til tólf metrar á sekúndu.",
+      "translation": "It will be overcast and windy, eight to twelve metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í kvöld kemur lítils háttar snjókoma.",
+      "translation": "This evening there will be light snow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp nítján mínútur í tólf og sest átján mínútur í þrjú.",
+      "translation": "The sun rises at nineteen minutes to twelve and sets at eighteen minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Siglufjarðarvegi var lokað í gærkvöldi vegna snjóflóðahættu.",
+      "translation": "The Siglufjörður road was closed last night because of avalanche danger."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veginum um Ólafsfjarðarmúla var líka lokað klukkan tíu í gærkvöldi.",
+      "translation": "The road over Ólafsfjarðarmúli was also closed at ten last night."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Glódís Perla Viggósdóttir er íþróttamaður ársins tvö þúsund tuttugu og sex.",
+      "translation": "Glódís Perla Viggósdóttir is Sportsperson of the Year twenty twenty-six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Hún vann líka fyrir tveimur árum. Kvennalandsliðið í fótbolta er lið ársins.",
+      "translation": "She also won two years ago. The women's national football team is Team of the Year."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er kvenkynsorð.",
+      "translation": "The first word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "norðaustanátt",
+      "translation": "northeast wind"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Northeast wind.",
+      "translation": "Northeast wind."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Í dag er norðaustanátt á Húsavík.",
+      "translation": "Today there is a northeast wind in Húsavík."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Today there is a northeast wind in Húsavík.",
+      "translation": "Today there is a northeast wind in Húsavík."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er líka kvenkynsorð.",
+      "translation": "The second word is also a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "hætta",
+      "translation": "danger"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Danger.",
+      "translation": "Danger."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það er hætta á snjóflóðum.",
+      "translation": "There is a danger of avalanches."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "There is a danger of avalanches.",
+      "translation": "There is a danger of avalanches."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er sögn.",
+      "translation": "The third word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að vinna",
+      "translation": "to win"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To win.",
+      "translation": "To win."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Liðið vann leikinn.",
+      "translation": "The team won the game."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The team won the game.",
+      "translation": "The team won the game."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er hvorugkynsorð.",
+      "translation": "The fourth word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "verðlaun",
+      "translation": "prize, award"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Prize, or award.",
+      "translation": "Prize, or award."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hún fékk verðlaun í gær.",
+      "translation": "She got an award yesterday."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "She got an award yesterday.",
+      "translation": "She got an award yesterday."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er líka hvorugkynsorð.",
+      "translation": "The fifth word is also a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "landslið",
+      "translation": "national team"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "National team.",
+      "translation": "National team."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ísland á gott landslið í fótbolta.",
+      "translation": "Iceland has a good national football team."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Iceland has a good national football team.",
+      "translation": "Iceland has a good national football team."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ætlar þú á brennuna á morgun?",
+      "translation": "Are you going to the bonfire tomorrow?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Are you going to the bonfire tomorrow?",
+      "translation": "Are you going to the bonfire tomorrow?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Ætlar þú á brennuna á morgun?",
+      "translation": "Are you going to the bonfire tomorrow?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ætlar þú",
+      "translation": "Are you going to, do you plan to"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Are you going to, or do you plan to.",
+      "translation": "Are you going to, or do you plan to."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "á brennuna",
+      "translation": "to the bonfire"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To the bonfire.",
+      "translation": "To the bonfire."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "á morgun",
+      "translation": "tomorrow"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Tomorrow.",
+      "translation": "Tomorrow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan miðvikudag! Bless bless.",
+      "translation": "Have a good Wednesday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "norðaustanátt",
+      "english": "northeast wind"
+    },
+    {
+      "icelandic": "hætta",
+      "english": "danger"
+    },
+    {
+      "icelandic": "að vinna",
+      "english": "to win"
+    },
+    {
+      "icelandic": "verðlaun",
+      "english": "prize, award"
+    },
+    {
+      "icelandic": "landslið",
+      "english": "national team"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Ætlar þú á brennuna á morgun?",
+    "english": "Are you going to the bonfire tomorrow?"
+  },
+  "phrases": [
+    {
+      "icelandic": "Ætlar þú",
+      "english": "Are you going to, do you plan to"
+    },
+    {
+      "icelandic": "á brennuna",
+      "english": "to the bonfire"
+    },
+    {
+      "icelandic": "á morgun",
+      "english": "tomorrow"
+    }
+  ],
+  "news_links": [
+    "https://www.ruv.is/frettir/innlent/2026-12-29-siglufjardarvegi-og-olafsfjardarmula-lokad-497248/",
+    "https://www.ruv.is/frettir/ithrottir/2026-12-29-glodis-perla-er-ithrottamadur-arsins-i-annad-sinn-497253/",
+    "https://www.ruv.is/frettir/ithrottir/2026-12-29-kvennalandslidid-og-snorri-steinn-fengu-verdlaun-497255/"
+  ]
+}

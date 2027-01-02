@@ -1,0 +1,393 @@
+{
+  "title": "Snjór á laugardegi",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík. Í dag er laugardagur, annar janúar. Klukkan er rúmlega hálf sjö.",
+      "translation": "Good morning from Húsavík. Today is Saturday, the second of January. It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "The weather today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er snjókoma og hvasst. Vindurinn er úr norðnorðaustri, tólf til sextán metrar á sekúndu. Hitinn er núll til mínus ein gráða.",
+      "translation": "This morning there is snowfall and it is windy. The wind is from the north-northeast, twelve to sixteen metres per second. The temperature is zero to minus one degree."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Það snjóar allan daginn. Hitinn er mínus ein til mínus tvær gráður. Vindurinn minnkar síðdegis, niður í sjö til níu metra á sekúndu.",
+      "translation": "It snows all day. The temperature is minus one to minus two degrees. The wind decreases in the afternoon, down to seven to nine metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í kvöld er lítil snjókoma. Í nótt verður alskýjað og mínus fjórar gráður.",
+      "translation": "This evening there is light snow. Tonight it will be overcast and minus four degrees."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp klukkan tuttugu og fjórar mínútur í tólf og sest klukkan tíu mínútur í þrjú.",
+      "translation": "The sun rises at twenty-four minutes to twelve and sets at ten minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Hljómsveitin Ljótu hálfvitarnir spilar á Græna hattinum á Akureyri. Tónleikarnir eru næsta laugardag, níunda janúar, klukkan níu um kvöldið.",
+      "translation": "The band Ljótu hálfvitarnir plays at Græni Hatturinn in Akureyri. The concert is next Saturday, the ninth of January, at nine in the evening."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Áramótin gengu vel á Íslandi. Færri slösuðust á flugeldum en áður. Veðrið var gott víða á miðnætti.",
+      "translation": "New Year went well in Iceland. Fewer people were hurt by fireworks than before. The weather was good in many places at midnight."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Áhöfn á þyrlu Landhelgisgæslunnar fékk fálkaorðuna á Bessastöðum í gær. Læknir þyrlunnar er mjög þakklátur.",
+      "translation": "The crew of a Coast Guard helicopter received the Order of the Falcon at Bessastaðir yesterday. The helicopter's doctor is very grateful."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er hvorugkynsorð.",
+      "translation": "The first word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "slys",
+      "translation": "accident"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Accident.",
+      "translation": "Accident."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það varð slys á veginum.",
+      "translation": "There was an accident on the road."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "There was an accident on the road.",
+      "translation": "There was an accident on the road."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er kvenkynsorð.",
+      "translation": "The second word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "þyrla",
+      "translation": "helicopter"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Helicopter.",
+      "translation": "Helicopter."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Þyrlan flýgur yfir bæinn.",
+      "translation": "The helicopter flies over the town."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The helicopter flies over the town.",
+      "translation": "The helicopter flies over the town."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er kvenkynsorð.",
+      "translation": "The third word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "mengun",
+      "translation": "pollution"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Pollution.",
+      "translation": "Pollution."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það var mikil mengun á gamlárskvöld.",
+      "translation": "There was a lot of pollution on New Year's Eve."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "There was a lot of pollution on New Year's Eve.",
+      "translation": "There was a lot of pollution on New Year's Eve."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er karlkynsorð.",
+      "translation": "The fourth word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "spítali",
+      "translation": "hospital"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Hospital.",
+      "translation": "Hospital."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hún fór á spítala í gær.",
+      "translation": "She went to hospital yesterday."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "She went to hospital yesterday.",
+      "translation": "She went to hospital yesterday."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að minnka",
+      "translation": "to decrease"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To decrease, to get smaller.",
+      "translation": "To decrease, to get smaller."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Vindurinn minnkar í dag.",
+      "translation": "The wind decreases today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The wind decreases today.",
+      "translation": "The wind decreases today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég ætla að vera heima í dag af því að það er mikill snjór.",
+      "translation": "I'm going to stay at home today because there is a lot of snow."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I'm going to stay at home today because there is a lot of snow.",
+      "translation": "I'm going to stay at home today because there is a lot of snow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Ég ætla að vera heima í dag af því að það er mikill snjór.",
+      "translation": "I'm going to stay at home today because there is a lot of snow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að vera heima",
+      "translation": "to stay at home"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To stay at home.",
+      "translation": "To stay at home."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "af því að",
+      "translation": "because"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Because.",
+      "translation": "Because."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "mikill snjór",
+      "translation": "a lot of snow"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A lot of snow.",
+      "translation": "A lot of snow."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Farðu varlega í snjónum og eigðu góðan laugardag! Bless bless.",
+      "translation": "Be careful in the snow and have a good Saturday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "slys",
+      "english": "accident"
+    },
+    {
+      "icelandic": "þyrla",
+      "english": "helicopter"
+    },
+    {
+      "icelandic": "mengun",
+      "english": "pollution"
+    },
+    {
+      "icelandic": "spítali",
+      "english": "hospital"
+    },
+    {
+      "icelandic": "að minnka",
+      "english": "to decrease"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Ég ætla að vera heima í dag af því að það er mikill snjór.",
+    "english": "I'm going to stay at home today because there is a lot of snow."
+  },
+  "phrases": [
+    {
+      "icelandic": "að vera heima",
+      "english": "to stay at home"
+    },
+    {
+      "icelandic": "af því að",
+      "english": "because"
+    },
+    {
+      "icelandic": "mikill snjór",
+      "english": "a lot of snow"
+    }
+  ],
+  "news_links": [
+    "https://www.visitakureyri.is/en/whats-on/ljotu-halfvitarnir-34",
+    "https://www.ruv.is/frettir/innlent/2027-01-01-gledi-um-aramot-og-minna-um-slys-logbrot-og-mengun-497449/",
+    "https://www.ruv.is/frettir/innlent/2027-01-01-thakkar-fyrir-ad-allar-akvardanir-a-slysstad-reyndust-rettar-497445/"
+  ]
+}

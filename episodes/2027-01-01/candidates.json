@@ -1,0 +1,230 @@
+{
+ "notices": [
+  {
+   "title": "Tilkynning vegna snjómoksturs á Húsavík",
+   "posted": "2026-12-30",
+   "category": "Tilkynningar",
+   "text": "Verið er að leggja allt kapp á að sinna snjómokstri á Húsavík og hefur þegar verið lokið við að ryðja helstu stofngötur bæjarins í morgun. Nú stendur yfir hreinsun í norðurbænum og að henni lokinni verður haldið áfram í miðbænum, eftir því sem veður leyfir. Áætlað er að hefja hreinsun í suðurbænum snemma í fyrramálið og verður unnið að mokstri í bænum fram eftir degi. Fyrirfram þökkum við íbúum fyrir tillitsemi í garð þeirra sem sinna snjómokstri.",
+   "link": "https://www.nordurthing.is/is/frettir/tilkynning-vegna-snjomoksturs-a-husavik",
+   "status": "mentioned before: only as a reminder if it's about today"
+  },
+  {
+   "title": "Áramótabrennur í Norðurþingi 2026",
+   "posted": "2026-12-26",
+   "category": "Tilkynningar",
+   "text": "Líkt og fyrri ár þá verða þrjár áramótabrennur í Norðurþingi! Komum saman og eigum góða stund! Á Húsavík verður áramótabrenna og flugeldasýning kl. 17:00. Brennan verður staðsett við Skeiðavöll fyrir neðan Skjólbrekku. Á Kópaskeri verður áramótabrenna og flugeldasýning kl. 20:30 við sorpurðunarsvæðið. Á Raufarhöfn verður áramótabrenna upp á Höfða kl. 21:00 ATH: Engar þrettándabrennur verða hjá sveitarfélagin 6.janúar 2027.",
+   "link": "https://www.nordurthing.is/is/frettir/aramotabrennur-i-nordurthingi-2026",
+   "status": "mentioned before: only as a reminder if it's about today"
+  },
+  {
+   "title": "Jólakveðja frá sveitarfélaginu",
+   "posted": "2026-12-23",
+   "category": "Tilkynningar",
+   "text": "Norðurþing óskar íbúum sveitarfélagsins og landsmönnum öllum gleðilegra jóla og farsældar á komandi ári.",
+   "link": "https://www.nordurthing.is/is/frettir/jolakvedja-fra-sveitarfelaginu",
+   "status": "mentioned before: only as a reminder if it's about today"
+  }
+ ],
+ "events": [
+  {
+   "source": "Visit North Iceland",
+   "title": "Stefnumót við fortíðina",
+   "dates": "1. jan. - 31. maí",
+   "category": "Culture",
+   "area": "",
+   "start": "2027-01-01",
+   "end": "2027-05-31",
+   "link": "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/stefnumot-vid-fortidina",
+   "status": "starts today"
+  },
+  {
+   "source": "Visit Akureyri",
+   "title": "FFA New Year's Hike",
+   "dates": "January 1",
+   "time": "13:00-15:00",
+   "venue": "Ferðafélag Akureyrar",
+   "description": "Join in Akureyri Touring Clubs (FFA) New Year's Hike",
+   "categories": [
+    "Daytrips",
+    "Sport",
+    "No charge"
+   ],
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "link": "https://www.visitakureyri.is/en/whats-on/nyarsganga-ffa-2",
+   "status": "starts today"
+  },
+  {
+   "source": "Visit Akureyri",
+   "title": "Parents' mornings every Tuesday at Amtsbókasafnið",
+   "dates": "January 5",
+   "time": "10:00-12:00",
+   "venue": "Amtsbókasafnið",
+   "description": "Cozy time together",
+   "categories": [
+    "For the kids",
+    "No charge",
+    "Festivals"
+   ],
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "link": "https://www.visitakureyri.is/en/whats-on/foreldramorgnar-alla-thridjudaga-a-amtsbokasafninu-29",
+   "status": "announce: in 4 days"
+  },
+  {
+   "source": "Visit Akureyri",
+   "title": "Skilaboðaskjóðan in storytime",
+   "dates": "January 7",
+   "time": "16:30-18:00",
+   "venue": "Amtsbókasafnið, Akureyri, Ísland",
+   "description": "",
+   "categories": [
+    "For the kids",
+    "No charge",
+    "Festivals"
+   ],
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "link": "https://www.visitakureyri.is/en/whats-on/skilabodaskjodan-heimsaekir-sogustund",
+   "status": "announce: in 6 days"
+  },
+  {
+   "source": "Visit Akureyri",
+   "title": "Ljótu hálfvitarnir",
+   "dates": "January 8",
+   "time": "21:00-23:30",
+   "venue": "Græni Hatturinn",
+   "description": "The year doesn't truly begin until Ljótu Hálfvitarnir have played at Græni Hatturinn!",
+   "categories": [
+    "Festivals",
+    "Concert"
+   ],
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "link": "https://www.visitakureyri.is/en/whats-on/ljotu-halfvitarnir-33",
+   "status": "announce: in 7 days"
+  },
+  {
+   "source": "Visit Akureyri",
+   "title": "Best books",
+   "dates": "January 8",
+   "time": "17:00-18:30",
+   "venue": "Amtsbókasafnið á Akureyri",
+   "description": "Looking for your next great read?",
+   "categories": [
+    "No charge"
+   ],
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "link": "https://www.visitakureyri.is/en/whats-on/bestu-baekurnar-4",
+   "status": "announce: in 7 days"
+  }
+ ],
+ "news": [
+  {
+   "title": "Dauðarefsingar verða ekki mildaðar í líftíðardóma",
+   "summary": "Ríkisstjóri Kaliforníu tilkynnti í nóvember að hann ætlaði að milda allar dauðarefsingar í ríkinu í lífstíðarfangelsi. Hæstiréttur Kaliforníu hefur hafnað þessari beiðni. Alls eru 547 fangar á dauðadeild í Kaliforníu.",
+   "published": "Fri, 01 Jan 2027 05:36:39 +0000",
+   "link": "https://www.ruv.is/frettir/erlent/2027-01-01-daudarefsingar-verda-ekki-mildadar-i-liftidardoma-497422/",
+   "status": "today's headline"
+  },
+  {
+   "title": "23 slösuðust í sprengingu á áramótabrennu í Montataire",
+   "summary": "Minnst 23 eru slasaðir, þar af sex alvarlega, eftir mikla sprengingu sem varð á áramótabrennu í Montataire, norðan við París í Frakklandi í gær.",
+   "published": "Fri, 01 Jan 2027 04:01:03 +0000",
+   "link": "https://www.ruv.is/frettir/erlent/2027-01-01-23-slosudust-i-sprengingu-a-aramotabrennu-i-montataire-497421/",
+   "status": "today's headline"
+  },
+  {
+   "title": "Trump hækkar tolla á kanadíska bíla og varahluti upp í 35%",
+   "summary": "Bandaríkjaforseti hefur ákveðið að hækka innflutningstolla á kanadíska bíla og bílavarahluti úr 25 prósentum í 35 prósent. Forsætisráðherra Kanada segir tollana óréttlætanlega.",
+   "published": "Fri, 01 Jan 2027 03:29:08 +0000",
+   "link": "https://www.ruv.is/frettir/erlent/2027-01-01-trump-haekkar-tolla-a-kanadiska-bila-og-varahluti-upp-i-35-497420/",
+   "status": "today's headline"
+  },
+  {
+   "title": "Fjölmennt á áramótabrennum",
+   "summary": "Það var glatt á hjalla á áramótabrennum víða um land í gærkvöld. Ungir sem aldnir lögðu leið sína á brennur sem voru á alls 14 stöðum á höfuðborgarsvæðinu.",
+   "published": "Fri, 01 Jan 2027 02:23:03 +0000",
+   "link": "https://www.ruv.is/frettir/innlent/2027-01-01-fjolmennt-a-aramotabrennum-497419/",
+   "status": "today's headline"
+  },
+  {
+   "title": "Áramótaávarp Kristrúnar: Núllið akkeri í ólgusjó efnahagsmálanna",
+   "summary": "Efnahagsmálin, núllið og aðgerðir ríkisstjórnarinnar var meðal þess sem Kristrún Frostadóttir fór yfir í áramótaávarpi sínu í kvöld. Hún sagði að nú sjáist loks til lands og verðbólga fari lækkandi.",
+   "published": "Thu, 31 Dec 2026 23:24:05 +0000",
+   "link": "https://www.ruv.is/frettir/innlent/2026-12-31-aramotaavarp-kristrunar-nullid-akkeri-i-olgusjo-efnahagsmalanna-497418/",
+   "status": "today's headline"
+  },
+  {
+   "title": "Fréttastofa óskar landsmönnum gleðilegs árs",
+   "summary": "Fréttastofa Ríkisútvarpsins óskar landsmönnum öllum gleðilegs nýs árs og þakkar samfylgdina á árinu sem er að líða.",
+   "published": "Thu, 31 Dec 2026 16:59:30 +0000",
+   "link": "https://www.ruv.is/frettir/innlent/2026-12-31-frettastofa-oskar-landsmonnum-gledilegs-ars-497399/",
+   "status": "today's headline"
+  },
+  {
+   "title": "Útlit er fyrir að áramótavopnahléð haldi",
+   "summary": "Útlit er fyrir að vopnahlé Rússa og Úkraínumanna virðist halda. Þó hafa borist tilkynningar um vopnahlésbrot úr ranni beggja. Vopnahléð stendur í tvo sólarhringa yfir áramótin. Mannréttindastjóri SÞ brýnir stríðandi fylkingar til að halda friðinn.",
+   "published": "Thu, 31 Dec 2026 16:35:30 +0000",
+   "link": "https://www.ruv.is/frettir/erlent/2026-12-31-utlit-er-fyrir-ad-aramotavopnahled-haldi-497410/",
+   "status": "today's headline"
+  },
+  {
+   "title": "Heil kynslóð vaxið úr grasi sem kann að fara með flugelda",
+   "summary": "Talið er að fyrsta flugeldasýningin hafi verið haldin við erfðahyllinguna 1662. Fram til aldamótanna 1900 fer litlum sögum af skoteldum á Íslandi. Björgunarsveitarmaður segir að á undanförnum árum hafi orðið til kynslóð sem kann að fara með flugelda.",
+   "published": "Thu, 31 Dec 2026 16:03:30 +0000",
+   "link": "https://www.ruv.is/frettir/innlent/2026-12-31-heil-kynslod-vaxid-ur-grasi-sem-kann-ad-fara-med-flugelda-497396/",
+   "status": "today's headline"
+  },
+  {
+   "title": "Elvar Már er manneskja ársins",
+   "summary": "Elvar Már tók þátt í umfangsmiklum björgunaraðgerðum Landhelgisgæslunnar þegar fiskiskipið Jökull ÞH sökk í vonskuveðri austur af landinu í lok síðasta mánaðar. Hann vann kosninguna með tæplega fimmtíu prósent atkvæða.",
+   "published": "Thu, 31 Dec 2026 15:28:04 +0000",
+   "link": "https://www.ruv.is/frettir/innlent/2026-12-31-elvar-mar-er-manneskja-arsins-497409/",
+   "status": "today's headline"
+  },
+  {
+   "title": "Rafmagn komið á að nýju á Kjalarnesi og Mosfellsbæ",
+   "summary": "Rafmagn er komið á Kjalarnes og þann hluta Mosfellbæjar sem varð án rafmagns vegna bilunar sem varð á fjórða tímanum í dag. Silja Ingólfsdóttir upplýsingafulltrúa Veitna sagði leitað hafi verið að biluninni eins hratt og verða mætti, með öryggi í fyrirrúmi.",
+   "published": "Thu, 31 Dec 2026 15:24:31 +0000",
+   "link": "https://www.ruv.is/frettir/innlent/2026-12-31-rafmagn-komid-a-ad-nyju-a-kjalarnesi-og-mosfellsbae-497408/",
+   "status": "today's headline"
+  },
+  {
+   "title": "Mannskætt snjóflóð á Indlandi: 65 hið minnsta látnir",
+   "summary": "Talið er að snjóflóðið, sem féll á afskekkt þorp í Kashmír-héraði á Indlandi, hafi fallið fyrir tveimur til þremur dögum síðan. Þar sem lítið samband er á svæðinu bárust ekki fregnir af því fyrr en nú.",
+   "published": "Thu, 31 Dec 2026 14:59:52 +0000",
+   "link": "https://www.ruv.is/frettir/erlent/2026-12-31-mannskaett-snjoflod-a-indlandi-65-hid-minnsta-latnir-497407/",
+   "status": "today's headline"
+  },
+  {
+   "title": "Alkemía Antoníu með jöklaleirinn",
+   "summary": "Antonía er mikill náttúrugrúskari og hefur legið yfir íslenskum jökulleir í áraraðir.",
+   "published": "Thu, 31 Dec 2026 14:00:30 +0000",
+   "link": "https://www.ruv.is/frettir/menning-og-daegurmal/2026-12-31-alkemia-antoniu-med-joklaleirinn-496265/",
+   "status": "today's headline"
+  },
+  {
+   "title": "Elísa og Davíð Freyr unnu Gamlárshlaupið",
+   "summary": "Hið árlega Gamlárshlaup ÍR fór fram í miðborg Reykjavíkur í dag. Hlaupið fagnar í ár 50 ára afmæli sínu. Fyrsta hlaupið fór fram árið 1976 og þá kepptu 10. Í dag voru þátttakendur hátt í tvö þúsund talsins, langflestir í 10 km hlaupi en einnig var hægt að hlaupa 3 km skemmtiskokk.",
+   "published": "Thu, 31 Dec 2026 13:28:19 +0000",
+   "link": "https://www.ruv.is/frettir/ithrottir/2026-12-31-elisa-og-david-freyr-unnu-gamlarshlaupid-497405/",
+   "status": "today's headline"
+  },
+  {
+   "title": "Misjöfn áramótaheit og gengur misvel að halda þau",
+   "summary": "Margir ætla að huga betur að heilsunni á nýju ári, ef eitthvað er að marka áramótaheit fólks sem fréttastofa hitti á förnum vegi. Fólki gengur misvel að standa við fyrirheitin.",
+   "published": "Thu, 31 Dec 2026 13:17:48 +0000",
+   "link": "https://www.ruv.is/frettir/innlent/2026-12-31-misjofn-aramotaheit-og-gengur-misvel-ad-halda-thau-497404/",
+   "status": "today's headline"
+  },
+  {
+   "title": "Minnst 65 látin í snjóflóði",
+   "summary": "Að minnsta kosti 65 eru látin eftir að mjög stórt snjóflóð féll á afskekkt þorp í indverska hluta Kasmír. Enn er óljóst hvenær það féll og hversu umfangsmiklar hamfarirnar eru.",
+   "published": "Thu, 31 Dec 2026 13:17:21 +0000",
+   "link": "https://www.ruv.is/frettir/erlent/2026-12-31-minnst-65-latin-i-snjoflodi-497402/",
+   "status": "today's headline"
+  }
+ ]
+}

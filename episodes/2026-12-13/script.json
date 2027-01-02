@@ -1,0 +1,392 @@
+{
+  "title": "Sól, svell og skautar",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík.",
+      "translation": "Good morning from Húsavík."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag er sunnudagur, þrettándi desember. Klukkan er rúmlega hálf sjö.",
+      "translation": "Today is Sunday, the thirteenth of December. It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "Today's weather."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er alskýjað og hitinn er um núll gráður. Vindurinn er hægur, úr suðaustri.",
+      "translation": "This morning it is overcast and the temperature is around zero degrees. The wind is light, from the southeast."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag léttir til. Eftir hádegi er heiðskírt. Hitinn er frá mínus tveimur gráðum upp í núll gráður.",
+      "translation": "Today it clears up. In the afternoon the sky is clear. The temperature is from minus two degrees up to zero degrees."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í kvöld hvessir. Seint í kvöld kemur lítil snjókoma og svo slydda.",
+      "translation": "This evening the wind picks up. Late this evening there will be light snow and then sleet."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp þrjár mínútur yfir hálf tólf. Hún sest þrjár mínútur yfir hálf þrjú.",
+      "translation": "The sun rises at three minutes past half past eleven. It sets at three minutes past half past two."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Minnum á jólamarkaðinn á Ráðhústorgi á Akureyri í dag. Hann er frá klukkan tvö til fimm. Það er ókeypis og gaman fyrir börnin.",
+      "translation": "A reminder about the Christmas market at Ráðhústorg in Akureyri today. It is from two to five o'clock. It is free and fun for the children."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fréttir dagsins.",
+      "translation": "Today's news."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Á Fáskrúðsfirði var hlýtt í þrjár vikur. Nú er loksins komið frost. Fólk getur farið á skauta fyrir jólin.",
+      "translation": "In Fáskrúðsfjörður it was warm for three weeks. Now the frost has finally come. People can go skating before Christmas."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er kvenkynsorð.",
+      "translation": "The first word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "sól",
+      "translation": "sun"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sun.",
+      "translation": "Sun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Sólin sest snemma í dag.",
+      "translation": "The sun sets early today."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The sun sets early today.",
+      "translation": "The sun sets early today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er sögn.",
+      "translation": "The second word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að skína",
+      "translation": "to shine"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To shine.",
+      "translation": "To shine."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Sólin skín eftir hádegi.",
+      "translation": "The sun shines in the afternoon."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The sun shines in the afternoon.",
+      "translation": "The sun shines in the afternoon."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er hvorugkynsorð.",
+      "translation": "The third word is a neuter noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "svell",
+      "translation": "ice, a sheet of ice"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A sheet of ice.",
+      "translation": "A sheet of ice."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Það er svell á tjörninni.",
+      "translation": "There is ice on the pond."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "There is ice on the pond.",
+      "translation": "There is ice on the pond."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er karlkynsorð.",
+      "translation": "The fourth word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "skauti",
+      "translation": "skate"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Skate, an ice skate.",
+      "translation": "Skate, an ice skate."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég á nýja skauta.",
+      "translation": "I have new skates."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "I have new skates.",
+      "translation": "I have new skates."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er sögn.",
+      "translation": "The fifth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að frjósa",
+      "translation": "to freeze"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To freeze.",
+      "translation": "To freeze."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Vatnið frýs í kuldanum.",
+      "translation": "The water freezes in the cold."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "The water freezes in the cold.",
+      "translation": "The water freezes in the cold."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Eigum við að fara á jólamarkaðinn í dag?",
+      "translation": "Shall we go to the Christmas market today?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Shall we go to the Christmas market today?",
+      "translation": "Shall we go to the Christmas market today?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigum við að fara á jólamarkaðinn í dag?",
+      "translation": "Shall we go to the Christmas market today?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Eigum við að",
+      "translation": "Shall we"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Shall we.",
+      "translation": "Shall we."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að fara á",
+      "translation": "to go to"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To go to.",
+      "translation": "To go to."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "í dag",
+      "translation": "today"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Today.",
+      "translation": "Today."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan sunnudag! Bless bless.",
+      "translation": "Have a good Sunday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "sól",
+      "english": "sun"
+    },
+    {
+      "icelandic": "að skína",
+      "english": "to shine"
+    },
+    {
+      "icelandic": "svell",
+      "english": "a sheet of ice"
+    },
+    {
+      "icelandic": "skauti",
+      "english": "skate"
+    },
+    {
+      "icelandic": "að frjósa",
+      "english": "to freeze"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Eigum við að fara á jólamarkaðinn í dag?",
+    "english": "Shall we go to the Christmas market today?"
+  },
+  "phrases": [
+    {
+      "icelandic": "Eigum við að",
+      "english": "Shall we"
+    },
+    {
+      "icelandic": "að fara á",
+      "english": "to go to"
+    },
+    {
+      "icelandic": "í dag",
+      "english": "today"
+    }
+  ],
+  "news_links": [
+    "https://www.visitakureyri.is/en/whats-on/jolatorg-akureyrar-10",
+    "https://www.ruv.is/frettir/innlent/2026-12-12-gatu-loks-skellt-ser-a-skauta-eftir-thriggja-vikna-hlyindi-495828/"
+  ]
+}

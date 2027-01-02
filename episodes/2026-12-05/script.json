@@ -1,0 +1,386 @@
+{
+  "title": "Ásgeir Trausti og Bubbi á aðventunni",
+  "segments": [
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Góðan daginn frá Húsavík! Í dag er laugardagur, fimmti desember. Klukkan er rúmlega hálf sjö.",
+      "translation": "Good morning from Húsavík! Today is Saturday, the fifth of December. It is just after half past six."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Veðrið í dag.",
+      "translation": "Today's weather."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í morgun er alskýjað og tvær gráður. Vindurinn er af suðri, fimm til átta metrar á sekúndu.",
+      "translation": "This morning it is overcast and two degrees. The wind is from the south, five to eight metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Í dag verður hitinn ein til fjórar gráður. Það verður skýjað en þurrt. Vindurinn verður sex til sjö metrar á sekúndu.",
+      "translation": "Today the temperature will be one to four degrees. It will be cloudy but dry. The wind will be six to seven metres per second."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sólin kemur upp tíu mínútur yfir ellefu og sest tólf mínútur í þrjú.",
+      "translation": "The sun rises at ten past eleven and sets at twelve minutes to three."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Frá Norðurþingi.",
+      "translation": "From Norðurþing."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Sunna Mjöll Bjarnadóttir fékk viðurkenninguna Múrbrjótinn. Hún skipuleggur Húsavíkurfestival, hátíð fatlaðs fólks. Norðurþing óskar henni til hamingju.",
+      "translation": "Sunna Mjöll Bjarnadóttir received the Múrbrjóturinn award. She organises Húsavíkurfestival, a festival for disabled people. Norðurþing congratulates her."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Viðburðir.",
+      "translation": "Events."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Tónlistarmaðurinn Ásgeir Trausti ferðast um landið á aðventunni, frá fimmta til níunda desember. Hann kemur líka til Húsavíkur.",
+      "translation": "The musician Ásgeir Trausti is travelling around the country during Advent, from the fifth to the ninth of December. He is also coming to Húsavík."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Bubbi Morthens heldur jólatónleika í Hofi á Akureyri í kvöld. Tónleikarnir byrja klukkan hálf níu.",
+      "translation": "Bubbi Morthens holds a Christmas concert at Hof in Akureyri tonight. The concert starts at half past eight."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimm orð dagsins.",
+      "translation": "Five words of the day."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fyrsta orðið er kvenkynsorð.",
+      "translation": "The first word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "viðurkenning",
+      "translation": "recognition, award"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Recognition, an award.",
+      "translation": "Recognition, an award."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hún fékk viðurkenningu fyrir starf sitt.",
+      "translation": "She got an award for her work."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "She got an award for her work.",
+      "translation": "She got an award for her work."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Annað orðið er sögn.",
+      "translation": "The second word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að óska",
+      "translation": "to wish"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To wish.",
+      "translation": "To wish."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ég óska þér til hamingju!",
+      "translation": "Congratulations to you!"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Congratulations to you!",
+      "translation": "Congratulations to you!"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Þriðja orðið er kvenkynsorð.",
+      "translation": "The third word is a feminine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "birta",
+      "translation": "daylight, light"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Daylight.",
+      "translation": "Daylight."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Birtan er stutt í desember.",
+      "translation": "Daylight is short in December."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Daylight is short in December.",
+      "translation": "Daylight is short in December."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fjórða orðið er sögn.",
+      "translation": "The fourth word is a verb."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að ferðast",
+      "translation": "to travel"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To travel.",
+      "translation": "To travel."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Ásgeir Trausti ferðast um landið.",
+      "translation": "Ásgeir Trausti travels around the country."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Ásgeir Trausti travels around the country.",
+      "translation": "Ásgeir Trausti travels around the country."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Fimmta orðið er karlkynsorð.",
+      "translation": "The fifth word is a masculine noun."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "gestur",
+      "translation": "guest"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "A guest.",
+      "translation": "A guest."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Margir gestir koma á hátíðina.",
+      "translation": "Many guests come to the festival."
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "Many guests come to the festival.",
+      "translation": "Many guests come to the festival."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Setning dagsins.",
+      "translation": "Sentence of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvað ætlar þú að gera um helgina?",
+      "translation": "What are you going to do this weekend?"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "What are you going to do this weekend?",
+      "translation": "What are you going to do this weekend?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Hvað ætlar þú að gera um helgina?",
+      "translation": "What are you going to do this weekend?"
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Orðasambönd dagsins.",
+      "translation": "Phrases of the day."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "Hvað ætlar þú",
+      "translation": "What are you going to"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "What are you going to.",
+      "translation": "What are you going to."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "að gera",
+      "translation": "to do"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "To do.",
+      "translation": "To do."
+    },
+    {
+      "lang": "is",
+      "slow": true,
+      "pause_after": false,
+      "text": "um helgina",
+      "translation": "this weekend"
+    },
+    {
+      "lang": "en",
+      "slow": false,
+      "pause_after": false,
+      "text": "This weekend.",
+      "translation": "This weekend."
+    },
+    {
+      "lang": "is",
+      "slow": false,
+      "pause_after": false,
+      "text": "Eigðu góðan laugardag! Bless bless.",
+      "translation": "Have a good Saturday! Bye bye."
+    }
+  ],
+  "words": [
+    {
+      "icelandic": "viðurkenning",
+      "english": "recognition, award"
+    },
+    {
+      "icelandic": "að óska",
+      "english": "to wish"
+    },
+    {
+      "icelandic": "birta",
+      "english": "daylight"
+    },
+    {
+      "icelandic": "að ferðast",
+      "english": "to travel"
+    },
+    {
+      "icelandic": "gestur",
+      "english": "guest"
+    }
+  ],
+  "sentence": {
+    "icelandic": "Hvað ætlar þú að gera um helgina?",
+    "english": "What are you going to do this weekend?"
+  },
+  "phrases": [
+    {
+      "icelandic": "Hvað ætlar þú",
+      "english": "What are you going to"
+    },
+    {
+      "icelandic": "að gera",
+      "english": "to do"
+    },
+    {
+      "icelandic": "um helgina",
+      "english": "this weekend"
+    }
+  ],
+  "news_links": [
+    "https://www.nordurthing.is/is/frettir/sunna-mjoll-hlytur-murbrjotinn-2026",
+    "https://www.northiceland.is/is/ferdaupplysingar/vidburdir/asgeir-trausti-ferdast-um-landid-a-adventunni",
+    "https://www.visitakureyri.is/en/whats-on/mak-bubbi-thorlaksmessutonleikar-4"
+  ]
+}
